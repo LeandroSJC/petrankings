@@ -10733,7 +10733,7 @@ export const GUIDES: GuideItem[] = [
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl:
         '/uploads/guias/alimentacao-natural-pronta-para-caes-custo-mensal-vs-racao-seca.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'As refeições cozidas prontas e congeladas ganharam espaço nos freezers dos pet shops brasileiros, mas o preço do pacote individual de 300 g ou 500 g costuma mascarar o custo real no fim do mês. Calculamos a necessidade energética de cães de 5 kg, 15 kg e 30 kg segundo o NRC e a ABINPET para comparar a Alimentação Natural pronta integral contra a ração seca Super Premium e a dieta mista 80/20.',
       relatedProductSlugs: [],
@@ -10885,6 +10885,179 @@ export const GUIDES: GuideItem[] = [
         text: 'Quer descobrir quais alimentos completos para cães entregam a maior densidade proteica em Matéria Seca (MS), ingredientes nobres e melhor custo-benefício diário? Explore nosso catálogo.',
         buttonText: 'Explorar Catálogo de Alimentos para Cães',
         buttonUrl: '/catalogo?especie=Caes',
+      },
+    },
+    {
+      slug: 'racao-para-gatos-diabeticos-baixo-carboidrato-remissao-mapa',
+      title: 'Ração para gatos diabéticos: Como o baixo carboidrato induz à remissão pelo MAPA?',
+      subtitle:
+        'A fisiologia da glicotoxicidade no pâncreas felino, o enquadramento da IN MAPA nº 39/2014 para dietas coadjuvantes, a vantagem dos patês úmidos e o alerta de hipoglicemia na transição.',
+      cluster: 'Dietas Coadjuvantes & Clínica',
+      speciesTarget: 'Gatos',
+      readingTimeMinutes: 8,
+      publishedAt: '2026-11-29',
+      updatedAt: '2026-11-29',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl:
+        '/uploads/guias/racao-para-gatos-diabeticos-baixo-carboidrato-remissao-mapa.webp',
+      isFeatured: true,
+      summary:
+        'Ao receber o diagnóstico de diabetes mellitus em um gato, muitos tutores temem que o felino dependa de injeções diárias de insulina para o resto da vida. Explicamos como o enquadramento da IN MAPA nº 39/2014 regulamenta as rações coadjuvantes para suporte glicêmico, por que restringir carboidratos para menos de 12% a 15% na Matéria Seca ajuda o pâncreas a se recuperar da glicotoxicidade e quais cuidados evitam hipoglicemia ao trocar a dieta.',
+      relatedProductSlugs: [],
+      sections: [
+        {
+          id: 'glicotoxicidade-e-possibilidade-de-remissao-felina',
+          heading: '1. O gato diabético precisa de insulina para sempre? Como funciona a remissão',
+          paragraphs: [
+            'Receber o diagnóstico de diabetes mellitus felino costuma assustar o tutor, especialmente quando o gato começa a beber muita água, fazer xixi em excesso na caixa de areia e emagrecer mesmo comendo com apetite voraz.',
+            'Diferentemente da maioria dos cães diabéticos (que geralmente têm destruição irreversível das células produtoras de insulina), entre 80% e 90% dos gatos desenvolvem um quadro muito semelhante ao diabetes tipo 2 humano, frequentemente impulsionado pela obesidade e pela resistência periférica à insulina.',
+            'Quando o açúcar permanece elevado no sangue por semanas, ocorre um fenômeno chamado glicotoxicidade: o excesso de glicose "atordoa" e paralisa temporariamente as células beta do pâncreas, impedindo que elas liberem insulina mesmo ainda estando vivas.',
+            'Segundo o Consenso Internacional da ISFM (Sociedade Internacional de Medicina Felina) e da AAHA, quando o tratamento começa cedo (especialmente nos primeiros 6 meses do diagnóstico) combinando insulina prescrita com uma dieta coadjuvante de baixíssimo carboidrato e altíssima proteína, a glicotoxicidade regride e as células do pâncreas podem voltar a funcionar sozinhas, alcançando a remissão diabética sem necessidade de injeções contínuas.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'O que a IN MAPA nº 39/2014 estabelece sobre rações para gatos diabéticos?',
+            text: 'Pelo Art. 2º da Instrução Normativa MAPA nº 39/2014 (que alterou o Art. 3º, III e o Art. 43 da IN nº 30/2009), o alimento coadjuvante é destinado exclusivamente a animais de companhia com distúrbios fisiológicos ou metabólicos, capaz de atender integralmente suas exigências nutricionais específicas e incondicionalmente privado de qualquer agente farmacológico ativo. Ou seja, a ração diabética não contém insulina nem remédio no croquete; ela atua pela precisão bromatológica de baixos carboidratos, fibras solúveis e alta proteína comprovada.',
+          },
+        },
+        {
+          id: 'bromatologia-baixo-carboidrato-alta-proteina-ms',
+          heading: '2. O que muda no rótulo na Matéria Seca? Ração comum vs Coadjuvante Seca vs Patê Úmido',
+          paragraphs: [
+            'Para entender a força da nutrição no controle glicêmico do felino, basta olhar para a fisiologia do carnívoro estrito. O fígado do gato é programado para fabricar energia de forma lenta e estável a partir de proteínas animais (gliconeogênese constante), sem possuir enzima amilase na saliva e com baixa capacidade de processar ondas súbitas de açúcar.',
+            'Em uma ração seca de manutenção comum para gatos adultos ou castrados, o teor de carboidratos (Extrativo Não Nitrogenado, calculado por diferença na Matéria Seca) costuma variar entre 28% e 40%. Para um gato diabético, essa carga de amido provoca picos glicêmicos agudos após cada refeição e dificulta o controle da curva de glicose.',
+            'As rações coadjuvantes secas para diabetes reduzem os carboidratos para a faixa de 14% a 20% em Matéria Seca, substituindo parte do amido por proteínas animais acima de 44% a 50% em MS e fibras funcionais (como casca de Psyllium e cevada de baixo índice glicêmico), que retardam o esvaziamento do estômago e achatam o pico de açúcar no sangue.',
+            'Já os alimentos úmidos coadjuvantes (latas e sachês para gatos diabéticos) entregam uma vantagem física decisiva: como não passam pela máquina extrusora (que exige amido para dar liga ao croquete seco), conseguem baixar o teor de carboidratos para menos de 6% a 10% em Matéria Seca, além de fornecerem cerca de 80% de água para repor o líquido perdido na urina excessiva.',
+          ],
+          table: {
+            caption:
+              'Comparativo bromatológico em Matéria Seca (MS): Ração Manutenção Comum vs Coadjuvante Diabética Seca vs Coadjuvante Diabética Úmida (Base: Consenso ISFM / AAHA e ABINPET 11ª Ed.)',
+            headers: [
+              'Parâmetro em Matéria Seca (MS)',
+              'Ração Seca Comum de Manutenção',
+              'Coadjuvante Diabética Seca (Extrusada)',
+              'Coadjuvante Diabética Úmida (Lata / Sachê)',
+            ],
+            rows: [
+              [
+                'Carboidratos / Amido Estimado (ENN em MS)',
+                '28% a 40% em MS (picos glicêmicos)',
+                '14% a 20% em MS (controle moderado)',
+                '5% a 10% em MS (restrição máxima)',
+              ],
+              [
+                'Proteína Bruta em Matéria Seca (MS)',
+                '32% a 38% em MS',
+                '44% a 52% em MS (preserva massa magra)',
+                '45% a 55% em MS (alta biodisponibilidade)',
+              ],
+              [
+                'Teor de Umidade Natural do Alimento',
+                '10% de água',
+                '10% de água',
+                '78% a 82% de água (apoio contra desidratação)',
+              ],
+              [
+                'Fibras Funcionais (Psyllium / Polpa)',
+                'Baixa a moderada',
+                'Reforçadas (atrasam absorção de glicose)',
+                'Moderadas com baixa carga glicêmica',
+              ],
+              [
+                'Apoio à Remissão Diabética (ISFM)',
+                'Contraindicada para gato diabético',
+                'Boa opção quando o gato só aceita grão seco',
+                'Padrão-ouro preferencial em gatos recém-diagnosticados',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'alerta-hipoglicemia-transicao-insulina',
+          heading: '3. O perigo na troca rápida: Por que mudar para dieta Low Carb sem avisar o veterinário causa hipoglicemia?',
+          paragraphs: [
+            'Um erro bem-intencionado que pode colocar a vida do gato em risco imediato acontece quando o tutor lê sobre dietas de baixo carboidrato, suspende a ração comum de um dia para o outro e começa a servir apenas sachês ou ração coadjuvante diabética enquanto mantém a mesma dose diária de insulina.',
+            'Quando o carboidrato despenca de 35% para menos de 10% no prato do gato, a quantidade de glicose que entra na corrente sanguínea cai abruptamente nas primeiras 24 a 72 horas.',
+            'Se a dose de insulina continuar calibrada para a ração antiga rica em amido, o hormônio pode empurrar a glicemia para níveis criticamente baixos, desencadeando uma crise de hipoglicemia aguda (fraqueza súbita, andar cambaleante, olhar perdido, tremores musculares e convulsão).',
+            'Por isso, toda transição alimentar em gato que já aplica insulina precisa ser autorizada e acompanhada pelo médico veterinário endocrinologista, que frequentemente reduz a dose preventiva de insulina nos dias da troca e acompanha a resposta com curva glicêmica em casa ou na clínica.',
+          ],
+          callout: {
+            type: 'atencao',
+            title: 'O que fazer se o gato em uso de insulina recusar a refeição?',
+            text: 'Nunca aplique a dose integral de insulina se o gato diabético não tiver comido ou se estiver vomitando, sem antes consultar o protocolo de emergência passado pelo seu veterinário. Se o animal estiver acordado e apresentar sinais de hipoglicemia (fraqueza extrema ou tremores), esfregue imediatamente um pouco de mel ou xarope de glicose na gengiva e leve-o ao atendimento veterinário.',
+          },
+        },
+        {
+          id: 'manejo-refeicoes-obesidade-e-petiscos-proibidos',
+          heading: '4. Rotina do comedouro no gato diabético: Horários, controle de peso e petiscos seguros',
+          paragraphs: [
+            'Além da escolha entre ração coadjuvante úmida e seca, o manejo diário da porção é decisivo para alcançar e manter a remissão. Se o gato diabético estiver acima do peso (escore corporal 7 a 9), perder peso de forma lenta e segura (entre 0,5% e 1% do peso corporal por semana, sob cálculo veterinário) reduz a resistência à insulina sem risco de lipidose hepática.',
+            'Diferentemente dos cães diabéticos (que exigem duas refeições rígidas cronometradas exatamente antes da insulina), a maioria dos gatos tratados com insulinas veterinárias modernas de ação prolongada (como glargina) adapta-se muito bem a várias micro-refeições fracionadas ao longo do dia, desde que o total calórico pesado na balança de cozinha seja rigorosamente respeitado.',
+            'Outro cuidado vital está nos agrados fora de hora: biscoitos crocantes industriais, almofadinhas recheadas e petiscos comuns frequentemente contêm farinha de trigo, milho, glicerina ou açúcar mascavo na composição, sendo suficientes para disparar a glicemia e arruinar o controle da semana.',
+            'Quando quiser agradar o felino diabético, utilize exclusivamente pequenos cubinhos de peito de frango cozido apenas em água sem sal ou petiscos 100% carne liofilizada (com zero carboidrato), mantendo-os dentro da cota calórica diária aprovada pelo veterinário.',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'Mesmo após a remissão, a dieta de baixo carboidrato continua para sempre',
+            text: 'Se o seu gato alcançar a remissão diabética e receber alta da insulina, o pâncreas dele continuará sensível por toda a vida. Voltar para rações comuns ricas em amido ou deixar o gato engordar novamente costuma provocar recaída rápida do diabetes; manter a dieta úmida/seca de baixo carboidrato e peso enxuto protege a remissão a longo prazo.',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'Um gato saudável que divide a casa com um gato diabético pode comer a ração Diabetic?',
+          a: 'Por ser formulada como Alimento Completo balanceado, a ração coadjuvante diabética não causa intoxicação em gatos adultos saudáveis se eles beliscarem eventualmente. Porém, como tem proteína muito elevada e perfil calórico específico, o ideal em lares com vários gatos é alimentar o gato diabético em estação separada (ou com comedouro por microchip) e evitar que gatos com doença renal crônica comam dieta de proteína altíssima.',
+        },
+        {
+          q: 'E se o meu gato tiver diabetes e Doença Renal Crônica (DRC) ao mesmo tempo?',
+          a: 'Essa associação é frequente em gatos idosos acima de 10 anos e exige estratégia nutricional sob medida pelo médico veterinário nutrólogo ou endocrinologista. Em estágios iniciais (IRIS 1 e 2), costuma-se priorizar o controle glicêmico com baixo carboidrato e fósforo moderado; nos estágios renais avançados (IRIS 3 e 4), a proteção dos rins com restrição de fósforo (dieta renal) passa a ter prioridade clínica, ajustando-se a insulina para compensar o carboidrato maior da dieta renal.',
+        },
+        {
+          q: 'Qualquer ração "Grain Free" (sem grãos) de pet shop serve para gatos diabéticos?',
+          a: 'Não automaticamente. Muitas rações comerciais Grain Free substituem o milho e o arroz por grandes quantidades de ervilha, lentilha, mandioca ou batata-doce, podendo continuar com 22% a 30% de carboidratos em Matéria Seca. Sempre calcule o Extrativo Não Nitrogenado (carboidrato oculto) na Matéria Seca ou utilize dietas coadjuvantes especificamente formuladas para diabetes sob prescrição veterinária.',
+        },
+        {
+          q: 'Como calcular o carboidrato aproximado de um sachê ou ração seca para gatos?',
+          a: 'Some as porcentagens impressas no rótulo de Umidade + Proteína Bruta + Extrato Etéreo (gordura) + Fibra Bruta + Matéria Mineral (cinzas) e subtraia de 100 para achar o carboidrato na Matéria Natural. Em seguida, divida esse valor pela Matéria Seca (100 menos a Umidade) e multiplique por 100 para encontrar o teor real de carboidrato em Matéria Seca (MS).',
+        },
+      ],
+      conclusion:
+        'A alimentação coadjuvante de baixíssimo carboidrato e altíssima proteína, regulamentada pela Instrução Normativa MAPA nº 39/2014 sem adição de fármacos, é um dos pilares decisivos para controlar o diabetes mellitus felino e abrir caminho para a remissão clínica. Enquanto os alimentos úmidos coadjuvantes oferecem a maior restrição de amido (abaixo de 10% em Matéria Seca) e apoio direto à hidratação, as versões secas coadjuvantes ajudam felinos que só aceitam croquetes. Realize qualquer transição dietética em conjunto com o médico veterinário para ajustar a insulina com segurança e evitar crises de hipoglicemia.',
+      references: [
+        {
+          title: 'Instrução Normativa MAPA nº 39, de 21 de novembro de 2014 (alterando IN nº 30/2009 e IN nº 22/2009)',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/arquivos-alimentacao-animal/legislacao/instrucao-normativa-no-39-de-21-de-novembro-de-2014.pdf',
+          details: 'Define legalmente o Alimento Coadjuvante (Art. 3º, III da IN nº 30/2009) como produto destinado exclusivamente a animais de companhia com distúrbios fisiológicos ou metabólicos, integralmente balanceado e incondicionalmente privado de agentes farmacológicos ativos',
+        },
+        {
+          title: 'ISFM Consensus Guidelines on the Practical Management of Diabetes Mellitus in Cats (JFMS, 2015)',
+          institution: 'Sparkes, A. H. et al. / International Society of Feline Medicine (ISFM)',
+          type: 'literatura',
+          url: 'https://journals.sagepub.com/doi/10.1177/1098612X15571880',
+          details: 'Consenso internacional sobre fisiopatologia da glicotoxicidade pancreática, dietas ricas em proteína e pobres em carboidratos (<12% a 15% EM/MS), preferência por alimentos úmidos e estratégias de remissão diabética felina',
+        },
+        {
+          title: '2018 AAHA Diabetes Management Guidelines for Dogs and Cats (JAAHA)',
+          institution: 'Behrend, E. et al. / American Animal Hospital Association (AAHA)',
+          type: 'literatura',
+          url: 'https://www.aaha.org/resources/2018-aaha-diabetes-management-guidelines-for-dogs-and-cats/',
+          details: 'Diretrizes clínicas sobre sincronização entre troca dietética para baixo carboidrato e ajuste preventivo da dose de insulina para evitar hipoglicemia aguda, além do manejo de comorbidades renais',
+        },
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details: 'Cálculo de Extrativo Não Nitrogenado (carboidratos) na Matéria Seca (MS), especificidades do metabolismo de gliconeogênese do carnívoro estrito e classificação de alimentos coadjuvantes',
+        },
+      ],
+      callToAction: {
+        title: 'Consulte o Catálogo de Dietas Coadjuvantes e Alimentos para Gatos no PetRankings',
+        text: 'Quer conferir a conversão completa para Matéria Seca (MS), o teor exato de proteína, carboidrato estimado e a composição declarada de rações secas e úmidas para gatos? Explore nosso portal.',
+        buttonText: 'Explorar Catálogo de Alimentos para Gatos',
+        buttonUrl: '/catalogo?especie=Gatos',
       },
     },
   ];
