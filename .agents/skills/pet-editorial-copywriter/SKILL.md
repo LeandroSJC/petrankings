@@ -14,6 +14,8 @@ This skill provides editorial standards, nutritional category taxonomy, and tone
 
 ## 1. Editorial Tone of Voice & Humanized Writing (Invariante 16)
 
+- **Norma Culta da Língua Portuguesa (Brasil — Regra Inegociável)**: Toda publicação deve seguir rigorosamente a norma culta do português brasileiro, com revisão gramatical obrigatória antes da publicação: ortografia oficial vigente, concordância verbal e nominal, regência, emprego correto de crase e pontuação impecável (ex.: vírgula obrigatória antes de conjunções adversativas como *"mas"*, *"porém"*, *"contudo"*, *"todavia"* e *"entretanto"*).
+- **Fácil Entendimento para Tutores Leigos (Regra Inegociável)**: Escreva sempre para tutores que **não são especialistas veterinários nem zootecnistas**. Prefira palavras claras do cotidiano e, sempre que um termo técnico ou clínico for necessário, explique-o imediatamente de forma simples e prática.
 - **Impartial & Transparent**: Objective, data-driven, strictly factual based on official manufacturer labeling and guaranteed analysis levels.
 - **Empathetic & Responsible**: Respectful of pet well-being, always reinforcing that rankings and comparative studies are market analyses and not veterinary prescriptions.
 - **Clear & Accessible**: Jargon-free explanations of complex nutritional terms (e.g. explain *Matéria Seca (MS)*, *proteína bruta*, *extrato etéreo*, *farinha de vísceras Low Ash*, *conservantes naturais tocoferóis* clearly).
