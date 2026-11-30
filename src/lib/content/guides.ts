@@ -10900,7 +10900,7 @@ export const GUIDES: GuideItem[] = [
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl:
         '/uploads/guias/racao-para-gatos-diabeticos-baixo-carboidrato-remissao-mapa.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'Ao receber o diagnóstico de diabetes mellitus em um gato, muitos tutores temem que o felino dependa de injeções diárias de insulina para o resto da vida. Explicamos como o enquadramento da IN MAPA nº 39/2014 regulamenta as rações coadjuvantes para suporte glicêmico, por que restringir carboidratos para menos de 12% a 15% na Matéria Seca ajuda o pâncreas a se recuperar da glicotoxicidade e quais cuidados evitam hipoglicemia ao trocar a dieta.',
       relatedProductSlugs: [],
@@ -11058,6 +11058,186 @@ export const GUIDES: GuideItem[] = [
         text: 'Quer conferir a conversão completa para Matéria Seca (MS), o teor exato de proteína, carboidrato estimado e a composição declarada de rações secas e úmidas para gatos? Explore nosso portal.',
         buttonText: 'Explorar Catálogo de Alimentos para Gatos',
         buttonUrl: '/catalogo?especie=Gatos',
+      },
+    },
+    {
+      slug: 'racao-cardiaca-para-caes-sodio-taurina-omega-3-in-mapa-39-2014',
+      title: 'Ração cardíaca para cães: Por que sódio, taurina e ômega-3 importam pelo MAPA?',
+      subtitle:
+        'Como a restrição graduada de sódio, o aporte de taurina e L-carnitina e o ômega-3 EPA/DHA combatem a retenção de líquidos e a caquexia cardíaca segundo o Consenso ACVIM e a IN MAPA nº 39/2014.',
+      cluster: 'Dietas Coadjuvantes & Clínica',
+      speciesTarget: 'Cães',
+      readingTimeMinutes: 8,
+      publishedAt: '2026-11-30',
+      updatedAt: '2026-11-30',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl:
+        '/uploads/guias/racao-cardiaca-para-caes-sodio-taurina-omega-3-in-mapa-39-2014.webp',
+      isFeatured: true,
+      summary:
+        'Quando um cão idoso recebe o diagnóstico de sopro no coração, doença da valva mitral ou cardiomiopatia dilatada, o tutor costuma achar que a ração coadjuvante cardíaca serve apenas para "cortar o sal". Explicamos o enquadramento da IN MAPA nº 39/2014, por que a restrição de sódio varia conforme o estágio clínico do Consenso ACVIM e como a taurina, a L-carnitina e o ômega-3 marinho protegem o músculo cardíaco e evitam a perda de massa muscular.',
+      relatedProductSlugs: [],
+      sections: [
+        {
+          id: 'restricao-de-sodio-por-estagio-consenso-acvim',
+          heading: '1. Muito além de "cortar o sal": Quando restringir o sódio na doença cardíaca?',
+          paragraphs: [
+            'Ouvir no consultório que o seu cão tem um sopro no coração (geralmente causado pela Doença Mixomatosa da Valva Mitral, responsável por cerca de 75% das cardiopatias em raças pequenas e idosas como Shih Tzu, Poodle, Yorkshire, Maltês e Dachshund) levanta imediatamente a dúvida sobre o comedouro: é preciso trocar logo para uma ração cardíaca?',
+            'Segundo o Consenso Internacional de Cardiologia do Colégio Americano de Medicina Interna Veterinária (ACVIM, Keene et al., 2019), o controle do sódio na dieta acompanha exatamente o estágio clínico do animal, e não funciona como uma regra única igual para todos os cães.',
+            'Nos estágios iniciais em que há sopro mas o coração ainda compensa bem sem acúmulo de líquido (estágio B2), o objetivo principal é uma restrição moderada de sódio, cortando petiscos salgados e mantendo proteínas de alta qualidade. Já nos estágios avançados com Insuficiência Cardíaca Congestiva (estágios C e D, quando há risco de edema pulmonar ou acúmulo de líquido no abdômen), o excesso de sódio puxa água para a circulação e sobrecarrega ainda mais o coração.',
+            'Nesses quadros congestivos, a ração coadjuvante cardíaca reduz o sódio para a faixa restrita de 0,15% a 0,30% em Matéria Seca (menos da metade de muitas rações comuns e uma fração mínima frente aos bifinhos industriais), aliviando a pressão nos vasos pulmonares sem prejudicar o sabor da refeição.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'O que define a ração cardíaca pela IN MAPA nº 39/2014?',
+            text: 'Pelo Art. 2º da Instrução Normativa MAPA nº 39/2014 (que atualizou o Art. 3º, III da IN nº 30/2009), todo Alimento Coadjuvante é formulado exclusivamente para cães com distúrbios fisiológicos ou metabólicos específicos e é incondicionalmente privado de qualquer princípio farmacológico ativo. A ração cardíaca nunca substitui os medicamentos prescritos pelo cardiologista veterinário; ela potencializa a resposta clínica reduzindo a retenção hídrica e nutrindo o miocárdio.',
+          },
+        },
+        {
+          id: 'taurina-l-carnitina-e-energia-do-miocardio',
+          heading: '2. Taurina e L-carnitina: O combustível celular para o coração bater com força',
+          paragraphs: [
+            'Muitos tutores associam a taurina exclusivamente aos gatos, mas na cardiologia canina esse aminoácido ocupa papel central. Embora cães saudáveis consigam sintetizar taurina no fígado a partir de metionina e cisteína, certas raças (como Cocker Spaniel, Golden Retriever, Terra Nova e cães de grande porte com Cardiomiopatia Dilatada) apresentam maior vulnerabilidade à deficiência cardíaca de taurina.',
+            'Dentro das células do músculo cardíaco (cardiomiócitos), a taurina regula o fluxo de íons de cálcio necessários para cada contração ritmada do coração e atua como antioxidante contra o estresse celular.',
+            'Ao lado dela atua a L-carnitina, um composto derivado de aminoácidos responsável por transportar ácidos graxos de cadeia longa para dentro das mitocôndrias (as usinas de energia das células). Como o coração bate sem parar 24 horas por dia e utiliza gordura como sua principal fonte energética, a falta de L-carnitina reduz a força de bombeamento do músculo cardíaco.',
+            'Por isso, as dietas coadjuvantes cardíacas registradas no MAPA incluem níveis suplementares elevados de taurina e L-carnitina diretamente na matriz nutricional, garantindo suporte contínuo tanto em doenças valvares quanto em cardiomiopatias dilatadas.',
+          ],
+          table: {
+            caption:
+              'Confronto bromatológico em Matéria Seca (MS): Ração Adulto Comum vs Ração Sênior Manutenção vs Coadjuvante Cardíaca (Base: Consenso ACVIM, Tufts Cardiac Nutrition e ABINPET 11ª Ed.)',
+            headers: [
+              'Nutriente em Matéria Seca (MS)',
+              'Ração Adulto Comum',
+              'Ração Sênior Manutenção',
+              'Coadjuvante Cardíaca (IN MAPA nº 39/2014)',
+            ],
+            rows: [
+              [
+                'Teor de Sódio (Na em MS)',
+                '0,40% a 0,65% em MS',
+                '0,30% a 0,50% em MS',
+                'Restrito: 0,15% a 0,30% em MS (evita edema)',
+              ],
+              [
+                'Taurina e L-Carnitina',
+                'Níveis basais ou ausentes',
+                'Suplementação leve de manutenção',
+                'Altamente reforçadas (suporte ao miocárdio)',
+              ],
+              [
+                'Ômega-3 Marinho (EPA + DHA)',
+                'Baixo a moderado',
+                'Moderado (foco articular/pele)',
+                'Elevado (ação anti-inflamatória contra caquexia)',
+              ],
+              [
+                'Potássio e Magnésio',
+                'Padrão de manutenção',
+                'Padrão de manutenção',
+                'Calibrados para compensar perdas por diuréticos',
+              ],
+              [
+                'Proteína de Alto Valor Biológico',
+                '24% a 30% em MS',
+                '24% a 28% em MS',
+                'Preservada (>= 25% a 30% MS) contra perda muscular',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'omega-3-epa-dha-combate-caquexia-cardiaca',
+          heading: '3. O perigo silencioso da caquexia cardíaca: Por que o ômega-3 e a proteína salvam músculos?',
+          paragraphs: [
+            'Um dos sinais mais angustiantes na evolução da insuficiência cardíaca canina é a chamada caquexia cardíaca. Diferentemente do emagrecimento simples por comer pouco, o cão cardiopata passa a perder rapidamente a musculatura das costas, da cabeça e dos quadris mesmo quando ainda mantém alguma gordura na barriga.',
+            'Pesquisas clássicas da Universidade Tufts (Freeman et al., nos Estados Unidos) demonstraram que essa perda muscular é disparada por substâncias inflamatórias liberadas pelo próprio organismo em resposta à falha do coração (como o fator de necrose tumoral alfa e a interleucina-1), que aumentam o gasto de energia e tiram o apetite do animal.',
+            'É exatamente contra essa inflamação crônica que os ácidos graxos ômega-3 de origem marinha (EPA e DHA extraídos de óleo de peixe purificado) fazem diferença clínica real: eles diminuem a produção dessas citocinas inflamatórias, ajudam a preservar a massa muscular magra, melhoram o apetite e oferecem efeito estabilizador contra arritmias.',
+            'Outro ponto vital confirmado pelo Consenso ACVIM é nunca restringir a proteína do cão cardíaco sem que haja doença renal grave associada. Cortar proteína de um cardiopata acelera a perda de músculo e reduz diretamente a expectativa de vida do animal.',
+          ],
+          callout: {
+            type: 'atencao',
+            title: 'O inimigo oculto na cozinha: Queijo, presunto e bifinhos anulam a ração cardíaca',
+            text: 'De nada adianta investir em uma ração coadjuvante cardíaca com baixo teor de sódio se o tutor usar um pedaço de queijo branco, peito de peru, salsicha ou bifinho industrializado para esconder o comprimido do coração. Um único cubinho de queijo ou embutido pode entregar mais sódio do que toda a porção diária da ração cardíaca, desencadeando tosse noturna e acúmulo de líquido nos pulmões.',
+          },
+        },
+        {
+          id: 'como-dar-comprimidos-e-preservar-apetite-cardiopata',
+          heading: '4. Como administrar remédios e lidar com a falta de apetite no cão cardiopata?',
+          paragraphs: [
+            'Cães com insuficiência cardíaca avançada frequentemente tomam de três a seis comprimidos por dia (diuréticos, vasodilatadores e protetores cardíacos) e podem apresentar apetite seletivo ou enjoo matinal.',
+            'Para esconder os comprimidos sem sabotar a restrição de sódio, substitua queijos, pão e frios por alternativas com sódio praticamente nulo: um pedacinho pequeno de banana amassada, um cubinho de peito de frango cozido apenas em água pura sem sal ou uma bolinha moldada com a própria versão úmida (lata) da ração coadjuvante cardíaca.',
+            'Outro cuidado essencial está nos minerais potássio e magnésio. Dependendo dos remédios usados (a furosemida costuma eliminar potássio na urina, enquanto a espironolactona e o benazepril podem retê-lo), o médico veterinário acompanha os exames de sangue para garantir que o nível de potássio da dieta escolhida esteja perfeitamente alinhado ao tratamento.',
+            'Por fim, se o cão cardiopata demonstrar enjoo da ração seca, amornar levemente o alimento com um pouco de água filtrada morna ou dividir a dose diária em 3 a 4 pequenas refeições evita que o estômago cheio pressione o diafragma e melhora o conforto respiratório.',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'Acompanhe o Escore de Massa Muscular (EMM) em casa toda semana',
+            text: 'Mais importante do que olhar apenas o peso na balança (que pode parecer estável ou até subir por retenção de líquido no abdômen), passe as mãos suavemente sobre a coluna lombar, o topo da cabeça e os ossos do quadril do seu cão. Se notar os ossos ficando mais pontudos ao toque, avise imediatamente o cardiologista veterinário para revisar a ingestão calórica e proteica.',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'Um cão saudável ou com sopro muito inicial (estágio B1) deve comer ração cardíaca por prevenção?',
+          a: 'Não. Segundo o Consenso ACVIM, a restrição severa de sódio em cães saudáveis ou em estágio B1 (sem aumento das câmaras cardíacas) não impede a progressão da doença valvar e pode ativar desnecessariamente hormônios que retêm sódio (sistema renina-angiotensina-aldosterona). A ração coadjuvante cardíaca deve ser introduzida apenas quando o cardiologista veterinário indicar conforme o ecocardiograma.',
+        },
+        {
+          q: 'E se o meu cão idoso tiver doença cardíaca e Doença Renal Crônica ao mesmo tempo?',
+          a: 'Essa condição combinada (síndrome cardiorrenal) é muito comum em cães sêniores. A escolha entre ração cardíaca, ração renal (que também possui sódio controlado e restrição de fósforo) ou alimentação natural formulada sob medida depende dos exames de ureia, creatinina, fósforo e potássio, devendo ser definida em conjunto pelo cardiologista e pelo nutrólogo veterinário.',
+        },
+        {
+          q: 'A ração sem grãos (Grain Free) causa doença cardíaca em cães?',
+          a: 'Nos últimos anos, investigações da FDA nos Estados Unidos e de cardiologistas veterinários apontaram uma associação entre certas dietas Grain Free ricas em leguminosas (ervilha, lentilha e grão-de-bico em alta proporção no topo do rótulo) e casos de cardiomiopatia dilatada (CMD) não hereditária em cães. Por segurança, para cães cardiopatas ou de raças predispostas, recomenda-se priorizar fórmulas com grãos tradicionais ou dietas coadjuvantes cardíacas validadas clinicamente.',
+        },
+        {
+          q: 'Devo restringir a água do cão cardiopata para evitar líquido no pulmão?',
+          a: 'Jamais restrinja a água de um cão cardiopata. Mesmo quando o animal usa diuréticos e tem histórico de edema pulmonar, água limpa e fresca deve ficar disponível 24 horas por dia; restringir água provoca desidratação grave, piora a função dos rins e agrava a insuficiência cardíaca.',
+        },
+      ],
+      conclusion:
+        'A ração coadjuvante cardíaca, regulamentada pela IN MAPA nº 39/2014 sem adição de fármacos, atua em múltiplas frentes para prolongar a qualidade de vida de cães com doença valvar ou cardiomiopatia. Ao combinar restrição graduada de sódio (evitando retenção hídrica), níveis terapêuticos de taurina e L-carnitina para o músculo cardíaco, ajuste de potássio e magnésio e alta dose de ômega-3 marinho (EPA e DHA) contra a caquexia, ela potencializa o tratamento clínico. Siga sempre o estadiamento do cardiologista veterinário, corte petiscos salgados ao dar os comprimidos e mantenha água fresca sempre liberada.',
+      references: [
+        {
+          title: 'ACVIM Consensus Guidelines for the Diagnosis and Treatment of Myxomatous Mitral Valve Disease in Dogs (JVIM, 2019)',
+          institution: 'Keene, B. W. et al. / American College of Veterinary Internal Medicine (ACVIM)',
+          type: 'literatura',
+          url: 'https://onlinelibrary.wiley.com/doi/10.1111/jvim.15488',
+          details: 'Diretrizes internacionais de cardiologia veterinária sobre estadiamento clínico (B1, B2, C e D), manejo dietético graduado de sódio, preservação proteica contra caquexia cardíaca e suplementação de ômega-3',
+        },
+        {
+          title: 'Instrução Normativa MAPA nº 39, de 21 de novembro de 2014 (alterando IN nº 30/2009)',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/arquivos-alimentacao-animal/legislacao/instrucao-normativa-no-39-de-21-de-novembro-de-2014.pdf',
+          details: 'Enquadramento normativo de Alimentos Coadjuvantes para animais de companhia com distúrbios fisiológicos ou metabólicos, integralmente balanceados e isentos de princípios farmacológicos ativos',
+        },
+        {
+          title: 'Cachexia and Sarcopenia: Emerging Syndromes of Importance in Dogs and Cats (JVIM)',
+          institution: 'Freeman, L. M. / Cummings School of Veterinary Medicine at Tufts University',
+          type: 'estudo',
+          url: 'https://pubmed.ncbi.nlm.nih.gov/22111652/',
+          details: 'Mecanismos inflamatórios da caquexia cardíaca canina (TNF-alfa e IL-1), papel dos ácidos graxos ômega-3 (EPA e DHA) e monitoramento do Escore de Massa Muscular (EMM)',
+        },
+        {
+          title: 'WSAVA Global Nutrition Guidelines: Muscle Condition Score & Cardiac Nutrition',
+          institution: 'World Small Animal Veterinary Association (WSAVA)',
+          type: 'literatura',
+          url: 'https://wsava.org/global-guidelines/global-nutrition-guidelines/',
+          details: 'Protocolo clínico de avaliação do Escore de Massa Muscular (EMM) e orientações sobre administração de medicamentos sem excesso de sódio em cães cardiopatas',
+        },
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details: 'Conversão de níveis de sódio, potássio, taurina e ômega-3 para Matéria Seca (MS) e diretrizes zootécnicas para alimentos coadjuvantes',
+        },
+      ],
+      callToAction: {
+        title: 'Explore o Catálogo de Dietas Coadjuvantes e Rações para Cães no PetRankings',
+        text: 'Quer conferir os níveis de garantia convertidos para Matéria Seca (MS), o teor exato de sódio e a ficha técnica oficial das linhas clínicas e de manutenção? Acesse nosso catálogo.',
+        buttonText: 'Explorar Catálogo de Alimentos para Cães',
+        buttonUrl: '/catalogo?especie=Caes',
       },
     },
   ];
