@@ -11270,7 +11270,7 @@ export const GUIDES: GuideItem[] = [
             'Quem entra no pet shop procurando uma ração natural sem milho, sem soja e sem trigo (o chamado formato Grain Free, livre de cereais) para um gato castrado quase sempre termina comparando dois pacotes brasileiros muito parecidos: a Biofresh (fabricada pela BRF Pet) e a Fórmula Natural Fresh Meat (fabricada pela Adimax).',
             'As duas marcas compartilham uma base moderna e limpa para a rotina do gato. Nenhuma delas utiliza ingredientes transgênicos (por isso ambas ficam livres do triângulo amarelo com a letra "T" previsto no Decreto nº 4.680/2003), corantes artificiais ou conservantes químicos como BHA e BHT. A proteção contra o ranço das gorduras é feita com antioxidantes naturais, como concentrado de tocoferóis (vitamina E) e extrato de alecrim.',
             'Outro ponto em comum está no cuidado com a rotina pós-castração. Tanto a Biofresh quanto a Fórmula Natural Fresh Meat incluem taurina (aminoácido essencial que o gato não produz sozinho e que protege o coração e a visão), L-carnitina (que ajuda o organismo a queimar gordura com mais eficiência) e DL-metionina junto a acidificantes urinários para ajudar a manter o pH da urina sob controle.',
-            'Quando avaliamos as fichas oficiais no Motor Determinístico V5 do PetRankings, as duas linhas chegam exatamente à mesma pontuação final: 80 pontos (Nível Prata). Contudo, cada marca constrói essa nota por caminhos opostos, e entender essa diferença evita pagar caro por uma fórmula que não combina com as prioridades do seu gato.',
+            'Quando comparamos as fichas oficiais na avaliação técnica do PetRankings, as duas linhas chegam exatamente à mesma pontuação final: 80 pontos (Nível Prata). Contudo, cada marca constrói essa nota por caminhos opostos, e entender essa diferença evita pagar caro por uma fórmula que não combina com as prioridades do seu gato.',
           ],
           callout: {
             type: 'dica',
@@ -11393,7 +11393,7 @@ export const GUIDES: GuideItem[] = [
       faq: [
         {
           q: 'Por que Biofresh e Fórmula Natural Fresh Meat empatam com 80 pontos se a proteína é diferente?',
-          a: 'Porque o Motor V5 do PetRankings avalia quatro pilares independentes: Conformidade na Matéria Seca (40 pts), Balanço Cálcio:Fósforo (20 pts), Ingredientes Principais (25 pts) e Transparência e Atributos (15 pts). Ambas atingem o teto de proteína para a pontuação máxima do Pilar 1 (35/40 após o pequeno desconto por cinzas acima de 8% MS) e gabaritam a Transparência (15/15). A Biofresh vence no Balanço Ca:P (20/20 contra 10/20), enquanto a Fórmula Natural Fresh Meat vence nos Ingredientes Principais (20/25 contra 10/25).',
+          a: 'Porque a avaliação técnica do PetRankings analisa quatro pilares independentes: Conformidade na Matéria Seca (40 pts), Balanço Cálcio:Fósforo (20 pts), Ingredientes Principais (25 pts) e Transparência e Atributos (15 pts). Ambas atingem o teto de proteína para a pontuação máxima do Pilar 1 (35/40 após o pequeno desconto por cinzas acima de 8% MS) e gabaritam a Transparência (15/15). A Biofresh vence no Balanço Ca:P (20/20 contra 10/20), enquanto a Fórmula Natural Fresh Meat vence nos Ingredientes Principais (20/25 contra 10/25).',
         },
         {
           q: 'Alguma das duas linhas usa conservantes artificiais (BHA/BHT) ou milho transgênico?',
