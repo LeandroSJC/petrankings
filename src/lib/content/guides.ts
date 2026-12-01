@@ -11073,7 +11073,7 @@ export const GUIDES: GuideItem[] = [
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl:
         '/uploads/guias/racao-cardiaca-para-caes-sodio-taurina-omega-3-in-mapa-39-2014.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'Quando um cão idoso recebe o diagnóstico de sopro no coração, doença da valva mitral ou cardiomiopatia dilatada, o tutor costuma achar que a ração coadjuvante cardíaca serve apenas para "cortar o sal". Explicamos o enquadramento da IN MAPA nº 39/2014, por que a restrição de sódio varia conforme o estágio clínico do Consenso ACVIM e como a taurina, a L-carnitina e o ômega-3 marinho protegem o músculo cardíaco e evitam a perda de massa muscular.',
       relatedProductSlugs: [],
@@ -11238,6 +11238,228 @@ export const GUIDES: GuideItem[] = [
         text: 'Quer conferir os níveis de garantia convertidos para Matéria Seca (MS), o teor exato de sódio e a ficha técnica oficial das linhas clínicas e de manutenção? Acesse nosso catálogo.',
         buttonText: 'Explorar Catálogo de Alimentos para Cães',
         buttonUrl: '/catalogo?especie=Caes',
+      },
+    },
+    {
+      slug: 'biofresh-vs-formula-natural-fresh-meat-gatos-castrados',
+      title: 'Biofresh vs Fórmula Natural Fresh Meat Gatos: O que muda além da carne fresca?',
+      subtitle:
+        'Confronto técnico em Matéria Seca (MS) entre duas linhas Super Premium Natural sem grãos para gatos castrados: teor real de proteína, minerais para os rins, ingredientes principais e aditivos funcionais.',
+      cluster: 'Duelo de Marcas',
+      speciesTarget: 'Gatos',
+      readingTimeMinutes: 8,
+      publishedAt: '2026-12-01',
+      updatedAt: '2026-12-01',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl:
+        '/uploads/guias/biofresh-vs-formula-natural-fresh-meat-gatos-castrados.webp',
+      isFeatured: true,
+      summary:
+        'Na prateleira de rações naturais sem grãos para gatos castrados, Biofresh (BRF Pet) e Fórmula Natural Fresh Meat (Adimax) disputam a atenção do tutor com embalagens modernas, promessa de carne fresca e conservação natural. Colocamos as fichas oficiais das duas marcas lado a lado para mostrar por que ambas empatam com 80 pontos no PetRankings, mas entregam vantagens bem diferentes para os rins, para os dentes e para a digestão do felino.',
+      relatedProductSlugs: [
+        'gato-castrado-sabor-salmao',
+        'gato-castrado-sabor-frango',
+        'formula-natural-fresh-meat-gatos-castrados-sabor-salmao',
+        'formula-natural-fresh-meat-gatos-castrados-sabor-carne',
+      ],
+      sections: [
+        {
+          id: 'o-que-biofresh-e-formula-natural-fresh-meat-tem-em-comum',
+          heading: '1. Duas potências sem grãos e com carne fresca: O que ambas oferecem de partida?',
+          paragraphs: [
+            'Quem entra no pet shop procurando uma ração natural sem milho, sem soja e sem trigo (o chamado formato Grain Free, livre de cereais) para um gato castrado quase sempre termina comparando dois pacotes brasileiros muito parecidos: a Biofresh (fabricada pela BRF Pet) e a Fórmula Natural Fresh Meat (fabricada pela Adimax).',
+            'As duas marcas compartilham uma base moderna e limpa para a rotina do gato. Nenhuma delas utiliza ingredientes transgênicos (por isso ambas ficam livres do triângulo amarelo com a letra "T" previsto no Decreto nº 4.680/2003), corantes artificiais ou conservantes químicos como BHA e BHT. A proteção contra o ranço das gorduras é feita com antioxidantes naturais, como concentrado de tocoferóis (vitamina E) e extrato de alecrim.',
+            'Outro ponto em comum está no cuidado com a rotina pós-castração. Tanto a Biofresh quanto a Fórmula Natural Fresh Meat incluem taurina (aminoácido essencial que o gato não produz sozinho e que protege o coração e a visão), L-carnitina (que ajuda o organismo a queimar gordura com mais eficiência) e DL-metionina junto a acidificantes urinários para ajudar a manter o pH da urina sob controle.',
+            'Quando avaliamos as fichas oficiais no Motor Determinístico V5 do PetRankings, as duas linhas chegam exatamente à mesma pontuação final: 80 pontos (Nível Prata). Contudo, cada marca constrói essa nota por caminhos opostos, e entender essa diferença evita pagar caro por uma fórmula que não combina com as prioridades do seu gato.',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'Empate na nota geral, mas prioridades diferentes no comedouro',
+            text: 'Tanto a Biofresh Gatos Castrados (Frango e Salmão) quanto a Fórmula Natural Fresh Meat Gatos Castrados (Salmão e Carne) alcançam 80 pontos na avaliação técnica. Enquanto a Biofresh ganha vantagem na quantidade de proteína, no menor teor de fósforo e no equilíbrio entre cálcio e fósforo, a Fórmula Natural Fresh Meat pontua melhor na sequência imediata dos dois primeiros ingredientes animais do rótulo.',
+          },
+        },
+        {
+          id: 'confronto-materia-seca-proteina-gordura-e-minerais',
+          heading: '2. Proteína, gordura e minerais na Matéria Seca (MS): O que os números revelam?',
+          paragraphs: [
+            'Para comparar duas rações de forma justa, os nutricionistas retiram a água do cálculo e analisam os nutrientes na chamada Matéria Seca (MS), que mostra o que realmente nutre o animal depois de descontada a umidade. Nesse confronto, a conta é direta: tanto a Biofresh quanto a Fórmula Natural Fresh Meat declaram no máximo 9,0% de umidade, o que significa 91,0% de Matéria Seca útil em cada grão.',
+            'Na Proteína Bruta (nutriente fundamental para preservar a musculatura firme do gato, que é um carnívoro estrito), a Biofresh abre uma folga relevante: entrega 50,55% em Matéria Seca (46,0% no rótulo), tanto no sabor Frango quanto no sabor Salmão. A Fórmula Natural Fresh Meat também trabalha em um patamar elevado, com 43,96% em Matéria Seca (40,0% no rótulo) nos sabores Salmão e Carne. Ambas superam com tranquilidade o mínimo recomendado pela 11ª Edição do Manual ABINPET para gatos adultos (26% a 30% em MS).',
+            'No Extrato Etéreo (as gorduras boas que fornecem energia, deixam o grão saboroso e dão brilho à pelagem), o resultado é um empate exato: 13,19% em Matéria Seca (12,0% no rótulo) nas duas marcas. Esse teor moderado de gordura ajuda o gato castrado a se sentir satisfeito sem acumular peso com facilidade.',
+            'Já nas fibras (Matéria Fibrosa), a Biofresh trabalha com um teto mais alto: 6,59% em MS (6,0% no rótulo), contra 4,95% em MS (4,5% no rótulo) da Fórmula Natural Fresh Meat. Na prática, mais fibra combinada a polpa de beterraba e celulose em pó favorece a saciedade e ajuda o gato a eliminar pelos engolidos durante a lambedura diária.',
+          ],
+          table: {
+            caption:
+              'Confronto bromatológico em Matéria Seca (MS): Biofresh Gatos Castrados vs Fórmula Natural Fresh Meat Gatos Castrados',
+            headers: [
+              'Parâmetro Analisado',
+              'Biofresh Gatos Castrados (Frango / Salmão)',
+              'Fórmula Natural Fresh Meat Castrados (Salmão / Carne)',
+            ],
+            rows: [
+              [
+                'Umidade Máxima / Base Seca',
+                '9,0% (91,0% de Matéria Seca)',
+                '9,0% (91,0% de Matéria Seca)',
+              ],
+              [
+                'Proteína Bruta (Mín. MS)',
+                '50,55% MS (46,0% MN)',
+                '43,96% MS (40,0% MN)',
+              ],
+              [
+                'Extrato Etéreo / Gordura (Mín. MS)',
+                '13,19% MS (12,0% MN)',
+                '13,19% MS (12,0% MN)',
+              ],
+              [
+                'Matéria Fibrosa (Máx. MS)',
+                '6,59% MS (6,0% MN)',
+                '4,95% MS (4,5% MN)',
+              ],
+              [
+                'Matéria Mineral / Cinzas (Máx. MS)',
+                '8,24% MS (7,5% MN)',
+                '8,79% MS (8,0% MN)',
+              ],
+              [
+                'Fósforo (Mín. MS)',
+                '0,77% MS (0,70% MN)',
+                '0,98% MS (0,89% MN)',
+              ],
+              [
+                'Cálcio (Faixa MN) e Relação Ca:P',
+                '0,80% a 1,40% MN (Ca:P de 1,14:1 a 2,00:1)',
+                '0,95% a 1,65% MN (Ca:P de 1,07:1 a 1,85:1)',
+              ],
+              [
+                'Sódio (Mín. MS)',
+                '0,33% MS (0,30% MN)',
+                '0,38% MS (0,35% MN)',
+              ],
+              [
+                'Ômega-3 (Mín. MS)',
+                '0,31% MS (0,28% MN)',
+                '0,33% MS (0,30% MN)',
+              ],
+              [
+                'Conservantes / Transgênicos (OGM)',
+                '100% Naturais / Livre de OGM',
+                '100% Naturais / Livre de OGM',
+              ],
+              [
+                'Nota Técnica PetRankings',
+                '80 pontos (Nível Prata)',
+                '80 pontos (Nível Prata)',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'raio-x-ingredientes-carne-fresca-cms-e-torresmo',
+          heading: '3. O que significa "carne fresca" no rótulo das duas marcas?',
+          paragraphs: [
+            'Pela Instrução Normativa nº 22/2009 do MAPA, a lista de ingredientes de toda ração precisa aparecer em ordem decrescente de peso antes do cozimento. Como a carne fresca tem cerca de 70% de água natural, ela pesa bastante na hora de entrar na fábrica e ocupa facilmente o primeiro lugar do rótulo, mas perde boa parte desse volume quando o grão é seco no forno.',
+            'Outro detalhe importante que aparece nas fichas técnicas oficiais das duas marcas é a presença de Carne Mecanicamente Separada (CMS), que é a pasta de carne retirada junto aos ossos após a separação dos cortes nobres. Na Biofresh, o primeiro item é a "Seleção de carnes frescas" (mínimo de 20%), que combina peito de frango, carne de peixes, fígado de aves e CMS de aves ou de salmão. Na Fórmula Natural Fresh Meat, o primeiro item é "Carnes e miúdos selecionados", composto por CMS de salmão (10%) ou CMS de bovino (8%), CMS de frango e fígado de frango.',
+            'É justamente a partir do segundo ingrediente que as duas receitas se separam na pontuação do PetRankings. A Fórmula Natural Fresh Meat coloca imediatamente a farinha de torresmo (proteína suína concentrada de ótima absorção) em segundo lugar e a farinha de vísceras de aves em terceiro, somando 20 de 25 pontos no Pilar de Ingredientes Principais.',
+            'A Biofresh também usa farinha de torresmo, farinha de vísceras de aves e ovo em pó para sustentar seus 46% de proteína, mas declara antes deles a "Seleção de frutas, vegetais e ervas frescas" (mínimo de 2%) e o óleo de peixes, ficando com 10 de 25 pontos nesse pilar específico. Nos carboidratos sem grãos, ambas dispensam o milho e o arroz, utilizando farinha de mandioca e ervilha (além de fécula de batata e batata-doce ou abóbora na linha da Adimax).',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'Por que a farinha de torresmo aparece nas duas receitas?',
+            text: 'Apesar do nome lembrar petisco de bar, a farinha de torresmo usada na nutrição pet não é fritura gordurosa. Trata-se de proteína animal suína purificada, com altíssima digestibilidade e baixíssimo teor de cinzas (ossos), usada por marcas Super Premium para elevar a proteína real do grão sem sobrecarregar os rins com excesso de minerais.',
+          },
+        },
+        {
+          id: 'minerais-rins-trato-urinario-e-aditivos-funcionais',
+          heading: '4. Proteção para rins, dentes e intestino: Onde cada pacote se destaca?',
+          paragraphs: [
+            'Para gatos castrados, o controle de minerais costuma ser ainda mais decisivo do que o excesso de proteína. A Matéria Mineral (também chamada de cinzas) mede o total de minerais presentes no alimento, e teores mais enxutos reduzem o esforço dos rins e o risco de cristais na bexiga ao longo dos anos. Nesse critério, a Biofresh leva vantagem: registra 8,24% de cinzas em Matéria Seca (7,5% no rótulo), contra 8,79% em MS (8,0% no rótulo) da Fórmula Natural Fresh Meat.',
+            'A diferença fica ainda mais clara quando olhamos para o fósforo e para o equilíbrio entre cálcio e fósforo (relação Ca:P). A Biofresh trabalha com fósforo mínimo bem mais baixo (0,77% MS contra 0,98% MS da concorrente) e mantém o cálcio entre 0,80% e 1,40% no rótulo, garantindo uma relação Ca:P ideal de 1,14:1 no mínimo (pontuação máxima de 20 em 20 pontos nesse pilar). Já a Fórmula Natural Fresh Meat declara cálcio de 0,95% a 1,65% para 0,89% de fósforo, resultando em relação mínima de 1,07:1 (faixa aceitável de tolerância, 10 de 20 pontos).',
+            'Nos cuidados extras do dia a dia, cada fabricante aposta em recursos funcionais distintos. A Biofresh inclui hexametafosfato de sódio, um sal mineral que ajuda a capturar o cálcio da saliva e freia o acúmulo de tártaro nos dentes do gato, além de extrato de mirtilo (blueberry), chá verde e extrato de Yucca (que reduz o cheiro forte das fezes).',
+            'A Fórmula Natural Fresh Meat não declara hexametafosfato de sódio na fórmula de gatos castrados, mas entrega um pacote muito forte para o intestino e para a pelagem: combina três prebióticos diferentes (parede celular de levedura fonte de MOS, inulina e FOS, que alimentam as bactérias boas do intestino), biomassa de microalgas marinhas (Schizochytrium sp., rica em ômega-3 DHA), extrato de Yucca (0,04%), zeolita (mineral natural que ajuda a firmar as fezes e diminuir o odor na caixa de areia) e cúrcuma.',
+          ],
+        },
+        {
+          id: 'veredito-qual-escolher-para-seu-gato',
+          heading: '5. Veredito prático: Qual das duas escolher para o seu gato castrado?',
+          paragraphs: [
+            'Como ambas empatam com 80 pontos (Nível Prata), são livres de grãos e transgênicos e utilizam conservação 100% natural, a melhor compra depende diretamente da fase de vida e das necessidades mais sensíveis do seu felino.',
+            'A Biofresh Gatos Castrados (Frango ou Salmão) é a opção mais indicada para tutores que priorizam proteção mineral preventiva e cuidado dental: ela entrega menos fósforo (0,77% MS), menos cinzas (8,24% MS), relação cálcio-fósforo ideal (1,14:1), mais proteína (50,55% MS), mais fibras contra bolas de pelo (6,59% MS) e hexametafosfato de sódio contra o tártaro.',
+            'A Fórmula Natural Fresh Meat Gatos Castrados (Salmão ou Carne) faz mais sentido para gatos adultos saudáveis cujos tutores buscam alta concentração de proteínas animais logo nos três primeiros itens do rótulo (carnes frescas, farinha de torresmo e farinha de vísceras), combo triplo de prebióticos (MOS, FOS e inulina), zeolita para reduzir o cheiro da caixa de areia e microalgas marinhas ricas em DHA, frequentemente com preço por quilo um pouco mais competitivo nas lojas online.',
+            'Independentemente do pacote escolhido, lembre-se de que gatos castrados que comem ração seca precisam de estímulo constante à ingestão de água (com fontes, potes largos e sachês úmidos na rotina) e de troca gradual ao longo de 7 a 10 dias para evitar diarreia ou rejeição.',
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: 'Por que Biofresh e Fórmula Natural Fresh Meat empatam com 80 pontos se a proteína é diferente?',
+          a: 'Porque o Motor V5 do PetRankings avalia quatro pilares independentes: Conformidade na Matéria Seca (40 pts), Balanço Cálcio:Fósforo (20 pts), Ingredientes Principais (25 pts) e Transparência e Atributos (15 pts). Ambas atingem o teto de proteína para a pontuação máxima do Pilar 1 (35/40 após o pequeno desconto por cinzas acima de 8% MS) e gabaritam a Transparência (15/15). A Biofresh vence no Balanço Ca:P (20/20 contra 10/20), enquanto a Fórmula Natural Fresh Meat vence nos Ingredientes Principais (20/25 contra 10/25).',
+        },
+        {
+          q: 'Alguma das duas linhas usa conservantes artificiais (BHA/BHT) ou milho transgênico?',
+          a: 'Não. Tanto a Biofresh Gatos Castrados quanto a Fórmula Natural Fresh Meat Gatos Castrados são receitas Grain Free (sem milho, trigo ou soja), totalmente livres de ingredientes transgênicos e conservadas exclusivamente com antioxidantes naturais, como concentrado de tocoferóis e extrato de alecrim.',
+        },
+        {
+          q: 'Qual das duas é mais segura para o trato urinário e os rins de gatos castrados?',
+          a: 'Ambas contam com DL-metionina e reguladores de acidez para ajudar a manter o pH urinário adequado. No perfil mineral, porém, a Biofresh leva vantagem preventiva por apresentar teor menor de fósforo (0,77% MS contra 0,98% MS), menos cinzas minerais (8,24% MS contra 8,79% MS) e relação cálcio-fósforo mais estável (1,14:1 no piso). Vale reforçar que nenhuma das duas substitui uma ração coadjuvante renal ou urinária quando o gato já tem diagnóstico veterinário.',
+        },
+        {
+          q: 'A diferença entre os sabores (Frango, Salmão ou Carne) muda a nota das marcas?',
+          a: 'Não. Na Biofresh Gatos Castrados, tanto o sabor Frango quanto o sabor Salmão mantêm exatamente os mesmos níveis de garantia (46% de proteína, 12% de gordura, 7,5% de cinzas e 0,70% de fósforo), alcançando 80 pontos cada. O mesmo ocorre na Fórmula Natural Fresh Meat Gatos Castrados, em que os sabores Salmão e Carne compartilham os mesmos níveis (40% de proteína, 12% de gordura, 8,0% de cinzas e 0,89% de fósforo) e empatam em 80 pontos.',
+        },
+      ],
+      conclusion:
+        'Biofresh e Fórmula Natural Fresh Meat justificam a boa reputação que conquistaram entre os tutores de gatos castrados: entregam fórmulas sem grãos, livres de transgênicos e protegidas apenas com antioxidantes naturais, alcançando empate técnico de 80 pontos (Nível Prata) na análise do PetRankings. A Biofresh é a escolha mais forte para quem busca fósforo e cinzas mais baixos, maior teor de proteína e fibras e proteção contra o tártaro com hexametafosfato de sódio. A Fórmula Natural Fresh Meat se destaca pela densidade imediata de ingredientes animais no topo do rótulo, pelo trio de prebióticos com zeolita para o conforto intestinal e pela inclusão de microalgas ricas em DHA.',
+      references: [
+        {
+          title:
+            'Ficha Técnica Oficial: Biofresh Gatos Castrados (Salmão e Frango, Alecrim, Chá Verde e Blueberry)',
+          institution: 'BRF Pet S.A.',
+          type: 'rotulagem',
+          url: 'https://www.biofreshpet.com.br/pt/gatos/gato-castrado-sabor-salmao',
+          details:
+            'Níveis de garantia em 9,0% de umidade máxima (46,0% PB, 12,0% EE, 6,0% FB, 7,5% MM, Ca 0,80% a 1,40%, P 0,70%, Na 0,30%, Ômega-3 0,28%, Taurina 2.500 mg/kg, pH urinário 6,2 a 6,8 e 3.810 kcal/kg) e composição básica custodiados em HTML no PetRankings',
+        },
+        {
+          title:
+            'Ficha Técnica Oficial: Fórmula Natural Fresh Meat Gatos Castrados (Salmão, Abóbora e Cúrcuma / Carne, Batata-doce e Cúrcuma)',
+          institution: 'Adimax Indústria e Comércio de Alimentos Ltda',
+          type: 'rotulagem',
+          url: 'https://adimax.com.br/produto/formula-natural-fresh-meat-gatos-castrados-sabor-salmao/',
+          details:
+            'Níveis de garantia em 9,0% de umidade máxima (40,0% PB, 12,0% EE, 4,5% FB, 8,0% MM, Ca 0,95% a 1,65%, P 0,89%, Na 0,35%, Ômega-3 0,30%) e composição básica com conservação 100% natural e livre de OGM custodiados em HTML no PetRankings',
+        },
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution:
+            'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details:
+            'Conversão de garantias nutricionais para Matéria Seca (MS), exigências proteicas e relação cálcio-fósforo para felinos adultos em manutenção',
+        },
+        {
+          title: 'Instrução Normativa MAPA nº 22, de 2 de junho de 2009',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal',
+          details:
+            'Regulamento técnico de rotulagem de produtos destinados à alimentação animal e obrigatoriedade de declaração dos ingredientes em ordem decrescente de inclusão',
+        },
+        {
+          title: 'Decreto Federal nº 4.680, de 24 de abril de 2003',
+          institution: 'Presidência da República (Brasil)',
+          type: 'regulamento',
+          url: 'https://www.planalto.gov.br/ccivil_03/decreto/2003/d4680.htm',
+          details:
+            'Direito à informação do consumidor sobre alimentos que contenham ou sejam produzidos a partir de organismos geneticamente modificados (OGM) acima do limite de 1%',
+        },
+      ],
+      callToAction: {
+        title: 'Compare Biofresh, Fórmula Natural e outras rações no Ranking de Gatos',
+        text: 'Quer ver a ficha técnica completa em Matéria Seca (MS), o extrato pilar a pilar e a custódia oficial de dezenas de rações para gatos castrados? Acesse o índice completo.',
+        buttonText: 'Ver Ranking de Rações para Gatos',
+        buttonUrl: '/indice/gatos',
       },
     },
   ];
