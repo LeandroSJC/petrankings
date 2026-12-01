@@ -3,9 +3,15 @@ node_modules
 .git
 .env*
 *.log
+*.tsbuildinfo
 _backup_fichas_pdf
+_backups_nuvem
 produtos_cadastro
 biblioteca_regulatoria
+scratch
+stitch
+.gemini
+scripts/archive
 .vercel
 .vercelignore
 npm-debug.log*
