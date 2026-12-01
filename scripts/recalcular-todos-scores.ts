@@ -35,10 +35,15 @@ async function main() {
     }
 
     let parsed: any = null;
-    if (fs.existsSync(htmlPath)) {
+    const rawHtmlPath = path.join(process.cwd(), 'public', 'uploads', `raw_ficha_${p.id}.html`);
+    const candidateHtmlPath = fs.existsSync(rawHtmlPath) ? rawHtmlPath : htmlPath;
+    if (process.argv.includes('--sync-html') && candidateHtmlPath && fs.existsSync(candidateHtmlPath)) {
       try {
-        const html = fs.readFileSync(htmlPath, 'utf8');
-        parsed = parseProductFromHtml(html, p.sourceUrl);
+        const html = fs.readFileSync(candidateHtmlPath, 'utf8');
+        const isPetRankingsWrapper = html.includes('Custódia Documental & Ficha Técnica Oficial');
+        if (!isPetRankingsWrapper) {
+          parsed = parseProductFromHtml(html, p.sourceUrl);
+        }
       } catch (err) {
         // Fallback to DB fields
       }
@@ -155,6 +160,8 @@ async function main() {
             calciumMaxPct: caMax,
             omega3MinPct: omega,
             sodiumMinPct: sodio,
+            antioxidantType: antioxidant,
+            containsGmo: gmo,
             topIngredients: JSON.stringify(ingredients),
             calculatedAt: new Date(),
           },

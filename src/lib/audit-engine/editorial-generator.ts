@@ -105,11 +105,15 @@ export function generateTechnicalEditorialOpinion(params: EditorialGenerationPar
 
   // Cálculos de Matéria Seca (MS)
   const standard = getAbinpetStandard(species, lifeStage, foodType, isLight);
-  const umidade = Math.min(Math.max(umidadeMaxPct ?? 10, 0), 95);
+  const safePb = Number.isFinite(proteinaBrutaMinPct) ? proteinaBrutaMinPct : 0;
+  const umidade = Math.min(Math.max(Number.isFinite(umidadeMaxPct) ? (umidadeMaxPct as number) : 10, 0), 95);
   const fatorMS = (100 - umidade) / 100;
   const divisor = fatorMS > 0 ? fatorMS : 1;
-  const pbMS = Number((proteinaBrutaMinPct / divisor).toFixed(2));
-  const eeMS = extratoEtereoMinPct !== undefined ? Number((extratoEtereoMinPct / divisor).toFixed(2)) : null;
+  const pbMS = Number((safePb / divisor).toFixed(2));
+  const eeMS =
+    extratoEtereoMinPct !== undefined && Number.isFinite(extratoEtereoMinPct)
+      ? Number((extratoEtereoMinPct / divisor).toFixed(2))
+      : null;
   const caMaxMS = calcioMaxPct ? Number((calcioMaxPct / divisor).toFixed(2)) : null;
   const caMinMS = calcioMinPct ? Number((calcioMinPct / divisor).toFixed(2)) : null;
   const fosfMS = fosforoMinPct ? Number((fosforoMinPct / divisor).toFixed(2)) : null;
