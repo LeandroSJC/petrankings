@@ -11253,7 +11253,7 @@ export const GUIDES: GuideItem[] = [
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl:
         '/uploads/guias/biofresh-vs-formula-natural-fresh-meat-gatos-castrados.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'Na prateleira de rações naturais sem grãos para gatos castrados, Biofresh (BRF Pet) e Fórmula Natural Fresh Meat (Adimax) disputam a atenção do tutor com embalagens modernas, promessa de carne fresca e conservação natural. Colocamos as fichas oficiais das duas marcas lado a lado para mostrar por que ambas empatam com 80 pontos no PetRankings, mas entregam vantagens bem diferentes para os rins, para os dentes e para a digestão do felino.',
       relatedProductSlugs: [
@@ -11460,6 +11460,239 @@ export const GUIDES: GuideItem[] = [
         text: 'Quer ver a ficha técnica completa em Matéria Seca (MS), o extrato pilar a pilar e a custódia oficial de dezenas de rações para gatos castrados? Acesse o índice completo.',
         buttonText: 'Ver Ranking de Rações para Gatos',
         buttonUrl: '/indice/gatos',
+      },
+    },
+    {
+      slug: 'guabi-natural-vs-quatree-supreme-caes-adultos',
+      title: 'Guabi Natural vs Quatree Supreme Cães: O que muda entre duas notas 90+?',
+      subtitle:
+        'Confronto técnico em Matéria Seca (MS) entre duas linhas Super Premium Natural brasileiras de Nível Ouro para cães adultos: teor de cinzas, equilíbrio de cálcio, ingredientes principais e aditivos funcionais.',
+      cluster: 'Duelo de Marcas',
+      speciesTarget: 'Cães',
+      readingTimeMinutes: 8,
+      publishedAt: '2026-12-02',
+      updatedAt: '2026-12-02',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl:
+        '/uploads/guias/guabi-natural-vs-quatree-supreme-caes-adultos.webp',
+      isFeatured: true,
+      summary:
+        'Quando o tutor decide investir em uma ração Super Premium Natural livre de transgênicos e sem conservantes artificiais para o seu cão adulto, Guabi Natural (BRF Pet) e Quatree Supreme (Granvita) aparecem no topo do ranking com notas de 90 a 92 pontos (Nível Ouro). Colocamos lado a lado as fichas oficiais das versões de porte pequeno e médio/grande para mostrar onde cada marca realmente leva vantagem no comedouro.',
+      relatedProductSlugs: [
+        'cao-adulto-mini-e-pequeno-frango-e-arroz-integral',
+        'cao-adulto-mini-e-pequeno-cordeiro-e-aveia',
+        'cao-adulto-medio-frango-e-arroz-integral',
+        'quatree-supreme-caes-adultos-racas-pequenas',
+        'quatree-supreme-caes-adultos-racas-medias-e-grandes-frango-com-batata-doce-brocolis-e-maca',
+      ],
+      sections: [
+        {
+          id: 'duas-marcas-nivel-ouro-em-comum',
+          heading: '1. Duas linhas Nível Ouro sem transgênicos: O que ambas entregam de partida?',
+          paragraphs: [
+            'Encontrar rações secas para cães adultos que superem a marca dos 90 pontos (Nível Ouro) na avaliação técnica do PetRankings não é tarefa comum. Guabi Natural, fabricada pela BRF Pet, e Quatree Supreme, produzida pela Granvita Alimentos, atingem esse patamar com fórmulas nacionais limpas e voltadas ao bem-estar de longo prazo.',
+            'As duas marcas seguem a mesma base de transparência exigida por tutores atentos ao rótulo. Nenhuma delas utiliza corantes artificiais, milho transgênico, soja ou conservantes químicos derivados de petróleo (como BHA e BHT). Para preservar a gordura do grão contra o ranço, ambas apostam exclusivamente em antioxidantes naturais, como concentrado de tocoferóis (vitamina E) e extrato de alecrim.',
+            'Por serem livres de organismos geneticamente modificados acima do limite legal, as duas embalagens dispensam o triângulo amarelo com a letra "T" previsto no Decreto Federal nº 4.680/2003. Além disso, as duas incluem minerais quelatados (ligados a aminoácidos para melhorar a absorção no intestino), extrato de Yucca (que diminui o odor forte das fezes) e fontes marinhas de ômega-3 EPA e DHA.',
+            'Apesar de empatarem em 90 pontos nas versões tradicionais de frango (com a Guabi Natural Cordeiro e Aveia chegando a 92 pontos), cada fabricante constrói esse desempenho por caminhos opostos: uma vence na quantidade de cinzas e nas proteínas desidratadas do topo da lista, enquanto a outra vence no controle rigoroso de cálcio e na seleção de cereais 100% integrais.',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'Notas Nível Ouro (90 a 92 pontos) construídas de jeitos diferentes',
+            text: 'Na avaliação técnica do PetRankings, a Quatree Supreme gabarita a conformidade na Matéria Seca (40/40) e os ingredientes principais (25/25), perdendo pontos apenas na faixa mais aberta de cálcio (10/20). Já a Guabi Natural gabarita o equilíbrio de cálcio e fósforo (20/20), perdendo 5 pontos por ter cinzas um pouco mais altas (35/40) e ficando entre 20/25 (Frango) e 22/25 (Cordeiro) nos ingredientes principais.',
+          },
+        },
+        {
+          id: 'confronto-materia-seca-pequeno-e-medio-porte',
+          heading: '2. Proteína, gordura e cinzas na Matéria Seca (MS): O detalhe de cada porte',
+          paragraphs: [
+            'Para comparar os nutrientes de verdade sem se confundir com a água presente em cada grão, convertemos todos os valores do rótulo para a Matéria Seca (MS), que desconta a umidade máxima declarada. Enquanto a Guabi Natural trabalha com grãos mais secos (9,0% de umidade máxima, ou 91,0% de base seca), a Quatree Supreme declara 10,0% de umidade máxima (90,0% de base seca).',
+            'Na Proteína Bruta (responsável por manter a musculatura firme e a imunidade forte), a Guabi Natural entrega cerca de dois pontos percentuais a mais em ambos os portes: 32,97% MS em Cães Mini e Pequenos (contra 31,11% MS da Quatree Supreme) e 30,77% MS em Porte Médio (contra 28,89% MS da concorrente). As duas superam com folga o mínimo de 18% MS previsto na 11ª Edição do Manual ABINPET para cães adultos.',
+            'No Extrato Etéreo (as gorduras boas que dão energia diária, sabor ao grão e brilho à pelagem), o equilíbrio é muito próximo. Em raças pequenas, a Quatree Supreme soma 20,00% MS (18,0% no rótulo) contra 19,78% MS (18,0% no rótulo) da Guabi Natural. Em portes médios e grandes, a Guabi Natural sobe um pouco mais, com 18,68% MS frente a 17,78% MS da Quatree Supreme.',
+            'A maior virada numérica da tabela aparece na Matéria Mineral (também chamada de cinzas, que mede o total de minerais e resíduos ósseos presentes no alimento). A Quatree Supreme crava 7,78% em Matéria Seca (7,0% no rótulo), entrando com folga no padrão de baixas cinzas (até 8,5% MS para cães) que poupa os rins ao longo da vida. A Guabi Natural registra 9,12% MS (8,3% no rótulo), patamar seguro, mas acima dessa faixa mais enxuta.',
+          ],
+          table: {
+            caption:
+              'Confronto bromatológico em Matéria Seca (MS): Guabi Natural vs Quatree Supreme para Cães Adultos (Portes Pequeno e Médio/Grande)',
+            headers: [
+              'Parâmetro Analisado',
+              'Guabi Natural Mini/Peq. (Frango / Cordeiro)',
+              'Quatree Supreme Raças Pequenas',
+              'Guabi Natural Porte Médio (Frango)',
+              'Quatree Supreme Médias e Grandes',
+            ],
+            rows: [
+              [
+                'Umidade Máxima / Base Seca',
+                '9,0% (91,0% MS)',
+                '10,0% (90,0% MS)',
+                '9,0% (91,0% MS)',
+                '10,0% (90,0% MS)',
+              ],
+              [
+                'Proteína Bruta (Mín. MS)',
+                '32,97% MS (30,0% MN)',
+                '31,11% MS (28,0% MN)',
+                '30,77% MS (28,0% MN)',
+                '28,89% MS (26,0% MN)',
+              ],
+              [
+                'Extrato Etéreo / Gordura (Mín. MS)',
+                '19,78% MS (18,0% MN)',
+                '20,00% MS (18,0% MN)',
+                '18,68% MS (17,0% MN)',
+                '17,78% MS (16,0% MN)',
+              ],
+              [
+                'Matéria Fibrosa (Máx. MS)',
+                '3,30% MS (3,0% MN)',
+                '3,33% MS (3,0% MN)',
+                '3,30% MS (3,0% MN)',
+                '3,33% MS (3,0% MN)',
+              ],
+              [
+                'Matéria Mineral / Cinzas (Máx. MS)',
+                '9,12% MS (8,3% MN)',
+                '7,78% MS (7,0% MN)',
+                '9,12% MS (8,3% MN)',
+                '7,78% MS (7,0% MN)',
+              ],
+              [
+                'Cálcio (Faixa MN) e Relação Ca:P',
+                '0,90% a 1,40% (1,29:1 a 2,00:1)',
+                '0,80% a 1,70% (1,14:1 a 2,43:1)',
+                '0,90% a 1,40% (1,29:1 a 2,00:1)',
+                '0,90% a 1,70% (1,29:1 a 2,43:1)',
+              ],
+              [
+                'Fósforo (Mín. MS)',
+                '0,77% MS (0,70% MN)',
+                '0,78% MS (0,70% MN)',
+                '0,77% MS (0,70% MN)',
+                '0,78% MS (0,70% MN)',
+              ],
+              [
+                'Ômega-3 (Mín. MS)',
+                '0,33% MS (0,30% MN)',
+                '0,36% MS (0,32% MN)',
+                '0,34% MS (0,31% MN)',
+                '0,50% MS (0,45% MN)',
+              ],
+              [
+                'Nota Técnica PetRankings',
+                '90 pts (Frango) / 92 pts (Cordeiro)',
+                '90 pts (Nível Ouro)',
+                '90 pts (Nível Ouro)',
+                '90 pts (Nível Ouro)',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'raio-x-ingredientes-farinhas-nobres-vs-carnes-e-cereais-integrais',
+          heading: '3. Raio-X dos ingredientes: Quatro proteínas desidratadas contra carnes selecionadas e grãos integrais',
+          paragraphs: [
+            'A Instrução Normativa nº 22/2009 do MAPA determina que os ingredientes sejam listados em ordem decrescente de peso antes do cozimento. Olhando para o topo das duas fichas técnicas oficiais, percebe-se claramente a filosofia de formulação de cada fábrica.',
+            'A Quatree Supreme aposta na máxima concentração de proteínas animais já desidratadas logo nos quatro primeiros lugares: abre com farinha de vísceras de frango (mínimo de 25%), seguida por farinha de torresmo (proteína suína purificada de altíssima absorção e baixas cinzas), farinha de peixes e ovo em pó. Como esses ingredientes já entram secos na mistura, entregam proteína densa de verdade e rendem pontuação máxima (25 de 25 pontos) nesse pilar.',
+            'A Guabi Natural declara na frente do pacote uma divisão transparente da receita: 60% de ingredientes de origem animal, 35% de cereais integrais e 5% de vegetais, frutas, vitaminas e minerais. Nas versões Frango e Arroz Integral (90 pontos), o primeiro item é carne mecanicamente separada (CMS) de frango e fígado de frango (pasta de carne retirada junto aos ossos), seguida de farinha de vísceras de aves, farinha de torresmo e ovo em pó. Já a versão Cordeiro e Aveia (92 pontos) sobe o nível ao colocar carne de ovino como primeiro ingrediente absoluto.',
+            'Na escolha dos carboidratos, a Guabi Natural leva vantagem nutricional clara: utiliza exclusivamente cereais integrais (arroz integral, grão de aveia, cevada e sorgo), que preservam fibras e liberam energia de forma mais lenta. A Quatree Supreme combina um complexo de vegetais (mandioca, batata-doce, polpa de beterraba, brócolis e cenoura, no mínimo 4,5%) com arroz quebrado e grão de sorgo, opção bem digerida e livre de milho, mas menos rica em grãos integrais.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'O que significa a diferença na faixa de cálcio (1,40% vs 1,70%)?',
+            text: 'Tanto a Guabi Natural quanto a Quatree Supreme mantêm o fósforo mínimo bem controlado em 0,70% no rótulo. A diferença está no teto máximo de cálcio declarado: a Guabi Natural trava em 1,40%, mantendo a proporção cálcio:fósforo sempre dentro do limite seguro de até 2,00:1. A Quatree Supreme deixa o teto aberto até 1,70%, o que pode levar a relação teórica até 2,43:1 caso um lote opere no limite superior.',
+          },
+        },
+        {
+          id: 'aditivos-funcionais-probioticos-dentes-e-articulacoes',
+          heading: '4. Intestino, dentes e articulações: Onde cada pacote entrega mais benefícios?',
+          paragraphs: [
+            'No pacote de aditivos funcionais, a Quatree Supreme surpreende pela abrangência em todos os portes. Além dos prebióticos (inulina FOS, mananoligossacarídeos MOS e parede celular de levedura fonte de beta-glucanas, no mínimo 0,3%), que servem de alimento para as bactérias boas do intestino, ela inclui probióticos vivos (Bifidobacterium lactis e Lactobacillus acidophilus), microrganismos benéficos que reforçam diretamente a flora intestinal e ajudam cães com fezes sensíveis.',
+            'A Quatree Supreme também coloca hexametafosfato de sódio (no mínimo 0,3%, composto que captura o cálcio da saliva e ajuda a frear o acúmulo de tártaro nos dentes) e condroitina com glicosamina (nutrientes de suporte para a cartilagem das articulações) tanto na versão de Raças Pequenas quanto na versão de Raças Médias e Grandes, somados a um teor bem elevado de ômega-3 em cães maiores (0,50% MS).',
+            'A Guabi Natural segmenta seus aditivos conforme o porte do cão: inclui hexametafosfato de sódio nas fórmulas para Cães Mini e Pequenos (mais propensos a tártaro precoce) e reserva condroitina e glicosamina para os portes Médio, Grande e Gigante (onde o peso sobre os joelhos e quadris exige maior proteção).',
+            'Em compensação, a Guabi Natural traz dois diferenciais valiosos em toda a linha: farinha da microalga marinha Schizochytrium sp. (uma das fontes naturais mais puras de ômega-3 DHA, excelente para o cérebro, a pele e a pelagem) e semente de Psyllium, uma fibra solúvel que regula o trânsito intestinal e ajuda a formar fezes bem moldadas.',
+          ],
+        },
+        {
+          id: 'veredito-pratico-qual-escolher',
+          heading: '5. Veredito prático: Qual Nível Ouro combina melhor com o seu cão?',
+          paragraphs: [
+            'Ambas as marcas ocupam o seleto grupo Nível Ouro (90 a 92 pontos), dispensam transgênicos, soja, milho e conservantes BHA/BHT e entregam excelente padrão nutricional para cães adultos saudáveis. A escolha ideal depende do perfil específico do seu pet e do orçamento mensal.',
+            'A Guabi Natural (especialmente o sabor Cordeiro e Aveia, com 92 pontos, ou Frango e Arroz Integral, com 90 pontos) é a melhor opção para quem valoriza cereais 100% integrais (arroz integral, aveia e cevada), proteína um pouco mais alta na Matéria Seca, equilíbrio mais fechado de cálcio e fósforo (até 1,40% de cálcio máximo) e adição de Psyllium e microalgas marinhas.',
+            'A Quatree Supreme (90 pontos em todos os portes) leva vantagem para tutores que buscam o menor teor de cinzas minerais do confronto (7,78% MS, padrão de baixas cinzas), quatro proteínas animais desidratadas abrindo a lista de ingredientes, probióticos vivos somados aos prebióticos para intestinos delicados, e proteção dental (hexametafosfato) e articular (condroitina e glicosamina) presentes já na linha de raças pequenas, frequentemente com preço por quilo mais acessível que a concorrente.',
+            'Seja qual for a sua escolha, lembre-se de realizar a transição alimentar de forma gradual ao longo de 7 a 10 dias e manter água limpa e fresca sempre disponível.',
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: 'Por que a Guabi Natural Cordeiro e Aveia tira 92 pontos enquanto a de Frango tira 90?',
+          a: 'As duas compartilham exatamente os mesmos níveis de garantia (30% de proteína, 18% de gordura, 8,3% de cinzas e cálcio de 0,90% a 1,40% na versão Mini e Pequeno). A diferença de 2 pontos está no topo da lista de ingredientes: a versão Cordeiro e Aveia abre diretamente com carne de ovino (proteína cárnea nobre) antes da carne mecanicamente separada de frango, somando 22 de 25 pontos nesse pilar contra 20 de 25 na versão de Frango.',
+        },
+        {
+          q: 'A Quatree Supreme é realmente livre de transgênicos e conservantes artificiais?',
+          a: 'Sim. As fichas técnicas oficiais da Quatree Supreme para cães adultos declaram ausência total de milho e soja transgênicos e conservação exclusivamente natural (mínimo de 0,15% de extrato de alecrim, concentrado de tocoferóis, extrato de chá verde e maçã desidratada), sem BHA, BHT ou corantes artificiais.',
+        },
+        {
+          q: 'Qual das duas tem menos cinzas minerais (Matéria Mineral)?',
+          a: 'A Quatree Supreme leva vantagem clara nesse indicador: declara no máximo 7,0% de Matéria Mineral no rótulo (7,78% na Matéria Seca), enquadrando-se no padrão de baixas cinzas. A Guabi Natural declara no máximo 8,3% no rótulo (9,12% na Matéria Seca), patamar seguro, porém mais alto que o da concorrente.',
+        },
+        {
+          q: 'Cães de porte pequeno também recebem proteção articular na Quatree Supreme?',
+          a: 'Sim. Na ficha oficial da Quatree Supreme Cães Adultos Raças Pequenas constam sulfato de glicosamina e sulfato de condroitina (junto ao hexametafosfato de sódio para os dentes), um diferencial interessante para raças pequenas com predisposição a luxação de patela. Na Guabi Natural, condroitina e glicosamina entram a partir das versões de porte Médio e Grande, enquanto o hexametafosfato aparece na linha Mini e Pequeno.',
+        },
+      ],
+      conclusion:
+        'Guabi Natural e Quatree Supreme provam que é possível encontrar nutrição canina nacional de Nível Ouro (90 a 92 pontos), sem transgênicos e com conservação 100% natural. A Guabi Natural (destaque para Cordeiro e Aveia, 92 pts) vence em cereais integrais nobres, maior concentração proteica na Matéria Seca, controle rigoroso do teto de cálcio e inclusão de Psyllium e microalgas marinhas. A Quatree Supreme (90 pts) se destaca pelas cinzas minerais bem mais baixas (7,78% MS), quatro fontes animais desidratadas no topo da composição, probióticos vivos para a flora intestinal e pacote dental e articular completo desde o porte pequeno.',
+      references: [
+        {
+          title:
+            'Ficha Técnica Oficial: Guabi Natural Cão Adulto (Mini e Pequeno Frango e Arroz Integral / Cordeiro e Aveia / Porte Médio Frango e Arroz Integral)',
+          institution: 'BRF Pet S.A.',
+          type: 'rotulagem',
+          url: 'https://www.guabinatural.com.br/pt/caes/cao-adulto-mini-e-pequeno-frango-e-arroz-integral',
+          details:
+            'Níveis de garantia em 9,0% de umidade máxima (30,0% PB e 18,0% EE em Mini/Pequeno; 28,0% PB e 17,0% EE em Médio; 8,3% MM; Ca 0,90% a 1,40%; P 0,70%; Ômega-3 0,30% a 0,31%) e composição básica com 60% origem animal e 35% cereais integrais custodiados no PetRankings',
+        },
+        {
+          title:
+            'Ficha Técnica Oficial: Quatree Supreme Cães Adultos (Raças Pequenas / Raças Médias e Grandes Frango com Batata-doce, Brócolis e Maçã)',
+          institution: 'Granvita Alimentos Ltda',
+          type: 'rotulagem',
+          url: 'https://www.quatreepet.com.br/nova-supreme/qsarp',
+          details:
+            'Níveis de garantia em 10,0% de umidade máxima (28,0% PB e 18,0% EE em Pequenas; 26,0% PB e 16,0% EE em Médias/Grandes; 7,0% MM; Ca 0,80%/0,90% a 1,70%; P 0,70%; Na 0,20%; Ômega-3 0,32% a 0,45%) e composição com probióticos, prebióticos, hexametafosfato, condroitina e glicosamina custodiados no PetRankings',
+        },
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution:
+            'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details:
+            'Conversão de garantias nutricionais para Matéria Seca (MS), pisos de proteína e extrato etéreo e relação cálcio:fósforo para cães adultos em manutenção',
+        },
+        {
+          title: 'Instrução Normativa MAPA nº 22, de 2 de junho de 2009',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal',
+          details:
+            'Regulamento técnico de rotulagem de produtos destinados à alimentação animal e obrigatoriedade da lista de ingredientes em ordem decrescente de peso',
+        },
+        {
+          title: 'Decreto Federal nº 4.680, de 24 de abril de 2003',
+          institution: 'Presidência da República (Brasil)',
+          type: 'regulamento',
+          url: 'https://www.planalto.gov.br/ccivil_03/decreto/2003/d4680.htm',
+          details:
+            'Regulamentação do direito à informação sobre alimentos que contenham organismos geneticamente modificados (OGM) acima de 1%',
+        },
+      ],
+      callToAction: {
+        title: 'Compare Guabi Natural, Quatree Supreme e outras rações no Ranking de Cães',
+        text: 'Quer conferir a ficha técnica completa em Matéria Seca (MS), a pontuação pilar a pilar e a custódia oficial de centenas de rações para cães adultos? Acesse o ranking completo.',
+        buttonText: 'Ver Ranking de Rações para Cães',
+        buttonUrl: '/indice/caes',
       },
     },
   ];
