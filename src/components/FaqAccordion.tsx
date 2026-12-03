@@ -40,33 +40,22 @@ export default function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
           >
             <button
               id={buttonId}
+              type="button"
               onClick={() => setFaqOpen(isOpen ? null : idx)}
               aria-expanded={isOpen}
               aria-controls={panelId}
-              style={{
-                width: '100%',
-                padding: '22px 26px',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'space-between',
-                gap: '16px',
-                textAlign: 'left',
-                fontWeight: 700,
-                fontSize: '1.08rem',
-                color: 'var(--brand-forest-900)',
-                minHeight: '48px',
-              }}
+              className="faq-trigger"
             >
-              <span style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-                <HelpCircle size={20} color="var(--brand-forest-600)" style={{ flexShrink: 0 }} aria-hidden="true" />
+              <span style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                <HelpCircle size={19} color="var(--brand-forest-600)" style={{ flexShrink: 0 }} aria-hidden="true" />
                 {faq.q}
               </span>
               <ChevronDown
-                size={22}
+                size={20}
                 aria-hidden="true"
                 style={{
                   transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-                  transition: 'transform 0.25s ease',
+                  transition: 'transform 0.22s ease',
                   flexShrink: 0,
                   color: 'var(--brand-forest-700)',
                 }}
@@ -78,14 +67,7 @@ export default function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
                 id={panelId}
                 role="region"
                 aria-labelledby={buttonId}
-                style={{
-                  padding: '0 26px 24px 60px',
-                  fontSize: '1rem',
-                  color: 'var(--text-body)',
-                  lineHeight: 1.7,
-                  borderTop: '1px solid var(--border-cream-light)',
-                  paddingTop: '18px',
-                }}
+                className="faq-panel"
               >
                 {faq.a}
               </div>

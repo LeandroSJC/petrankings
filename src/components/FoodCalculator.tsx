@@ -258,28 +258,10 @@ export default function FoodCalculator() {
   }, [species, weight, currentActivity, currentBCS, caloricDensity, packageWeight, packagePrice, mealsPerDay, bcs]);
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '32px' }}>
-      <div
-        style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-          gap: '24px',
-          alignItems: 'start',
-        }}
-      >
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '28px' }}>
+      <div className="calculator-layout-grid">
         {/* Formulário Interativo de Parâmetros */}
-        <div
-          style={{
-            backgroundColor: '#ffffff',
-            borderRadius: '16px',
-            border: '1px solid var(--border-cream)',
-            padding: '24px',
-            boxShadow: '0 4px 16px rgba(8, 33, 21, 0.04)',
-            display: 'flex',
-            flexDirection: 'column',
-            gap: '22px',
-          }}
-        >
+        <div className="calculator-card">
           <div style={{ borderBottom: '1px solid var(--border-cream)', paddingBottom: '14px' }}>
             <span
               style={{
@@ -678,7 +660,7 @@ export default function FoodCalculator() {
                 type="number"
                 min={1}
                 max={2000}
-                step={0.5}
+                step={0.01}
                 value={packagePrice}
                 onChange={(e) => setPackagePrice(parseFloat(e.target.value) || 0)}
                 style={{

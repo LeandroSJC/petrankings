@@ -6,6 +6,10 @@ import ProductCard from '@/components/ProductCard';
 import {
   Stethoscope,
   PawPrint,
+  Dog,
+  Cat,
+  Leaf,
+  Award,
   Search,
   RotateCcw,
   ChevronLeft,
@@ -243,8 +247,8 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
         setActiveSegment(segParam);
       }
 
-      // Busca
-      const qParam = searchParams.get('busca') ?? saved?.searchQuery;
+      // Busca (aceita ?busca= e ?q=)
+      const qParam = searchParams.get('busca') ?? searchParams.get('q') ?? saved?.searchQuery;
       if (qParam !== undefined && qParam !== null) {
         setSearchQuery(qParam);
       }
@@ -678,8 +682,9 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
               onClick={() => handleSegmentChange('caes')}
               className={`omni-segment-pill ${activeSegment === 'caes' ? 'active' : ''}`}
             >
-              <span>🐶 Cães</span>
-              <span style={{ fontSize: '0.74rem', opacity: 0.85 }}>({dogCount})</span>
+              <Dog size={16} aria-hidden="true" />
+              <span>Cães</span>
+              <span style={{ fontSize: '0.74rem', opacity: 0.85, fontVariantNumeric: 'tabular-nums' }}>({dogCount})</span>
             </button>
 
             <button
@@ -689,8 +694,9 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
               onClick={() => handleSegmentChange('gatos')}
               className={`omni-segment-pill ${activeSegment === 'gatos' ? 'active' : ''}`}
             >
-              <span>🐱 Gatos</span>
-              <span style={{ fontSize: '0.74rem', opacity: 0.85 }}>({catCount})</span>
+              <Cat size={16} aria-hidden="true" />
+              <span>Gatos</span>
+              <span style={{ fontSize: '0.74rem', opacity: 0.85, fontVariantNumeric: 'tabular-nums' }}>({catCount})</span>
             </button>
 
             <button
@@ -700,9 +706,9 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
               onClick={() => handleSegmentChange('prescricao')}
               className={`omni-segment-pill ${activeSegment === 'prescricao' ? 'active vet' : ''}`}
             >
-              <Stethoscope size={15} />
+              <Stethoscope size={15} aria-hidden="true" />
               <span>Prescrição Veterinária</span>
-              <span style={{ fontSize: '0.74rem', opacity: 0.85 }}>({prescricaoCount})</span>
+              <span style={{ fontSize: '0.74rem', opacity: 0.85, fontVariantNumeric: 'tabular-nums' }}>({prescricaoCount})</span>
             </button>
           </div>
         </div>
@@ -736,8 +742,10 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
               }}
               className="omni-search-clear"
               title="Limpar busca"
+              aria-label="Limpar busca"
+              style={{ width: '36px', height: '36px', right: '10px' }}
             >
-              ✕
+              <X size={16} aria-hidden="true" />
             </button>
           )}
         </div>
@@ -758,7 +766,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                 aria-label="Filtrar por marca comercial"
               >
                 <option value="TODOS">
-                  🏷️ Todas as Marcas ({availableBrands.length})
+                  Todas as Marcas ({availableBrands.length})
                 </option>
                 {availableBrands.map((b) => (
                   <option key={b.name} value={b.name}>
@@ -779,7 +787,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                   aria-label="Filtrar por porte do cão"
                   style={{ maxWidth: '175px' }}
                 >
-                  <option value="TODOS">🐾 Todos os Portes</option>
+                  <option value="TODOS">Todos os Portes</option>
                   <option value="MINI_PEQUENO">Mini e Pequeno</option>
                   <option value="MEDIO_GRANDE">Médio e Grande</option>
                 </select>
@@ -795,7 +803,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                   }}
                   className={`omni-chip-btn ${onlyCastrados ? 'active' : ''}`}
                 >
-                  ✂️ Castrados
+                  Castrados
                 </button>
               )}
 
@@ -810,7 +818,8 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                     }}
                     className={`omni-chip-btn ${selectedPrescriptionSpecies === 'CAO' ? 'active' : ''}`}
                   >
-                    🐶 Cães
+                    <Dog size={14} aria-hidden="true" />
+                    <span>Cães</span>
                   </button>
                   <button
                     type="button"
@@ -820,7 +829,8 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                     }}
                     className={`omni-chip-btn ${selectedPrescriptionSpecies === 'GATO' ? 'active' : ''}`}
                   >
-                    🐱 Gatos
+                    <Cat size={14} aria-hidden="true" />
+                    <span>Gatos</span>
                   </button>
                 </>
               )}
@@ -904,7 +914,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                           }}
                           className={`omni-chip-btn ${selectedFoodType === 'SECO' ? 'active' : ''}`}
                         >
-                          🥣 Ração Seca
+                          Ração Seca
                         </button>
                         <button
                           type="button"
@@ -914,7 +924,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                           }}
                           className={`omni-chip-btn ${selectedFoodType === 'UMIDO' ? 'active' : ''}`}
                         >
-                          🥫 Sachê / Úmida
+                          Sachê / Úmida
                         </button>
                       </div>
                     </div>
@@ -930,7 +940,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                           }}
                           className={`omni-chip-btn ${selectedLifeStage === 'FILHOTE' ? 'active' : ''}`}
                         >
-                          🍼 Filhote
+                          Filhote
                         </button>
                         <button
                           type="button"
@@ -950,7 +960,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                           }}
                           className={`omni-chip-btn ${selectedLifeStage === 'SENIOR' ? 'active' : ''}`}
                         >
-                          🧓 Sênior
+                          Sênior
                         </button>
                       </div>
                     </div>
@@ -966,7 +976,8 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                           }}
                           className={`omni-chip-btn ${selectedTier === 'NIVEL_OURO' ? 'active' : ''}`}
                         >
-                          🥇 Nível Ouro
+                          <Award size={13} aria-hidden="true" />
+                          <span>Nível Ouro</span>
                         </button>
                         <button
                           type="button"
@@ -976,7 +987,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                           }}
                           className={`omni-chip-btn ${selectedTier === 'NIVEL_PRATA' ? 'active' : ''}`}
                         >
-                          🥈 Nível Prata
+                          Nível Prata
                         </button>
                       </div>
                     </div>
@@ -992,7 +1003,8 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                           }}
                           className={`omni-chip-btn ${onlyNaturalAntioxidants ? 'active' : ''}`}
                         >
-                          🌿 Conservação Natural
+                          <Leaf size={13} aria-hidden="true" />
+                          <span>Conservação Natural</span>
                         </button>
                         <button
                           type="button"
@@ -1040,7 +1052,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                     }}
                     className={`omni-chip-btn ${onlyCastrados ? 'active' : ''}`}
                   >
-                    ✂️ Castrados
+                    Castrados
                   </button>
 
                   <button
@@ -1051,7 +1063,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                     }}
                     className={`omni-chip-btn ${selectedFoodType === 'SECO' ? 'active' : ''}`}
                   >
-                    🥣 Seca
+                    Seca
                   </button>
 
                   <button
@@ -1062,7 +1074,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                     }}
                     className={`omni-chip-btn ${selectedFoodType === 'UMIDO' ? 'active' : ''}`}
                   >
-                    🥫 Sachê
+                    Sachê / Úmida
                   </button>
 
                   <button
@@ -1073,7 +1085,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                     }}
                     className={`omni-chip-btn ${selectedLifeStage === 'FILHOTE' ? 'active' : ''}`}
                   >
-                    🍼 Filhote
+                    Filhote
                   </button>
 
                   <button
@@ -1084,7 +1096,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                     }}
                     className={`omni-chip-btn ${selectedLifeStage === 'SENIOR' ? 'active' : ''}`}
                   >
-                    🧓 Sênior
+                    Sênior
                   </button>
 
                   <button
@@ -1095,7 +1107,8 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                     }}
                     className={`omni-chip-btn ${selectedTier === 'NIVEL_OURO' ? 'active' : ''}`}
                   >
-                    🥇 Ouro
+                    <Award size={13} aria-hidden="true" />
+                    <span>Ouro</span>
                   </button>
 
                   <button
@@ -1106,7 +1119,8 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                     }}
                     className={`omni-chip-btn ${onlyNaturalAntioxidants ? 'active' : ''}`}
                   >
-                    🌿 Natural
+                    <Leaf size={13} aria-hidden="true" />
+                    <span>Natural</span>
                   </button>
 
                   <button
@@ -1130,7 +1144,8 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                     }}
                     className={`omni-chip-btn ${selectedPrescriptionSpecies === 'CAO' ? 'active' : ''}`}
                   >
-                    🐶 Cães
+                    <Dog size={14} aria-hidden="true" />
+                    <span>Cães</span>
                   </button>
 
                   <button
@@ -1141,7 +1156,8 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                     }}
                     className={`omni-chip-btn ${selectedPrescriptionSpecies === 'GATO' ? 'active' : ''}`}
                   >
-                    🐱 Gatos
+                    <Cat size={14} aria-hidden="true" />
+                    <span>Gatos</span>
                   </button>
 
                   {[
@@ -1234,7 +1250,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                   className="omni-sheet-select"
                   aria-label="Marca comercial do alimento"
                 >
-                  <option value="TODOS">🏷️ Todas as Marcas ({availableBrands.length})</option>
+                  <option value="TODOS">Todas as Marcas ({availableBrands.length})</option>
                   {availableBrands.map((b) => (
                     <option key={b.name} value={b.name}>
                       {b.name} ({b.count})
@@ -1306,7 +1322,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                         }}
                         className={`omni-sheet-pill-btn ${selectedFoodType === 'SECO' ? 'active' : ''}`}
                       >
-                        🥣 Seca
+                        Seca
                       </button>
                       <button
                         type="button"
@@ -1316,7 +1332,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                         }}
                         className={`omni-sheet-pill-btn ${selectedFoodType === 'UMIDO' ? 'active' : ''}`}
                       >
-                        🥫 Sachê / Úmida
+                        Sachê / Úmida
                       </button>
                     </div>
                   </div>
@@ -1342,7 +1358,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                         }}
                         className={`omni-sheet-pill-btn ${selectedLifeStage === 'FILHOTE' ? 'active' : ''}`}
                       >
-                        🍼 Filhote
+                        Filhote
                       </button>
                       <button
                         type="button"
@@ -1362,7 +1378,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                         }}
                         className={`omni-sheet-pill-btn ${selectedLifeStage === 'SENIOR' ? 'active' : ''}`}
                       >
-                        🧓 Sênior
+                        Sênior
                       </button>
                     </div>
                   </div>
@@ -1388,7 +1404,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                         }}
                         className={`omni-sheet-pill-btn ${selectedTier === 'NIVEL_OURO' ? 'active' : ''}`}
                       >
-                        🥇 Nível Ouro
+                        Nível Ouro
                       </button>
                       <button
                         type="button"
@@ -1398,7 +1414,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                         }}
                         className={`omni-sheet-pill-btn ${selectedTier === 'NIVEL_PRATA' ? 'active' : ''}`}
                       >
-                        🥈 Nível Prata
+                        Nível Prata
                       </button>
                     </div>
                   </div>
@@ -1415,7 +1431,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                         className={`omni-sheet-pill-btn ${onlyCastrados ? 'active' : ''}`}
                         style={{ justifyContent: 'flex-start', padding: '10px 14px' }}
                       >
-                        <span>✂️ Alimento Específico para Castrados</span>
+                        <span>Alimento Específico para Castrados</span>
                       </button>
 
                       <button
@@ -1427,7 +1443,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                         className={`omni-sheet-pill-btn ${onlyNaturalAntioxidants ? 'active' : ''}`}
                         style={{ justifyContent: 'flex-start', padding: '10px 14px' }}
                       >
-                        <span>🌿 Conservação 100% Natural (sem BHT/BHA)</span>
+                        <span>Conservação 100% Natural (sem BHT/BHA)</span>
                       </button>
 
                       <button
@@ -1468,7 +1484,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                         }}
                         className={`omni-sheet-pill-btn ${selectedPrescriptionSpecies === 'CAO' ? 'active' : ''}`}
                       >
-                        🐶 Cães
+                        Cães
                       </button>
                       <button
                         type="button"
@@ -1478,7 +1494,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                         }}
                         className={`omni-sheet-pill-btn ${selectedPrescriptionSpecies === 'GATO' ? 'active' : ''}`}
                       >
-                        🐱 Gatos
+                        Gatos
                       </button>
                     </div>
                   </div>
@@ -1623,7 +1639,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
 
             {onlyCastrados && (
               <span className="omni-active-tag">
-                <span>✂️ Castrados</span>
+                <span>Castrados</span>
                 <button
                   type="button"
                   onClick={() => {
@@ -1634,7 +1650,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                   title="Remover filtro de castrados"
                   aria-label="Remover castrados"
                 >
-                  <X size={11} />
+                  <X size={13} />
                 </button>
               </span>
             )}
@@ -1695,7 +1711,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
 
             {onlyNaturalAntioxidants && (
               <span className="omni-active-tag">
-                <span>🌿 Natural</span>
+                <span>Conservação Natural</span>
                 <button
                   type="button"
                   onClick={() => {
@@ -1706,7 +1722,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                   title="Remover filtro de conservação natural"
                   aria-label="Remover conservação natural"
                 >
-                  <X size={11} />
+                  <X size={13} />
                 </button>
               </span>
             )}
@@ -1803,7 +1819,7 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                 setCurrentPage(1);
               }}
               style={{
-                padding: '4px 8px',
+                padding: '6px 10px',
                 fontSize: '0.80rem',
                 fontWeight: 600,
                 borderRadius: 'var(--radius-sm)',
@@ -1811,7 +1827,6 @@ export default function HomeAuditView({ initialProducts = [] }: HomeAuditViewPro
                 backgroundColor: '#ffffff',
                 color: 'var(--text-body)',
                 cursor: 'pointer',
-                maxWidth: '190px',
               }}
               aria-label="Critério de ordenação dos produtos"
             >

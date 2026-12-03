@@ -1,16 +1,27 @@
 import React from 'react';
 import Link from 'next/link';
-import { PawPrint, CheckCircle2, FileText, MessageSquare, ShieldCheck, Building2, ShieldAlert } from 'lucide-react';
+import {
+  PawPrint,
+  CheckCircle2,
+  FileText,
+  MessageSquare,
+  ShieldCheck,
+  Building2,
+  ShieldAlert,
+  Scale,
+  Calculator,
+  ClipboardList,
+} from 'lucide-react';
 
 export default function Footer() {
   return (
     <footer
       style={{
-        backgroundColor: '#090d16',
-        color: '#f8fafc',
-        borderTop: '1px solid #1e293b',
+        backgroundColor: 'var(--brand-forest-950)',
+        color: 'var(--text-light)',
+        borderTop: '1px solid var(--brand-forest-800)',
         marginTop: 'auto',
-        paddingTop: '50px',
+        paddingTop: '48px',
         paddingBottom: '36px',
       }}
     >
@@ -19,9 +30,9 @@ export default function Footer() {
         <div
           style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
-            gap: '40px',
-            marginBottom: '40px',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 240px), 1fr))',
+            gap: '36px',
+            marginBottom: '36px',
           }}
         >
           {/* Coluna 1: Sobre o Projeto */}
@@ -77,18 +88,21 @@ export default function Footer() {
             </h2>
             <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '0.92rem' }}>
               <li>
-                <Link href="/comparar" className="footer-link" style={{ color: 'var(--gold-400)', fontWeight: 700 }}>
-                  ⚖️ Comparador de Rações Lado a Lado
+                <Link href="/comparar" className="footer-link" style={{ color: 'var(--gold-300)', fontWeight: 700 }}>
+                  <Scale size={16} aria-hidden="true" style={{ flexShrink: 0 }} />
+                  <span>Comparador de Rações Lado a Lado</span>
                 </Link>
               </li>
               <li>
                 <Link href="/calculadora" className="footer-link" style={{ color: 'var(--brand-forest-300)', fontWeight: 700 }}>
-                  🧮 Calculadora de Porção e Custo Diário
+                  <Calculator size={16} aria-hidden="true" style={{ flexShrink: 0 }} />
+                  <span>Calculadora de Porção e Custo Diário</span>
                 </Link>
               </li>
               <li>
                 <Link href="/catalogo" className="footer-link">
-                  📋 Catálogo Geral de Rações Analisadas
+                  <ClipboardList size={16} aria-hidden="true" style={{ color: 'var(--brand-forest-400)', flexShrink: 0 }} />
+                  <span>Catálogo Geral de Rações Analisadas</span>
                 </Link>
               </li>
             </ul>
@@ -160,7 +174,14 @@ export default function Footer() {
         </div>
 
         {/* Disclaimer Jurídico Obrigatório na Íntegra */}
-        <div className="disclaimer-legal-box" style={{ marginBottom: '32px', backgroundColor: '#0f172a', borderColor: '#1e293b' }}>
+        <div
+          className="disclaimer-legal-box"
+          style={{
+            marginBottom: '28px',
+            backgroundColor: 'var(--brand-forest-900)',
+            borderColor: 'var(--brand-forest-800)',
+          }}
+        >
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '10px' }}>
             <ShieldAlert size={20} color="var(--brand-forest-400)" aria-hidden="true" />
             <span style={{ fontSize: '0.85rem', fontWeight: 800, letterSpacing: '0.04em', textTransform: 'uppercase', color: '#f8fafc' }}>

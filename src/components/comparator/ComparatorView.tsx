@@ -23,6 +23,8 @@ import {
   ArrowRight,
   ArrowLeftRight,
   Store,
+  Dog,
+  Cat,
 } from 'lucide-react';
 import TransgenicIcon from '@/components/TransgenicIcon';
 import ProductSearchModal from './ProductSearchModal';
@@ -159,10 +161,11 @@ export default function ComparatorView({
           boxShadow: 'var(--shadow-xs)',
         }}
       >
-        <div className="comparator-presets-strip">
-          <span style={{ fontSize: '0.74rem', fontWeight: 700, color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.04em', flexShrink: 0 }}>
-            Duelos Frequentes:
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', minWidth: 0, flex: 1 }}>
+          <span style={{ fontSize: '0.70rem', fontWeight: 800, color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+            Duelos Frequentes
           </span>
+          <div className="comparator-presets-strip">
           {popularPresets.map((preset) => (
             <button
               key={preset.id}
@@ -172,11 +175,12 @@ export default function ComparatorView({
                 alignItems: 'center',
                 gap: '5px',
                 padding: '6px 12px',
+                minHeight: '36px',
                 borderRadius: 'var(--radius-full)',
                 backgroundColor: 'var(--bg-subtle)',
                 border: '1px solid var(--border-cream)',
                 color: 'var(--brand-forest-800)',
-                fontSize: '0.76rem',
+                fontSize: '0.78rem',
                 fontWeight: 600,
                 cursor: 'pointer',
                 transition: 'all 0.15s ease',
@@ -184,10 +188,15 @@ export default function ComparatorView({
                 flexShrink: 0,
               }}
             >
-              <span>{preset.species === 'CAO' ? '🐕' : '🐈'}</span>
+              {preset.species === 'CAO' ? (
+                <Dog size={13} aria-hidden="true" color="var(--brand-forest-700)" />
+              ) : (
+                <Cat size={13} aria-hidden="true" color="var(--brand-forest-700)" />
+              )}
               <span>{preset.title}</span>
             </button>
           ))}
+          </div>
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
@@ -336,15 +345,8 @@ export default function ComparatorView({
         </div>
       )}
 
-      {/* HEADER DOS SLOTS DE PRODUTOS (CARDS ELEVADOS) */}
-      <div
-        style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
-          gap: '16px',
-          marginBottom: '24px',
-        }}
-      >
+      {/* HEADER DOS SLOTS DE PRODUTOS (COMPACTO NO MOBILE) */}
+      <div className="comparator-slots-grid">
         {[0, 1, 2].map((slotIdx) => {
           const product = slotProducts[slotIdx];
 
@@ -352,23 +354,13 @@ export default function ComparatorView({
             return (
               <div
                 key={`empty-slot-${slotIdx}`}
-                style={{
-                  border: '2px dashed var(--border-cream-dark)',
-                  borderRadius: 'var(--radius-md)',
-                  padding: '32px 20px',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  textAlign: 'center',
-                  backgroundColor: '#ffffff',
-                  minHeight: '260px',
-                }}
+                className="comparator-empty-slot"
               >
                 <div
+                  className="comparator-empty-slot-icon"
                   style={{
-                    width: '46px',
-                    height: '46px',
+                    width: '44px',
+                    height: '44px',
                     borderRadius: 'var(--radius-full)',
                     backgroundColor: 'var(--brand-forest-50)',
                     border: '1px solid var(--brand-forest-200)',
@@ -376,57 +368,65 @@ export default function ComparatorView({
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    marginBottom: '12px',
+                    marginBottom: '6px',
                   }}
                 >
-                  <Plus size={22} />
+                  <Plus size={20} aria-hidden="true" />
                 </div>
-                <span
-                  style={{
-                    fontSize: '0.70rem',
-                    fontWeight: 700,
-                    textTransform: 'uppercase',
-                    letterSpacing: '0.04em',
-                    color: 'var(--text-muted)',
-                    marginBottom: '4px',
-                  }}
-                >
-                  Slot {slotIdx + 1}
-                </span>
-                <p
-                  style={{
-                    fontFamily: 'var(--font-heading)',
-                    fontSize: '0.98rem',
-                    fontWeight: 700,
-                    color: 'var(--brand-forest-900)',
-                    margin: '0 0 14px',
-                  }}
-                >
-                  {slotIdx === 0
-                    ? 'Selecione o 1º alimento'
-                    : slotIdx === 1
-                    ? 'Selecione o 2º alimento'
-                    : 'Adicionar 3º alimento (opcional)'}
-                </p>
+                <div style={{ minWidth: 0 }}>
+                  <span
+                    style={{
+                      fontSize: '0.68rem',
+                      fontWeight: 700,
+                      textTransform: 'uppercase',
+                      letterSpacing: '0.04em',
+                      color: 'var(--text-muted)',
+                      display: 'block',
+                      marginBottom: '2px',
+                    }}
+                  >
+                    Slot {slotIdx + 1}
+                  </span>
+                  <p
+                    style={{
+                      fontFamily: 'var(--font-heading)',
+                      fontSize: '0.92rem',
+                      fontWeight: 700,
+                      color: 'var(--brand-forest-900)',
+                      margin: 0,
+                    }}
+                  >
+                    {slotIdx === 0
+                      ? 'Selecione o 1º alimento'
+                      : slotIdx === 1
+                      ? 'Selecione o 2º alimento'
+                      : 'Adicionar 3º alimento (opcional)'}
+                  </p>
+                </div>
                 <button
+                  type="button"
                   onClick={() => setActiveModalSlot(slotIdx)}
                   style={{
                     display: 'inline-flex',
                     alignItems: 'center',
+                    justifyContent: 'center',
                     gap: '6px',
-                    padding: '8px 16px',
+                    padding: '10px 14px',
+                    minHeight: '42px',
                     borderRadius: 'var(--radius-sm)',
                     backgroundColor: 'var(--brand-forest-700)',
                     color: '#ffffff',
                     fontSize: '0.82rem',
                     fontWeight: 700,
                     cursor: 'pointer',
-                    boxShadow: 'var(--shadow-sm)',
+                    boxShadow: 'var(--shadow-xs)',
                     transition: 'all 0.15s ease',
+                    flexShrink: 0,
+                    whiteSpace: 'nowrap',
                   }}
                 >
-                  <Plus size={15} />
-                  <span>Selecionar Ração</span>
+                  <Plus size={15} aria-hidden="true" />
+                  <span>Selecionar</span>
                 </button>
               </div>
             );
@@ -473,12 +473,14 @@ export default function ComparatorView({
 
                 <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
                   <button
+                    type="button"
                     onClick={() => setActiveModalSlot(slotIdx)}
                     style={{
-                      fontSize: '0.72rem',
+                      fontSize: '0.76rem',
                       fontWeight: 600,
                       color: 'var(--brand-forest-800)',
-                      padding: '3px 8px',
+                      padding: '6px 10px',
+                      minHeight: '36px',
                       borderRadius: 'var(--radius-xs)',
                       backgroundColor: 'var(--bg-subtle)',
                       border: '1px solid var(--border-cream)',
@@ -488,22 +490,23 @@ export default function ComparatorView({
                     Trocar
                   </button>
                   <button
+                    type="button"
                     onClick={() => handleRemoveSlot(slotIdx)}
                     aria-label={`Remover ${product.commercialName} da comparação`}
                     style={{
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
-                      width: '24px',
-                      height: '24px',
+                      width: '36px',
+                      height: '36px',
                       borderRadius: 'var(--radius-full)',
                       color: 'var(--text-muted)',
-                      backgroundColor: 'transparent',
-                      border: '1px solid transparent',
+                      backgroundColor: 'var(--bg-subtle)',
+                      border: '1px solid var(--border-cream)',
                       cursor: 'pointer',
                     }}
                   >
-                    <X size={15} />
+                    <X size={16} aria-hidden="true" />
                   </button>
                 </div>
               </div>
@@ -545,16 +548,29 @@ export default function ComparatorView({
                 <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '4px' }}>
                   <span
                     style={{
-                      fontSize: '0.66rem',
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '4px',
+                      fontSize: '0.68rem',
                       fontWeight: 700,
-                      padding: '2px 6px',
+                      padding: '2px 7px',
                       borderRadius: '4px',
                       backgroundColor: product.species === 'CAO' ? 'var(--dog-accent-bg)' : 'var(--cat-accent-bg)',
                       color: product.species === 'CAO' ? 'var(--dog-accent-text)' : 'var(--cat-accent-text)',
                       border: `1px solid ${product.species === 'CAO' ? 'var(--dog-accent-border)' : 'var(--cat-accent-border)'}`,
                     }}
                   >
-                    {product.species === 'CAO' ? '🐕 Cão' : '🐈 Gato'}
+                    {product.species === 'CAO' ? (
+                      <>
+                        <Dog size={11} aria-hidden="true" />
+                        <span>Cão</span>
+                      </>
+                    ) : (
+                      <>
+                        <Cat size={11} aria-hidden="true" />
+                        <span>Gato</span>
+                      </>
+                    )}
                   </span>
                   <span style={{ fontSize: '0.72rem', color: 'var(--text-muted)', fontWeight: 600 }}>
                     {product.brand}
@@ -709,12 +725,13 @@ export default function ComparatorView({
             </div>
             <div className="table-responsive-container">
               <table
+                className="comparator-table"
                 style={{
                   width: '100%',
                   tableLayout: 'fixed',
                   borderCollapse: 'collapse',
                   fontSize: '0.84rem',
-                  minWidth: '680px',
+                  minWidth: '640px',
                 }}
               >
               <colgroup>

@@ -122,12 +122,12 @@ export default function ProductCard({
           <span
             className="editorial-card-format-tag"
             style={{
-              backgroundColor: isWet ? '#e0f2fe' : isSnack ? '#fef3c7' : 'rgba(255, 255, 255, 0.92)',
-              color: isWet ? '#0369a1' : isSnack ? '#92400e' : 'var(--brand-forest-900)',
-              border: isWet ? '1px solid #bae6fd' : isSnack ? '1px solid #fde68a' : '1px solid var(--border-cream)',
+              backgroundColor: isWet ? '#e0f2fe' : isSnack ? 'var(--gold-50)' : 'rgba(255, 255, 255, 0.94)',
+              color: isWet ? '#0369a1' : isSnack ? 'var(--gold-800)' : 'var(--brand-forest-900)',
+              border: isWet ? '1px solid #bae6fd' : isSnack ? '1px solid var(--gold-200)' : '1px solid var(--border-cream)',
             }}
           >
-            {isWet ? '🥫 Sachê / Patê' : isSnack ? '🍪 Cookie / Petisco' : '🥣 Ração Seca'}
+            {isWet ? 'Úmida' : isSnack ? 'Petisco' : 'Seca'}
           </span>
 
           {product.frontLabelImageUrl ? (
@@ -136,25 +136,25 @@ export default function ProductCard({
               alt={`Embalagem de ${product.commercialName}`}
               fill
               priority={priority}
-              sizes="(max-width: 640px) 280px, (max-width: 900px) 400px, 140px"
-              style={{ objectFit: 'contain', padding: '10px' }}
+              sizes="(max-width: 900px) 84px, 132px"
+              style={{ objectFit: 'contain', padding: '8px' }}
             />
           ) : (
-            <div style={{ textAlign: 'center', color: 'var(--text-muted)', fontSize: '0.72rem' }}>
-              <Camera size={24} style={{ margin: '0 auto 4px', display: 'block' }} />
-              Ficha Coletada
+            <div style={{ textAlign: 'center', color: 'var(--text-muted)', fontSize: '0.70rem' }}>
+              <Camera size={20} style={{ margin: '0 auto 4px', display: 'block' }} aria-hidden="true" />
+              Ficha
             </div>
           )}
         </div>
 
-        {/* Coluna 2: Informações Principais e Mini-Tabela Bromatológica */}
+        {/* Coluna 2 (Topo): Marca, Espécie e Nome Comercial */}
         <div className="editorial-card-info">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
-            <span style={{ fontSize: '0.76rem', fontWeight: 800, color: 'var(--brand-forest-700)', textTransform: 'uppercase', letterSpacing: '0.6px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap' }}>
+            <span style={{ fontSize: '0.74rem', fontWeight: 800, color: 'var(--brand-forest-700)', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
               {product.brand}
             </span>
             <span style={{ color: 'var(--border-cream-dark)' }}>•</span>
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.78rem', color: 'var(--text-muted)', fontWeight: 600 }}>
+            <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.75rem', color: 'var(--text-muted)', fontWeight: 600 }}>
               {product.species === 'GATO' ? (
                 <Cat size={13} aria-hidden="true" color="var(--brand-forest-600)" />
               ) : (
@@ -172,7 +172,10 @@ export default function ProductCard({
               {product.commercialName}
             </Link>
           </h3>
+        </div>
 
+        {/* Coluna 2 (Base / Largura Total no Mobile): Métricas Bromatológicas & Selos */}
+        <div className="editorial-card-meta-full">
           {/* Mini-Grid de Métricas Bromatológicas Chave */}
           <div className="nutri-stat-grid">
             <div className="nutri-stat-item">
@@ -192,7 +195,7 @@ export default function ProductCard({
           {/* Linha Consolidada de Ingredientes & Selos */}
           <div className="editorial-card-ingredients">
             {parsedIngredients.length > 0 && (
-              <span style={{ backgroundColor: 'var(--bg-muted)', padding: '2px 8px', borderRadius: '4px', fontSize: '0.78rem' }}>
+              <span style={{ backgroundColor: 'var(--bg-muted)', padding: '3px 8px', borderRadius: '4px', fontSize: '0.76rem' }}>
                 <strong style={{ color: 'var(--text-muted)' }}>1º Ingrediente:</strong> {parsedIngredients[0]}
               </span>
             )}
@@ -201,23 +204,23 @@ export default function ProductCard({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '4px',
-                color: product.antioxidantType === 'NATURAL' ? '#047857' : '#b45309',
-                backgroundColor: product.antioxidantType === 'NATURAL' ? '#ecfdf5' : '#fffbeb',
-                border: product.antioxidantType === 'NATURAL' ? '1px solid #a7f3d0' : '1px solid #fde68a',
-                padding: '2px 8px',
+                color: product.antioxidantType === 'NATURAL' ? 'var(--brand-forest-700)' : 'var(--gold-800)',
+                backgroundColor: product.antioxidantType === 'NATURAL' ? 'var(--brand-forest-50)' : 'var(--gold-50)',
+                border: product.antioxidantType === 'NATURAL' ? '1px solid var(--brand-forest-200)' : '1px solid var(--gold-200)',
+                padding: '3px 8px',
                 borderRadius: '4px',
-                fontSize: '0.76rem',
+                fontSize: '0.74rem',
                 fontWeight: 600,
               }}
             >
               {product.antioxidantType === 'NATURAL' ? (
                 <>
-                  <Leaf size={12} color="#059669" />
+                  <Leaf size={12} color="var(--brand-forest-600)" aria-hidden="true" />
                   <span>Conservação Natural</span>
                 </>
               ) : (
                 <>
-                  <FlaskConical size={12} color="#d97706" />
+                  <FlaskConical size={12} color="var(--gold-600)" aria-hidden="true" />
                   <span>Conservantes Sintéticos</span>
                 </>
               )}
@@ -228,12 +231,12 @@ export default function ProductCard({
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '4px',
-                  color: '#92400e',
-                  backgroundColor: '#fffbeb',
-                  border: '1px solid #fde68a',
-                  padding: '2px 8px',
+                  color: 'var(--gold-800)',
+                  backgroundColor: 'var(--gold-50)',
+                  border: '1px solid var(--gold-200)',
+                  padding: '3px 8px',
                   borderRadius: '4px',
-                  fontSize: '0.76rem',
+                  fontSize: '0.74rem',
                   fontWeight: 600,
                 }}
               >
@@ -246,16 +249,16 @@ export default function ProductCard({
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '4px',
-                  color: '#047857',
-                  backgroundColor: '#ecfdf5',
-                  border: '1px solid #a7f3d0',
-                  padding: '2px 8px',
+                  color: 'var(--brand-forest-700)',
+                  backgroundColor: 'var(--brand-forest-50)',
+                  border: '1px solid var(--brand-forest-200)',
+                  padding: '3px 8px',
                   borderRadius: '4px',
-                  fontSize: '0.76rem',
+                  fontSize: '0.74rem',
                   fontWeight: 600,
                 }}
               >
-                <CheckCircle2 size={12} color="#059669" />
+                <CheckCircle2 size={12} color="var(--brand-forest-600)" aria-hidden="true" />
                 <span>Zero Transgênicos</span>
               </span>
             )}
@@ -285,7 +288,7 @@ export default function ProductCard({
                   gap: '2px',
                 }}
               >
-                <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.65rem', fontWeight: 900, lineHeight: 1 }}>
+                <span style={{ fontFamily: 'var(--font-heading)', fontSize: '1.55rem', fontWeight: 900, lineHeight: 1, fontVariantNumeric: 'tabular-nums' }}>
                   {product.scoreTotal}
                 </span>
                 <span style={{ fontSize: '0.75rem', fontWeight: 700, opacity: 0.75 }}>
@@ -347,86 +350,67 @@ export default function ProductCard({
             </div>
           )}
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', width: '100%' }}>
+          <div className="editorial-card-cta-stack">
             <Link
               href={`/produto/${product.slug}`}
               className="editorial-btn-primary"
             >
               <span>Ver Análise Completa</span>
-              <ArrowRight size={14} />
+              <ArrowRight size={14} aria-hidden="true" />
             </Link>
 
-            {onToggleCompare ? (
-              <button
-                type="button"
-                onClick={() =>
-                  onToggleCompare({
-                    slug: product.slug,
-                    commercialName: product.commercialName,
-                    brand: product.brand,
-                  })
-                }
-                disabled={compareDisabled && !isCompareSelected}
-                aria-pressed={isCompareSelected}
-                className="editorial-btn-secondary"
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: '6px',
-                  padding: '8px 12px',
-                  minHeight: '38px',
-                  borderRadius: 'var(--radius-xs)',
-                  backgroundColor: isCompareSelected ? 'var(--brand-forest-50)' : 'var(--bg-subtle)',
-                  border: '1px solid',
-                  borderColor: isCompareSelected ? 'var(--brand-forest-600)' : 'var(--border-cream-dark)',
-                  color: isCompareSelected ? 'var(--brand-forest-700)' : 'var(--brand-forest-900)',
-                  fontSize: '0.80rem',
-                  fontWeight: isCompareSelected ? 700 : 600,
-                  cursor: compareDisabled && !isCompareSelected ? 'not-allowed' : 'pointer',
-                  opacity: compareDisabled && !isCompareSelected ? 0.5 : 1,
-                }}
-              >
-                {isCompareSelected ? <CheckCircle2 size={14} color="var(--brand-forest-600)" /> : <Scale size={14} />}
-                <span>{isCompareSelected ? 'Na comparação' : 'Comparar'}</span>
-              </button>
-            ) : (
-              <Link
-                href={`/comparar?p1=${product.slug}`}
-                className="editorial-btn-secondary"
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: '6px',
-                  padding: '8px 12px',
-                  minHeight: '38px',
-                  borderRadius: 'var(--radius-xs)',
-                  backgroundColor: 'var(--bg-subtle)',
-                  border: '1px solid var(--border-cream-dark)',
-                  color: 'var(--brand-forest-900)',
-                  fontSize: '0.80rem',
-                  fontWeight: 600,
-                  textDecoration: 'none',
-                }}
-              >
-                <Scale size={14} />
-                <span>Comparar</span>
-              </Link>
-            )}
+            <div className="editorial-card-cta-secondary-row">
+              {onToggleCompare ? (
+                <button
+                  type="button"
+                  onClick={() =>
+                    onToggleCompare({
+                      slug: product.slug,
+                      commercialName: product.commercialName,
+                      brand: product.brand,
+                    })
+                  }
+                  disabled={compareDisabled && !isCompareSelected}
+                  aria-pressed={isCompareSelected}
+                  className="editorial-btn-secondary"
+                  style={{
+                    backgroundColor: isCompareSelected ? 'var(--brand-forest-50)' : 'var(--bg-subtle)',
+                    borderColor: isCompareSelected ? 'var(--brand-forest-600)' : 'var(--border-cream-dark)',
+                    color: isCompareSelected ? 'var(--brand-forest-700)' : 'var(--brand-forest-900)',
+                    fontWeight: isCompareSelected ? 700 : 600,
+                    cursor: compareDisabled && !isCompareSelected ? 'not-allowed' : 'pointer',
+                    opacity: compareDisabled && !isCompareSelected ? 0.5 : 1,
+                  }}
+                >
+                  {isCompareSelected ? <CheckCircle2 size={14} color="var(--brand-forest-600)" aria-hidden="true" /> : <Scale size={14} aria-hidden="true" />}
+                  <span>{isCompareSelected ? 'Na comparação' : 'Comparar'}</span>
+                </button>
+              ) : (
+                <Link
+                  href={`/comparar?p1=${product.slug}`}
+                  className="editorial-btn-secondary"
+                  style={{
+                    backgroundColor: 'var(--bg-subtle)',
+                    borderColor: 'var(--border-cream-dark)',
+                    color: 'var(--brand-forest-900)',
+                    fontWeight: 600,
+                  }}
+                >
+                  <Scale size={14} aria-hidden="true" />
+                  <span>Comparar</span>
+                </Link>
+              )}
 
-            {hasAffiliates && (
-              <Link
-                href={`/produto/${product.slug}#onde-comprar`}
-                className="editorial-btn-secondary"
-                style={{
-                  minHeight: '38px',
-                }}
-              >
-                <ShoppingCart size={13} />
-                <span>Onde Comprar</span>
-              </Link>
-            )}
+              {hasAffiliates && (
+                <Link
+                  href={`/produto/${product.slug}#onde-comprar`}
+                  className="editorial-btn-secondary"
+                >
+                  <ShoppingCart size={14} aria-hidden="true" />
+                  <span>Onde Comprar</span>
+                </Link>
+              )}
+            </div>
           </div>
         </div>
       </div>

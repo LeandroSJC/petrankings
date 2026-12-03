@@ -3,33 +3,40 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, X, PawPrint, Building2, ShieldCheck, Scale, Calculator } from 'lucide-react';
+import {
+  Menu,
+  X,
+  PawPrint,
+  Building2,
+  ShieldCheck,
+  Scale,
+  Calculator,
+  Home,
+  BookOpen,
+  FileText,
+  MessageSquare,
+} from 'lucide-react';
 import QuickSearch from '@/components/QuickSearch';
 
 
 export default function Header() {
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [currentHash, setCurrentHash] = useState('');
-
-  useEffect(() => {
-    setCurrentHash(window.location.hash);
-    const onHashChange = () => setCurrentHash(window.location.hash);
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
-  }, []);
 
   const mobileNavLinks = [
-    { href: '/', label: 'Início (Observatório)' },
-    { href: '/catalogo', label: 'Catálogo de Rações' },
+    { href: '/', label: 'Início (Observatório)', icon: Home },
+    { href: '/catalogo', label: 'Catálogo de Rações', icon: PawPrint },
+    { href: '/#estudos', label: 'Estudos & Guias Técnicos', icon: BookOpen },
     { href: '/comparar', label: 'Comparador de Rações', icon: Scale },
     { href: '/calculadora', label: 'Calculadora de Porção', icon: Calculator },
-    { href: '/sobre', label: 'Metodologia' },
-    { href: '/contato', label: 'Fale Conosco' },
+    { href: '/sobre', label: 'Metodologia & Pilares', icon: FileText },
+    { href: '/contato', label: 'Fale Conosco', icon: MessageSquare },
+    { href: '/fabricante', label: 'Área do Fabricante', icon: Building2 },
   ];
 
   const isActive = (href: string) => {
     if (href === '/') return pathname === '/';
+    if (href === '/#estudos') return pathname.startsWith('/guias');
     return pathname.startsWith(href);
   };
 
@@ -82,19 +89,10 @@ export default function Header() {
         position: 'sticky',
         top: 0,
         zIndex: 100,
-        boxShadow: '0 4px 20px rgba(8, 33, 21, 0.04)',
+        boxShadow: '0 2px 12px rgba(13, 38, 29, 0.04)',
       }}
     >
-      <div
-        className="container"
-        style={{
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          height: '76px',
-          gap: '16px',
-        }}
-      >
+      <div className="container site-header-inner">
         {/* Logotipo Editorial Premium */}
         <Link
           href="/"
@@ -204,19 +202,11 @@ export default function Header() {
         </div>
       </div>
 
-      {/* Menu Mobile */}
+      {/* Menu Mobile (Bottom Sheet ergonômico em celulares / Dropdown em tablets) */}
       {mobileMenuOpen && (
         <>
           <div
-            style={{
-              position: 'fixed',
-              top: '78px',
-              left: 0,
-              right: 0,
-              bottom: 0,
-              backgroundColor: 'rgba(4, 20, 12, 0.65)',
-              zIndex: 998,
-            }}
+            className="mobile-drawer-backdrop"
             onClick={() => setMobileMenuOpen(false)}
           />
 
@@ -225,28 +215,56 @@ export default function Header() {
             role="dialog"
             aria-modal="true"
             aria-label="Menu de navegação móvel"
-            style={{
-              position: 'absolute',
-              top: '78px',
-              left: 0,
-              right: 0,
-              width: '100%',
-              backgroundColor: '#ffffff',
-              borderBottom: '2px solid var(--border-cream)',
-              boxShadow: '0 20px 48px rgba(4, 20, 12, 0.22)',
-              padding: '20px 24px 28px 24px',
-              display: 'flex',
-              flexDirection: 'column',
-              gap: '16px',
-              zIndex: 999,
-            }}
+            className="mobile-drawer-sheet"
           >
+            <div className="mobile-drawer-grabber" aria-hidden="true" />
+
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                paddingBottom: '10px',
+                borderBottom: '1px solid var(--border-cream)',
+              }}
+            >
+              <span
+                style={{
+                  fontFamily: 'var(--font-heading)',
+                  fontSize: '1.02rem',
+                  fontWeight: 800,
+                  color: 'var(--brand-forest-900)',
+                }}
+              >
+                Navegação e Institucional
+              </span>
+              <button
+                type="button"
+                onClick={() => setMobileMenuOpen(false)}
+                aria-label="Fechar menu"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  width: '40px',
+                  height: '40px',
+                  borderRadius: 'var(--radius-full)',
+                  backgroundColor: 'var(--bg-muted)',
+                  border: '1px solid var(--border-cream)',
+                  color: 'var(--brand-forest-900)',
+                }}
+              >
+                <X size={18} aria-hidden="true" />
+              </button>
+            </div>
+
             <nav
               aria-label="Links do menu móvel"
-              style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}
+              style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}
             >
               {mobileNavLinks.map((link) => {
                 const active = isActive(link.href);
+                const Icon = link.icon;
                 return (
                   <Link
                     key={link.href}
@@ -254,26 +272,35 @@ export default function Header() {
                     onClick={() => setMobileMenuOpen(false)}
                     aria-current={active ? 'page' : undefined}
                     style={{
-                      fontSize: '0.98rem',
+                      fontSize: '0.94rem',
                       fontWeight: active ? 700 : 600,
                       color: active ? 'var(--brand-forest-700)' : 'var(--text-main)',
                       backgroundColor: active ? 'var(--brand-forest-50)' : '#ffffff',
-                      padding: '12px 16px',
+                      padding: '12px 14px',
+                      minHeight: '46px',
                       borderRadius: 'var(--radius-sm)',
-                      border: active ? '1px solid var(--brand-forest-200)' : '1px solid var(--border-cream)',
+                      border: active ? '1px solid var(--brand-forest-200)' : '1px solid var(--border-cream-light)',
                       borderLeft: active ? '4px solid var(--brand-forest-600)' : '4px solid transparent',
                       transition: 'var(--transition-fast)',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'space-between',
+                      gap: '10px',
                       textDecoration: 'none',
                     }}
                   >
-                    <span>{link.label}</span>
+                    <span style={{ display: 'inline-flex', alignItems: 'center', gap: '10px' }}>
+                      <Icon
+                        size={17}
+                        color={active ? 'var(--brand-forest-700)' : 'var(--text-muted)'}
+                        aria-hidden="true"
+                      />
+                      <span>{link.label}</span>
+                    </span>
                     {active && (
                       <span
                         style={{
-                          fontSize: '0.72rem',
+                          fontSize: '0.68rem',
                           fontWeight: 700,
                           textTransform: 'uppercase',
                           color: 'var(--brand-forest-700)',
@@ -292,18 +319,18 @@ export default function Header() {
 
             <div
               style={{
-                padding: '14px 16px',
+                padding: '12px 14px',
                 backgroundColor: 'var(--bg-subtle)',
-                borderRadius: 'var(--radius-md)',
+                borderRadius: 'var(--radius-sm)',
                 border: '1px solid var(--border-cream)',
                 display: 'flex',
                 alignItems: 'center',
-                gap: '12px',
+                gap: '10px',
               }}
             >
-              <ShieldCheck size={20} color="var(--brand-forest-600)" aria-hidden="true" />
-              <span style={{ fontSize: '0.82rem', color: 'var(--text-body)', lineHeight: 1.4 }}>
-                Índice 100% determinístico baseado nas informações oficiais dos fabricantes e no Manual ABINPET 11ª Edição.
+              <ShieldCheck size={18} color="var(--brand-forest-700)" style={{ flexShrink: 0 }} aria-hidden="true" />
+              <span style={{ fontSize: '0.80rem', color: 'var(--text-body)', lineHeight: 1.4 }}>
+                Índice determinístico baseado nas páginas oficiais dos fabricantes e no Manual ABINPET 11ª Edição.
               </span>
             </div>
           </div>

@@ -177,9 +177,9 @@ export default function CalculatorPage() {
 
         {/* Componente Interativo Principal */}
         <div className="container" style={{ maxWidth: '1080px', paddingTop: '24px' }}>
-          <main style={{ marginBottom: '60px' }}>
+          <section style={{ marginBottom: '48px' }}>
             <FoodCalculator />
-          </main>
+          </section>
 
           {/* Seção Educativa & Rigor Zootécnico */}
           <section

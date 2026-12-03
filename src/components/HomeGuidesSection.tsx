@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { BookOpen, Clock, ChevronLeft, ChevronRight, ArrowRight } from 'lucide-react';
+import { BookOpen, Clock, ChevronLeft, ChevronRight, ArrowRight, Dog, Cat, PawPrint } from 'lucide-react';
 import type { GuideItem } from '@/lib/content/guides';
 
 interface HomeGuidesSectionProps {
@@ -76,10 +76,29 @@ export default function HomeGuidesSection({
     setCurrentPage(1);
   };
 
-  const getSpeciesBadge = (target: GuideItem['speciesTarget']) => {
-    if (target === 'Cães') return '🐶 Cães';
-    if (target === 'Gatos') return '🐱 Gatos';
-    return '🐾 Cães e Gatos';
+  const renderSpeciesBadge = (target: GuideItem['speciesTarget']) => {
+    if (target === 'Cães') {
+      return (
+        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontWeight: 600, color: 'var(--brand-forest-800)' }}>
+          <Dog size={13} aria-hidden="true" />
+          <span>Cães</span>
+        </span>
+      );
+    }
+    if (target === 'Gatos') {
+      return (
+        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontWeight: 600, color: 'var(--brand-forest-800)' }}>
+          <Cat size={13} aria-hidden="true" />
+          <span>Gatos</span>
+        </span>
+      );
+    }
+    return (
+      <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontWeight: 600, color: 'var(--brand-forest-800)' }}>
+        <PawPrint size={13} aria-hidden="true" />
+        <span>Cães e Gatos</span>
+      </span>
+    );
   };
 
   // Contagens para os filtros
@@ -146,39 +165,20 @@ export default function HomeGuidesSection({
             </p>
           </div>
 
-          {/* Abas Interativas de Filtro por Espécie */}
+          {/* Abas Interativas de Filtro por Espécie (Scroll horizontal limpo no mobile) */}
           <div
             role="tablist"
             aria-label="Filtrar estudos por espécie"
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              backgroundColor: 'var(--bg-subtle)',
-              padding: '4px',
-              borderRadius: 'var(--radius-sm)',
-              border: '1px solid var(--border-cream)',
-              gap: '4px',
-              flexWrap: 'wrap',
-            }}
+            className="home-guides-filter-strip"
           >
             <button
               type="button"
               role="tab"
               aria-selected={selectedFilter === 'TODOS'}
               onClick={() => handleFilterChange('TODOS')}
-              style={{
-                padding: '7px 14px',
-                borderRadius: '6px',
-                fontSize: '0.82rem',
-                fontWeight: 700,
-                border: 'none',
-                cursor: 'pointer',
-                transition: 'var(--transition-fast)',
-                backgroundColor: selectedFilter === 'TODOS' ? 'var(--brand-forest-700)' : 'transparent',
-                color: selectedFilter === 'TODOS' ? '#ffffff' : 'var(--text-body)',
-              }}
+              className={`home-guides-filter-btn ${selectedFilter === 'TODOS' ? 'active' : ''}`}
             >
-              Todos ({counts.todos})
+              <span>Todos ({counts.todos})</span>
             </button>
 
             <button
@@ -186,19 +186,10 @@ export default function HomeGuidesSection({
               role="tab"
               aria-selected={selectedFilter === 'CAES'}
               onClick={() => handleFilterChange('CAES')}
-              style={{
-                padding: '7px 14px',
-                borderRadius: '6px',
-                fontSize: '0.82rem',
-                fontWeight: 700,
-                border: 'none',
-                cursor: 'pointer',
-                transition: 'var(--transition-fast)',
-                backgroundColor: selectedFilter === 'CAES' ? 'var(--brand-forest-700)' : 'transparent',
-                color: selectedFilter === 'CAES' ? '#ffffff' : 'var(--text-body)',
-              }}
+              className={`home-guides-filter-btn ${selectedFilter === 'CAES' ? 'active' : ''}`}
             >
-              🐶 Cães ({counts.caes})
+              <Dog size={14} aria-hidden="true" />
+              <span>Cães ({counts.caes})</span>
             </button>
 
             <button
@@ -206,19 +197,10 @@ export default function HomeGuidesSection({
               role="tab"
               aria-selected={selectedFilter === 'GATOS'}
               onClick={() => handleFilterChange('GATOS')}
-              style={{
-                padding: '7px 14px',
-                borderRadius: '6px',
-                fontSize: '0.82rem',
-                fontWeight: 700,
-                border: 'none',
-                cursor: 'pointer',
-                transition: 'var(--transition-fast)',
-                backgroundColor: selectedFilter === 'GATOS' ? 'var(--brand-forest-700)' : 'transparent',
-                color: selectedFilter === 'GATOS' ? '#ffffff' : 'var(--text-body)',
-              }}
+              className={`home-guides-filter-btn ${selectedFilter === 'GATOS' ? 'active' : ''}`}
             >
-              🐱 Gatos ({counts.gatos})
+              <Cat size={14} aria-hidden="true" />
+              <span>Gatos ({counts.gatos})</span>
             </button>
 
             <button
@@ -226,37 +208,22 @@ export default function HomeGuidesSection({
               role="tab"
               aria-selected={selectedFilter === 'AMBOS'}
               onClick={() => handleFilterChange('AMBOS')}
-              style={{
-                padding: '7px 14px',
-                borderRadius: '6px',
-                fontSize: '0.82rem',
-                fontWeight: 700,
-                border: 'none',
-                cursor: 'pointer',
-                transition: 'var(--transition-fast)',
-                backgroundColor: selectedFilter === 'AMBOS' ? 'var(--brand-forest-700)' : 'transparent',
-                color: selectedFilter === 'AMBOS' ? '#ffffff' : 'var(--text-body)',
-              }}
+              className={`home-guides-filter-btn ${selectedFilter === 'AMBOS' ? 'active' : ''}`}
             >
-              🐾 Ambos ({counts.ambos})
+              <PawPrint size={14} aria-hidden="true" />
+              <span>Ambos ({counts.ambos})</span>
             </button>
           </div>
         </div>
 
         {/* Grid de Cards dos Estudos */}
         {paginatedGuides.length > 0 ? (
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-              gap: '24px',
-            }}
-          >
+          <div className="home-guides-grid">
             {paginatedGuides.map((guide) => (
               <article
                 key={guide.slug}
                 style={{
-                  backgroundColor: 'var(--bg-subtle)',
+                  backgroundColor: '#ffffff',
                   borderRadius: 'var(--radius-md)',
                   border: '1px solid var(--border-cream)',
                   overflow: 'hidden',
@@ -266,7 +233,7 @@ export default function HomeGuidesSection({
                 }}
                 className="guide-grid-card"
               >
-                <div style={{ position: 'relative', height: '200px', backgroundColor: 'var(--bg-muted)' }}>
+                <div style={{ position: 'relative', height: '190px', backgroundColor: 'var(--bg-muted)' }}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={guide.coverImageUrl}
@@ -279,38 +246,39 @@ export default function HomeGuidesSection({
                       position: 'absolute',
                       top: '12px',
                       left: '12px',
-                      backgroundColor: 'rgba(15, 23, 42, 0.88)',
+                      backgroundColor: 'rgba(13, 38, 29, 0.88)',
                       backdropFilter: 'blur(4px)',
                       color: '#ffffff',
                       padding: '3px 10px',
                       borderRadius: 'var(--radius-full)',
-                      fontSize: '0.70rem',
+                      fontSize: '0.68rem',
                       fontWeight: 700,
                       textTransform: 'uppercase',
+                      letterSpacing: '0.03em',
                     }}
                   >
                     {guide.cluster}
                   </div>
                 </div>
 
-                <div style={{ padding: '24px 22px', flex: 1, display: 'flex', flexDirection: 'column' }}>
+                <div style={{ padding: '18px 18px 20px 18px', flex: 1, display: 'flex', flexDirection: 'column' }}>
                   <div
                     style={{
                       display: 'flex',
                       alignItems: 'center',
                       gap: '8px',
-                      fontSize: '0.78rem',
+                      fontSize: '0.76rem',
                       color: 'var(--text-muted)',
-                      marginBottom: '10px',
+                      marginBottom: '8px',
                       flexWrap: 'wrap',
                     }}
                   >
-                    <Clock size={13} aria-hidden="true" />
-                    <span>{guide.readingTimeMinutes} min</span>
-                    <span>•</span>
-                    <span style={{ fontWeight: 600, color: 'var(--brand-forest-800)' }}>
-                      {getSpeciesBadge(guide.speciesTarget)}
+                    <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
+                      <Clock size={13} aria-hidden="true" />
+                      <span>{guide.readingTimeMinutes} min</span>
                     </span>
+                    <span>•</span>
+                    {renderSpeciesBadge(guide.speciesTarget)}
                     <span>•</span>
                     <span>
                       {new Date(guide.publishedAt + 'T12:00:00Z').toLocaleDateString('pt-BR', {
@@ -402,48 +370,21 @@ export default function HomeGuidesSection({
               type="button"
               onClick={() => handlePageChange(Math.max(1, currentPage - 1))}
               disabled={currentPage === 1}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '6px',
-                padding: '8px 16px',
-                borderRadius: 'var(--radius-sm)',
-                border: '1px solid var(--border-cream)',
-                backgroundColor: currentPage === 1 ? 'transparent' : '#ffffff',
-                color: currentPage === 1 ? 'var(--text-muted)' : 'var(--brand-forest-800)',
-                cursor: currentPage === 1 ? 'not-allowed' : 'pointer',
-                fontSize: '0.85rem',
-                fontWeight: 600,
-                opacity: currentPage === 1 ? 0.5 : 1,
-                transition: 'var(--transition-fast)',
-              }}
+              className="pagination-btn"
               aria-label="Página anterior"
             >
               <ChevronLeft size={16} />
               <span>Anterior</span>
             </button>
 
-            <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap', justifyContent: 'center' }}>
               {Array.from({ length: totalPages }, (_, i) => i + 1).map((pageNum) => (
                 <button
                   key={pageNum}
                   type="button"
                   onClick={() => handlePageChange(pageNum)}
                   aria-current={currentPage === pageNum ? 'page' : undefined}
-                  style={{
-                    minWidth: '36px',
-                    height: '36px',
-                    padding: '0 8px',
-                    borderRadius: 'var(--radius-sm)',
-                    border: '1px solid',
-                    borderColor: currentPage === pageNum ? 'var(--brand-forest-700)' : 'var(--border-cream)',
-                    backgroundColor: currentPage === pageNum ? 'var(--brand-forest-700)' : '#ffffff',
-                    color: currentPage === pageNum ? '#ffffff' : 'var(--brand-forest-800)',
-                    cursor: currentPage === pageNum ? 'default' : 'pointer',
-                    fontSize: '0.85rem',
-                    fontWeight: 700,
-                    transition: 'var(--transition-fast)',
-                  }}
+                  className={`pagination-btn pagination-page-btn ${currentPage === pageNum ? 'active' : ''}`}
                   aria-label={`Ir para a página ${pageNum}`}
                 >
                   {pageNum}
@@ -455,21 +396,7 @@ export default function HomeGuidesSection({
               type="button"
               onClick={() => handlePageChange(Math.min(totalPages, currentPage + 1))}
               disabled={currentPage === totalPages}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '6px',
-                padding: '8px 16px',
-                borderRadius: 'var(--radius-sm)',
-                border: '1px solid var(--border-cream)',
-                backgroundColor: currentPage === totalPages ? 'transparent' : '#ffffff',
-                color: currentPage === totalPages ? 'var(--text-muted)' : 'var(--brand-forest-800)',
-                cursor: currentPage === totalPages ? 'not-allowed' : 'pointer',
-                fontSize: '0.85rem',
-                fontWeight: 600,
-                opacity: currentPage === totalPages ? 0.5 : 1,
-                transition: 'var(--transition-fast)',
-              }}
+              className="pagination-btn"
               aria-label="Próxima página"
             >
               <span>Próxima</span>

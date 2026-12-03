@@ -22,6 +22,7 @@ import {
   BookOpen,
   Clock,
   ArrowRight,
+  ArrowLeftRight,
   ScanBarcode,
   Droplets,
   Bone,
@@ -541,26 +542,17 @@ export default async function ProductDetailPage({
           </div>
 
           {/* CABEÇALHO DA AVALIAÇÃO TÉCNICA */}
-          <div
-            style={{
-              backgroundColor: '#ffffff',
-              borderRadius: 'var(--radius-md)',
-              border: '1px solid var(--border-cream)',
-              padding: '24px 28px',
-              marginBottom: '24px',
-              boxShadow: 'var(--shadow-sm)',
-            }}
-          >
+          <div className="dossier-card">
             <div
               style={{
                 display: 'flex',
                 alignItems: 'flex-start',
                 justifyContent: 'space-between',
                 flexWrap: 'wrap',
-                gap: '20px',
+                gap: '18px',
               }}
             >
-              <div style={{ display: 'flex', gap: '18px', flex: 1, minWidth: '280px', flexWrap: 'wrap' }}>
+              <div style={{ display: 'flex', gap: '16px', flex: 1, minWidth: 'min(100%, 260px)', flexWrap: 'wrap' }}>
                 {product.frontLabelImageUrl && (
                   <div
                     style={{
@@ -649,18 +641,19 @@ export default async function ProductDetailPage({
                         display: 'inline-flex',
                         alignItems: 'center',
                         gap: '6px',
-                        padding: '5px 14px',
-                        borderRadius: '20px',
+                        padding: '8px 14px',
+                        minHeight: '40px',
+                        borderRadius: 'var(--radius-full)',
                         backgroundColor: '#ffffff',
                         border: '1px solid var(--border-cream-dark)',
                         color: 'var(--brand-forest-900)',
-                        fontSize: '0.78rem',
+                        fontSize: '0.80rem',
                         fontWeight: 700,
                         textDecoration: 'none',
                         boxShadow: 'var(--shadow-xs)',
                       }}
                     >
-                      <Scale size={13} color="var(--brand-forest-700)" />
+                      <Scale size={14} color="var(--brand-forest-700)" aria-hidden="true" />
                       <span>{isSnack || isComplementar ? 'Comparar com Outro Alimento' : 'Comparar com Outra Ração'}</span>
                     </Link>
 
@@ -671,17 +664,18 @@ export default async function ProductDetailPage({
                           display: 'inline-flex',
                           alignItems: 'center',
                           gap: '6px',
-                          padding: '5px 12px',
-                          borderRadius: '20px',
+                          padding: '8px 14px',
+                          minHeight: '40px',
+                          borderRadius: 'var(--radius-full)',
                           backgroundColor: 'var(--brand-forest-50)',
-                          border: '1px solid var(--border-cream)',
+                          border: '1px solid var(--brand-forest-200)',
                           color: 'var(--brand-forest-800)',
-                          fontSize: '0.78rem',
+                          fontSize: '0.80rem',
                           fontWeight: 700,
                           textDecoration: 'none',
                         }}
                       >
-                        <Store size={13} color="var(--brand-forest-700)" />
+                        <Store size={14} color="var(--brand-forest-700)" aria-hidden="true" />
                         <span>Disponível em {product.affiliateLinks.length} {product.affiliateLinks.length === 1 ? 'loja' : 'lojas'} • Ver Ofertas</span>
                       </a>
                     )}
@@ -708,7 +702,7 @@ export default async function ProductDetailPage({
                   <span style={{ fontSize: '0.70rem', fontWeight: 800, textTransform: 'uppercase', color: displayTier.color, letterSpacing: '0.5px' }}>
                     Índice de Conformidade
                   </span>
-                  <span style={{ fontFamily: 'var(--font-heading)', fontSize: '2.4rem', fontWeight: 900, color: displayTier.color, lineHeight: 1, margin: '2px 0' }}>
+                  <span style={{ fontFamily: 'var(--font-heading)', fontSize: '2.4rem', fontWeight: 900, color: displayTier.color, lineHeight: 1, margin: '2px 0', fontVariantNumeric: 'tabular-nums' }}>
                     {displayScore}
                   </span>
                   <span style={{ fontSize: '0.76rem', fontWeight: 700, color: displayTier.color }}>
@@ -805,14 +799,7 @@ export default async function ProductDetailPage({
           </div>
 
           {/* GRID DE DUAS COLUNAS: CUSTÓDIA DOCUMENTAL E EXTRATO DA ANÁLISE */}
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-              gap: '24px',
-              marginBottom: '32px',
-            }}
-          >
+          <div className="dossier-two-col">
             {/* PAINEL DE CUSTÓDIA DIGITAL E EVIDÊNCIA DO FABRICANTE */}
             <section className="custodia-panel">
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
@@ -925,16 +912,7 @@ export default async function ProductDetailPage({
           </div>
 
           {/* TABELA BROMATOLÓGICA: MATÉRIA NATURAL (MN) vs MATÉRIA SECA (MS) */}
-          <section
-            style={{
-              backgroundColor: '#ffffff',
-              borderRadius: 'var(--radius-md)',
-              border: '1px solid var(--border-cream)',
-              padding: '28px',
-              marginBottom: '32px',
-              boxShadow: 'var(--shadow-xs)',
-            }}
-          >
+          <section className="dossier-card">
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '6px' }}>
               <FlaskConical size={20} color="var(--brand-forest-700)" />
               <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.25rem', fontWeight: 800, color: 'var(--brand-forest-900)' }}>
@@ -967,8 +945,13 @@ export default async function ProductDetailPage({
               </p>
             )}
 
-            <div className="table-nutri-wrapper">
-              <table className="table-nutri">
+            <div className="table-responsive-wrapper" style={{ marginTop: 0, marginBottom: 0 }}>
+              <div className="table-scroll-hint-badge" aria-hidden="true">
+                <ArrowLeftRight size={12} />
+                <span>Deslize para ver Matéria Seca (MS) e referência ABINPET</span>
+              </div>
+              <div className="table-nutri-wrapper">
+                <table className="table-nutri">
                 <thead>
                   <tr>
                     <th>Nutriente / Parâmetro</th>
@@ -1165,6 +1148,7 @@ export default async function ProductDetailPage({
                   )}
                 </tbody>
               </table>
+              </div>
             </div>
 
             {/* GUIA SEMAFÓRICO DE CONFORMIDADE BROMATOLÓGICA */}
@@ -1202,16 +1186,7 @@ export default async function ProductDetailPage({
           </section>
 
           {/* INGREDIENTES DECLARADOS E ADITIVOS */}
-          <section
-            style={{
-              backgroundColor: '#ffffff',
-              borderRadius: 'var(--radius-md)',
-              border: '1px solid var(--border-cream)',
-              padding: '28px',
-              marginBottom: '32px',
-              boxShadow: 'var(--shadow-xs)',
-            }}
-          >
+          <section className="dossier-card">
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '14px' }}>
               <FlaskConical size={20} color="var(--brand-forest-700)" />
               <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.25rem', fontWeight: 800, color: 'var(--brand-forest-900)', margin: 0 }}>
@@ -1293,19 +1268,7 @@ export default async function ProductDetailPage({
               )}
             </div>
 
-            <div
-              style={{
-                backgroundColor: 'var(--bg-cream-main)',
-                borderRadius: 'var(--radius-sm)',
-                padding: '18px 20px',
-                fontSize: '0.88rem',
-                color: 'var(--text-body)',
-                lineHeight: 1.7,
-                textAlign: 'justify',
-                textJustify: 'inter-word',
-                border: '1px solid var(--border-cream-light)',
-              }}
-            >
+            <div className="dossier-ingredients-box">
               <strong style={{ color: 'var(--brand-forest-900)', display: 'block', marginBottom: '8px' }}>
                 Composição Básica Declarada pelo Fabricante (Ordem Decrescente de Inclusão — IN MAPA nº 22/2009):
               </strong>
@@ -1317,15 +1280,8 @@ export default async function ProductDetailPage({
           {product.affiliateLinks && product.affiliateLinks.length > 0 && (
             <section
               id="onde-comprar"
-              style={{
-                scrollMarginTop: '100px',
-                backgroundColor: '#ffffff',
-                borderRadius: 'var(--radius-md)',
-                border: '1px solid var(--border-cream)',
-                padding: '24px 28px',
-                marginBottom: '32px',
-                boxShadow: 'var(--shadow-xs)',
-              }}
+              className="dossier-card"
+              style={{ scrollMarginTop: 'calc(var(--header-height) + 16px)' }}
             >
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
                 <Store size={20} color="var(--brand-forest-700)" />
@@ -1373,14 +1329,8 @@ export default async function ProductDetailPage({
           {productGuides.allGuides.length > 0 && (
             <section
               id="estudos-relacionados"
-              style={{
-                scrollMarginTop: '100px',
-                backgroundColor: '#ffffff',
-                borderRadius: 'var(--radius-md)',
-                border: '1px solid var(--border-cream)',
-                padding: '24px 28px',
-                boxShadow: 'var(--shadow-xs)',
-              }}
+              className="dossier-card"
+              style={{ scrollMarginTop: 'calc(var(--header-height) + 16px)', marginBottom: 0 }}
             >
               <div
                 style={{
@@ -1432,7 +1382,7 @@ export default async function ProductDetailPage({
               <div
                 style={{
                   display: 'grid',
-                  gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
                   gap: '16px',
                 }}
               >

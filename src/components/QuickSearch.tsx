@@ -4,7 +4,7 @@ import React, { useState, useEffect, useRef, useTransition } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
-import { Search, X, Loader2, Sparkles, ArrowRight, Dog, Cat } from 'lucide-react';
+import { Search, X, Loader2, Compass, ArrowRight, Dog, Cat } from 'lucide-react';
 
 interface SearchProduct {
   id: string;
@@ -274,17 +274,23 @@ export default function QuickSearch() {
                 onClick={() => setIsOpen(false)}
                 aria-label="Fechar busca"
                 style={{
-                  border: 'none',
+                  border: '1px solid var(--border-cream)',
                   backgroundColor: 'var(--bg-muted)',
-                  borderRadius: '6px',
-                  padding: '4px 8px',
+                  borderRadius: 'var(--radius-sm)',
+                  minWidth: '36px',
+                  minHeight: '36px',
+                  padding: '0 8px',
                   fontSize: '0.74rem',
-                  fontWeight: 600,
-                  color: 'var(--text-muted)',
+                  fontWeight: 700,
+                  color: 'var(--text-body)',
                   cursor: 'pointer',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  flexShrink: 0,
                 }}
               >
-                ESC
+                <X size={16} aria-hidden="true" />
               </button>
             </div>
 
@@ -334,7 +340,7 @@ export default function QuickSearch() {
                           textDecoration: 'none',
                         }}
                       >
-                        <Sparkles size={12} style={{ color: 'var(--brand-forest-600)' }} />
+                        <Compass size={13} style={{ color: 'var(--brand-forest-600)' }} aria-hidden="true" />
                         {cat.label}
                       </Link>
                     ))}
@@ -425,18 +431,18 @@ export default function QuickSearch() {
                                 >
                                   {prod.brand}
                                 </span>
-                                <span
-                                  style={{
-                                    fontSize: '0.64rem',
-                                    fontWeight: 600,
-                                    padding: '1px 6px',
-                                    borderRadius: '10px',
-                                    backgroundColor: isCat ? '#eef2ff' : '#f0fdf4',
-                                    color: isCat ? '#4338ca' : '#15803d',
-                                  }}
-                                >
-                                  {isCat ? 'Gato' : 'Cão'}
-                                </span>
+                                  <span
+                                    style={{
+                                      fontSize: '0.64rem',
+                                      fontWeight: 600,
+                                      padding: '1px 6px',
+                                      borderRadius: '10px',
+                                      backgroundColor: isCat ? 'var(--cat-accent-bg)' : 'var(--brand-forest-50)',
+                                      color: isCat ? 'var(--cat-accent-text)' : 'var(--brand-forest-700)',
+                                    }}
+                                  >
+                                    {isCat ? 'Gato' : 'Cão'}
+                                  </span>
                               </div>
                               <h4
                                 style={{
@@ -463,14 +469,15 @@ export default function QuickSearch() {
                                 alignItems: 'flex-end',
                               }}
                             >
-                              <span
-                                style={{
-                                  fontSize: '0.94rem',
-                                  fontWeight: 800,
-                                  color: prod.scoreTotal >= 80 ? 'var(--brand-forest-700)' : '#d97706',
-                                  lineHeight: 1,
-                                }}
-                              >
+                                <span
+                                  style={{
+                                    fontSize: '0.94rem',
+                                    fontWeight: 800,
+                                    color: prod.scoreTotal >= 80 ? 'var(--brand-forest-700)' : 'var(--gold-700)',
+                                    lineHeight: 1,
+                                    fontVariantNumeric: 'tabular-nums',
+                                  }}
+                                >
                                 {prod.scoreTotal}
                                 <span style={{ fontSize: '0.66rem', color: 'var(--text-muted)' }}>/100</span>
                               </span>
@@ -522,7 +529,7 @@ export default function QuickSearch() {
                 color: 'var(--text-muted)',
               }}
             >
-              <div style={{ display: 'flex', gap: '12px' }}>
+              <div className="quick-search-desktop-only" style={{ gap: '12px' }}>
                 <span><kbd>↑</kbd> <kbd>↓</kbd> navegar</span>
                 <span><kbd>↵</kbd> selecionar</span>
                 <span><kbd>esc</kbd> fechar</span>

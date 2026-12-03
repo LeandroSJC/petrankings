@@ -2,17 +2,16 @@ import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import {
-  Sparkles,
+  ShieldCheck,
+  Search,
+  Scale,
+  Calculator,
   ArrowRight,
   Clock,
   Database,
   Award,
   ChevronRight,
   TrendingUp,
-  FileScan,
-  Leaf,
-  DnaOff,
-  Droplets,
 } from 'lucide-react';
 import prisma from '@/lib/prisma';
 import { getAllGuides, getFeaturedGuide } from '@/lib/content/guides';
@@ -129,45 +128,38 @@ export default async function HomePage() {
         }}
       />
       <div style={{ backgroundColor: '#ffffff' }}>
-      {/* 1. HERO EDITORIAL COM CONCIERGE DE BUSCA COMPACTO */}
-      <section
-        style={{
-          background: 'linear-gradient(180deg, #f8fafc 0%, #ffffff 100%)',
-          borderBottom: '1px solid var(--border-cream)',
-          padding: '36px 0 28px 0',
-          position: 'relative',
-        }}
-      >
+      {/* 1. HERO EDITORIAL COM BUSCA DIRETA & ATALHOS ACIMA DA DOBRA */}
+      <section className="home-hero">
         <div className="container">
-          <div style={{ maxWidth: '860px', margin: '0 auto', textAlign: 'center' }}>
+          <div className="home-hero-inner">
             <div
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '6px',
-                padding: '4px 12px',
+                padding: '4px 11px',
                 borderRadius: 'var(--radius-full)',
                 backgroundColor: 'var(--brand-forest-50)',
                 border: '1px solid var(--brand-forest-200)',
                 color: 'var(--brand-forest-700)',
-                fontSize: '0.74rem',
+                fontSize: '0.72rem',
                 fontWeight: 700,
                 letterSpacing: '0.04em',
                 textTransform: 'uppercase',
-                marginBottom: '10px',
+                marginBottom: '12px',
               }}
             >
-              <Sparkles size={14} aria-hidden="true" color="var(--gold-600)" />
+              <ShieldCheck size={14} aria-hidden="true" color="var(--brand-forest-700)" />
               <span>Observatório Independente de Nutrição Pet</span>
             </div>
 
             <h1
               style={{
                 fontFamily: 'var(--font-heading)',
-                fontSize: 'clamp(1.75rem, 3.2vw, 2.45rem)',
+                fontSize: 'clamp(1.65rem, 3.4vw, 2.55rem)',
                 fontWeight: 800,
                 color: 'var(--brand-forest-900)',
-                lineHeight: 1.18,
+                lineHeight: 1.16,
                 letterSpacing: '-0.025em',
                 marginBottom: '10px',
               }}
@@ -177,15 +169,47 @@ export default async function HomePage() {
 
             <p
               style={{
-                fontSize: 'clamp(0.92rem, 1.6vw, 1.05rem)',
+                fontSize: 'clamp(0.92rem, 1.5vw, 1.04rem)',
                 color: 'var(--text-body)',
                 lineHeight: 1.55,
-                maxWidth: '740px',
+                maxWidth: '680px',
                 margin: '0 auto',
               }}
             >
-              Estudos bromatológicos, análises de rótulos e ferramentas comparativas para você descobrir a qualidade real do alimento do seu cão ou gato sem o viés do marketing.
+              Análises de rótulos em Matéria Seca (MS), estudos comparativos e ferramentas técnicas baseadas nos sites oficiais dos fabricantes e no Manual ABINPET.
             </p>
+
+            {/* Barra de Busca Direta Acima da Dobra */}
+            <form action="/catalogo" method="get" role="search" className="home-hero-search-form">
+              <Search size={18} color="var(--text-muted)" aria-hidden="true" style={{ flexShrink: 0 }} />
+              <input
+                type="search"
+                name="busca"
+                placeholder="Buscar ração ou marca..."
+                aria-label="Pesquisar ração, marca ou ingrediente no catálogo"
+                className="home-hero-search-input"
+              />
+              <button type="submit" className="home-hero-search-btn">
+                <span>Consultar</span>
+                <ArrowRight size={15} aria-hidden="true" />
+              </button>
+            </form>
+
+            {/* Atalhos Rápidos na Zona de Ação Imediata */}
+            <div className="home-hero-quick-links">
+              <Link href="/catalogo" className="home-hero-quick-pill">
+                <Database size={14} color="var(--brand-forest-700)" aria-hidden="true" />
+                <span>Catálogo ({totalProducts})</span>
+              </Link>
+              <Link href="/comparar" className="home-hero-quick-pill">
+                <Scale size={14} color="var(--brand-forest-700)" aria-hidden="true" />
+                <span>Comparar Rações</span>
+              </Link>
+              <Link href="/calculadora" className="home-hero-quick-pill">
+                <Calculator size={14} color="var(--brand-forest-700)" aria-hidden="true" />
+                <span>Calculadora de Porção</span>
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -193,7 +217,7 @@ export default async function HomePage() {
       {/* 2. ESTUDO DE CAPA COMPACTO (HERO FEATURE STORY) */}
       <section
         id="destaque-da-semana"
-        style={{ padding: '32px 0 24px 0', scrollMarginTop: '90px' }}
+        style={{ padding: '28px 0 20px 0', scrollMarginTop: 'calc(var(--header-height) + 12px)' }}
       >
         <div className="container">
           <div
@@ -201,39 +225,23 @@ export default async function HomePage() {
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'space-between',
+              flexWrap: 'wrap',
+              gap: '10px',
               marginBottom: '14px',
             }}
           >
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-              <span
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '5px',
-                  backgroundColor: 'var(--gold-50)',
-                  border: '1px solid var(--gold-200)',
-                  color: 'var(--gold-700)',
-                  padding: '3px 9px',
-                  borderRadius: 'var(--radius-full)',
-                  fontSize: '0.72rem',
-                  fontWeight: 800,
-                  textTransform: 'uppercase',
-                  letterSpacing: '0.05em',
-                }}
-              >
-                <Award size={13} color="var(--gold-700)" aria-hidden="true" />
-                Destaque da Semana
-              </span>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+              <Award size={16} color="var(--gold-700)" aria-hidden="true" />
               <h2
                 style={{
                   fontFamily: 'var(--font-heading)',
-                  fontSize: '1.20rem',
+                  fontSize: '1.15rem',
                   fontWeight: 800,
                   color: 'var(--brand-forest-900)',
                   margin: 0,
                 }}
               >
-                Estudo em destaque
+                Destaque da semana
               </h2>
             </div>
             <a
@@ -246,6 +254,7 @@ export default async function HomePage() {
                 fontWeight: 700,
                 color: 'var(--brand-forest-700)',
                 textDecoration: 'none',
+                minHeight: '36px',
               }}
             >
               <span>Ver todos os estudos</span>
@@ -254,28 +263,8 @@ export default async function HomePage() {
           </div>
 
           {featuredGuide && (
-            <article
-              style={{
-                backgroundColor: '#ffffff',
-                borderRadius: 'var(--radius-md)',
-                border: '1px solid var(--border-cream)',
-                boxShadow: 'var(--shadow-sm)',
-                overflow: 'hidden',
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-                transition: 'var(--transition)',
-              }}
-              className="featured-guide-card"
-            >
-              <div
-                style={{
-                  position: 'relative',
-                  minHeight: '260px',
-                  height: '100%',
-                  backgroundColor: 'var(--bg-muted)',
-                  overflow: 'hidden',
-                }}
-              >
+            <article className="home-featured-card featured-guide-card">
+              <div className="home-featured-media">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={featuredGuide.coverImageUrl}
@@ -295,7 +284,7 @@ export default async function HomePage() {
                     position: 'absolute',
                     top: '12px',
                     left: '12px',
-                    backgroundColor: 'rgba(15, 23, 42, 0.85)',
+                    backgroundColor: 'rgba(13, 38, 29, 0.88)',
                     backdropFilter: 'blur(6px)',
                     color: '#ffffff',
                     padding: '3px 10px',
@@ -303,37 +292,31 @@ export default async function HomePage() {
                     fontSize: '0.70rem',
                     fontWeight: 700,
                     textTransform: 'uppercase',
+                    letterSpacing: '0.03em',
                   }}
                 >
                   {featuredGuide.cluster}
                 </div>
               </div>
 
-              <div
-                style={{
-                  padding: '24px 26px',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  justifyContent: 'center',
-                }}
-              >
+              <div className="home-featured-body">
                 <div
                   style={{
                     display: 'flex',
                     alignItems: 'center',
-                    gap: '10px',
+                    gap: '8px',
                     fontSize: '0.78rem',
                     color: 'var(--text-muted)',
                     marginBottom: '8px',
                     flexWrap: 'wrap',
                   }}
                 >
-                  <span style={{ display: 'flex', alignItems: 'center', gap: '5px' }}>
-                    <Clock size={13} />
-                    {featuredGuide.readingTimeMinutes} min de leitura
+                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
+                    <Clock size={13} aria-hidden="true" />
+                    {featuredGuide.readingTimeMinutes} min
                   </span>
                   <span>•</span>
-                  <span>Alvo: {featuredGuide.speciesTarget}</span>
+                  <span style={{ fontWeight: 600, color: 'var(--brand-forest-800)' }}>{featuredGuide.speciesTarget}</span>
                   <span>•</span>
                   <span>
                     {new Date(featuredGuide.publishedAt + 'T12:00:00Z').toLocaleDateString('pt-BR', {
@@ -342,17 +325,15 @@ export default async function HomePage() {
                       year: 'numeric',
                     })}
                   </span>
-                  <span>•</span>
-                  <span>{featuredGuide.author.name}</span>
                 </div>
 
                 <h3
                   style={{
                     fontFamily: 'var(--font-heading)',
-                    fontSize: 'clamp(1.20rem, 2.2vw, 1.55rem)',
+                    fontSize: 'clamp(1.18rem, 2.2vw, 1.50rem)',
                     fontWeight: 800,
                     color: 'var(--brand-forest-900)',
-                    lineHeight: 1.25,
+                    lineHeight: 1.24,
                     marginBottom: '8px',
                   }}
                 >
@@ -365,7 +346,7 @@ export default async function HomePage() {
                   style={{
                     fontSize: '0.90rem',
                     color: 'var(--text-body)',
-                    lineHeight: 1.5,
+                    lineHeight: 1.55,
                     marginBottom: '16px',
                   }}
                 >
@@ -381,7 +362,8 @@ export default async function HomePage() {
                       gap: '8px',
                       backgroundColor: 'var(--brand-forest-700)',
                       color: '#ffffff',
-                      padding: '10px 20px',
+                      padding: '11px 20px',
+                      minHeight: '44px',
                       borderRadius: 'var(--radius-sm)',
                       fontSize: '0.88rem',
                       fontWeight: 700,
@@ -391,7 +373,7 @@ export default async function HomePage() {
                     className="guide-primary-btn"
                   >
                     <span>Ler estudo completo</span>
-                    <ArrowRight size={15} />
+                    <ArrowRight size={15} aria-hidden="true" />
                   </Link>
                 </div>
               </div>
@@ -403,185 +385,84 @@ export default async function HomePage() {
       {/* 3. TRILHA DE ESTUDOS COM FILTROS DE ESPÉCIE & PAGINAÇÃO */}
       <HomeGuidesSection allGuides={allGuides} featuredSlug={featuredGuide?.slug} />
 
-      {/* 4. OBSERVATÓRIO EM NÚMEROS (DATA HIGHLIGHTS) */}
-      <section
-        style={{
-          backgroundColor: 'var(--brand-forest-900)',
-          color: '#ffffff',
-          padding: '60px 0',
-          position: 'relative',
-        }}
-      >
+      {/* 4. OBSERVATÓRIO EM NÚMEROS (FAIXA EDITORIAL LIMPA — ANTI-SLOP) */}
+      <section className="editorial-stats-band">
         <div className="container">
-          <div style={{ textAlign: 'center', maxWidth: '720px', margin: '0 auto 44px auto' }}>
+          <div style={{ maxWidth: '680px', marginBottom: '28px' }}>
             <div
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
-                gap: '8px',
-                color: 'var(--brand-forest-400)',
-                fontSize: '0.78rem',
+                gap: '6px',
+                color: 'var(--brand-forest-300)',
+                fontSize: '0.74rem',
                 fontWeight: 800,
                 textTransform: 'uppercase',
                 letterSpacing: '0.06em',
-                marginBottom: '10px',
+                marginBottom: '8px',
               }}
             >
-              <TrendingUp size={16} />
-              <span>Transparência da Indústria</span>
+              <TrendingUp size={15} aria-hidden="true" />
+              <span>Retrato da Indústria</span>
             </div>
             <h2
               style={{
                 fontFamily: 'var(--font-heading)',
-                fontSize: 'clamp(1.75rem, 3.2vw, 2.35rem)',
+                fontSize: 'clamp(1.45rem, 3vw, 2.10rem)',
                 fontWeight: 800,
                 color: '#ffffff',
-                marginBottom: '12px',
+                marginBottom: '8px',
               }}
             >
               O mercado pet brasileiro em dados concretos
             </h2>
-            <p style={{ fontSize: '0.98rem', color: '#cbd5e1', lineHeight: 1.6 }}>
-              Dados agregados de rotulagem oficial custodiados pelo PetRankings e confrontados com os atos do MAPA e da ABINPET.
+            <p style={{ fontSize: '0.94rem', color: 'rgba(248, 247, 243, 0.78)', lineHeight: 1.55, margin: 0 }}>
+              Indicadores consolidados a partir das páginas oficiais dos fabricantes custodiadas no PetRankings e confrontadas com o Manual ABINPET e normas do MAPA.
             </p>
           </div>
 
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
-              gap: '24px',
-            }}
-          >
-            <div
-              style={{
-                backgroundColor: 'rgba(255, 255, 255, 0.05)',
-                border: '1px solid rgba(255, 255, 255, 0.12)',
-                borderRadius: 'var(--radius-md)',
-                padding: '24px',
-                textAlign: 'center',
-              }}
-            >
-              <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '38px', height: '38px', borderRadius: '10px', backgroundColor: 'rgba(255, 255, 255, 0.08)', color: 'var(--brand-forest-300)', marginBottom: '10px' }}>
-                <FileScan size={20} aria-hidden="true" />
-              </div>
-              <span
-                style={{
-                  display: 'block',
-                  fontFamily: 'var(--font-heading)',
-                  fontSize: '2.5rem',
-                  fontWeight: 900,
-                  color: 'var(--brand-forest-300)',
-                  lineHeight: 1,
-                  marginBottom: '8px',
-                }}
-              >
-                {totalProducts}
-              </span>
-              <strong style={{ display: 'block', fontSize: '0.94rem', color: '#ffffff', marginBottom: '6px' }}>
-                Alimentos Avaliados
+          <div className="editorial-stats-grid">
+            <div className="editorial-stat-cell">
+              <span className="editorial-stat-number">{totalProducts}</span>
+              <strong style={{ display: 'block', fontSize: '0.90rem', color: '#ffffff', marginBottom: '4px' }}>
+                Alimentos avaliados
               </strong>
-              <span style={{ fontSize: '0.80rem', color: '#94a3b8', lineHeight: 1.4 }}>
-                100% dos dados coletados dos canais e fichas técnicas oficiais.
+              <span style={{ fontSize: '0.78rem', color: 'rgba(248, 247, 243, 0.70)', lineHeight: 1.45, display: 'block' }}>
+                Fichas coletadas diretamente nos canais oficiais das marcas.
               </span>
             </div>
 
-            <div
-              style={{
-                backgroundColor: 'rgba(255, 255, 255, 0.05)',
-                border: '1px solid rgba(255, 255, 255, 0.12)',
-                borderRadius: 'var(--radius-md)',
-                padding: '24px',
-                textAlign: 'center',
-              }}
-            >
-              <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '38px', height: '38px', borderRadius: '10px', backgroundColor: 'rgba(255, 255, 255, 0.08)', color: 'var(--brand-forest-300)', marginBottom: '10px' }}>
-                <Leaf size={20} aria-hidden="true" />
-              </div>
-              <span
-                style={{
-                  display: 'block',
-                  fontFamily: 'var(--font-heading)',
-                  fontSize: '2.5rem',
-                  fontWeight: 900,
-                  color: 'var(--brand-forest-300)',
-                  lineHeight: 1,
-                  marginBottom: '8px',
-                }}
-              >
+            <div className="editorial-stat-cell">
+              <span className="editorial-stat-number">
                 {totalProducts > 0 ? `${Math.round((naturalAntioxidantsCount / totalProducts) * 100)}%` : '0%'}
               </span>
-              <strong style={{ display: 'block', fontSize: '0.94rem', color: '#ffffff', marginBottom: '6px' }}>
-                Conservação Natural
+              <strong style={{ display: 'block', fontSize: '0.90rem', color: '#ffffff', marginBottom: '4px' }}>
+                Conservação natural
               </strong>
-              <span style={{ fontSize: '0.80rem', color: '#94a3b8', lineHeight: 1.4 }}>
-                Rações que utilizam tocoferóis e extrato de alecrim em vez de BHT/BHA.
+              <span style={{ fontSize: '0.78rem', color: 'rgba(248, 247, 243, 0.70)', lineHeight: 1.45, display: 'block' }}>
+                Fórmulas com tocoferóis e alecrim em vez de BHT/BHA.
               </span>
             </div>
 
-            <div
-              style={{
-                backgroundColor: 'rgba(255, 255, 255, 0.05)',
-                border: '1px solid rgba(255, 255, 255, 0.12)',
-                borderRadius: 'var(--radius-md)',
-                padding: '24px',
-                textAlign: 'center',
-              }}
-            >
-              <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '38px', height: '38px', borderRadius: '10px', backgroundColor: 'rgba(255, 255, 255, 0.08)', color: 'var(--brand-forest-300)', marginBottom: '10px' }}>
-                <DnaOff size={20} aria-hidden="true" />
-              </div>
-              <span
-                style={{
-                  display: 'block',
-                  fontFamily: 'var(--font-heading)',
-                  fontSize: '2.5rem',
-                  fontWeight: 900,
-                  color: 'var(--brand-forest-300)',
-                  lineHeight: 1,
-                  marginBottom: '8px',
-                }}
-              >
+            <div className="editorial-stat-cell">
+              <span className="editorial-stat-number">
                 {totalProducts > 0 ? `${Math.round((nonGmoCount / totalProducts) * 100)}%` : '0%'}
               </span>
-              <strong style={{ display: 'block', fontSize: '0.94rem', color: '#ffffff', marginBottom: '6px' }}>
-                Livre de Transgênicos
+              <strong style={{ display: 'block', fontSize: '0.90rem', color: '#ffffff', marginBottom: '4px' }}>
+                Sem transgênicos
               </strong>
-              <span style={{ fontSize: '0.80rem', color: '#94a3b8', lineHeight: 1.4 }}>
-                Fórmulas sem derivados de milho ou soja geneticamente modificados.
+              <span style={{ fontSize: '0.78rem', color: 'rgba(248, 247, 243, 0.70)', lineHeight: 1.45, display: 'block' }}>
+                Livres de milho ou soja geneticamente modificados.
               </span>
             </div>
 
-            <div
-              style={{
-                backgroundColor: 'rgba(255, 255, 255, 0.05)',
-                border: '1px solid rgba(255, 255, 255, 0.12)',
-                borderRadius: 'var(--radius-md)',
-                padding: '24px',
-                textAlign: 'center',
-              }}
-            >
-              <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '38px', height: '38px', borderRadius: '10px', backgroundColor: 'rgba(255, 255, 255, 0.08)', color: 'var(--brand-forest-300)', marginBottom: '10px' }}>
-                <Droplets size={20} aria-hidden="true" />
-              </div>
-              <span
-                style={{
-                  display: 'block',
-                  fontFamily: 'var(--font-heading)',
-                  fontSize: '2.5rem',
-                  fontWeight: 900,
-                  color: 'var(--brand-forest-300)',
-                  lineHeight: 1,
-                  marginBottom: '8px',
-                }}
-              >
-                100%
-              </span>
-              <strong style={{ display: 'block', fontSize: '0.94rem', color: '#ffffff', marginBottom: '6px' }}>
-                Base Seca (MS)
+            <div className="editorial-stat-cell">
+              <span className="editorial-stat-number">100%</span>
+              <strong style={{ display: 'block', fontSize: '0.90rem', color: '#ffffff', marginBottom: '4px' }}>
+                Base seca (MS)
               </strong>
-              <span style={{ fontSize: '0.80rem', color: '#94a3b8', lineHeight: 1.4 }}>
-                Todos os nutrientes são recalculados para eliminar a distorção da água.
+              <span style={{ fontSize: '0.78rem', color: 'rgba(248, 247, 243, 0.70)', lineHeight: 1.45, display: 'block' }}>
+                Nutrientes recalculados sem a distorção da umidade.
               </span>
             </div>
           </div>
@@ -589,53 +470,40 @@ export default async function HomePage() {
       </section>
 
       {/* 5. BANNER / CHAMADA DE AÇÃO PARA O CATÁLOGO GERAL */}
-      <section style={{ padding: '60px 0', backgroundColor: 'var(--bg-subtle)' }}>
+      <section style={{ padding: '44px 0', backgroundColor: 'var(--bg-subtle)' }}>
         <div className="container">
-          <div
-            style={{
-              backgroundColor: '#ffffff',
-              borderRadius: 'var(--radius-lg)',
-              border: '1px solid var(--border-cream)',
-              padding: '40px 36px',
-              display: 'flex',
-              flexWrap: 'wrap',
-              alignItems: 'center',
-              justifyContent: 'space-between',
-              gap: '28px',
-              boxShadow: 'var(--shadow-sm)',
-            }}
-          >
+          <div className="home-catalog-banner">
             <div style={{ maxWidth: '640px' }}>
               <div
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',
-                  gap: '8px',
+                  gap: '7px',
                   color: 'var(--brand-forest-700)',
-                  fontSize: '0.78rem',
+                  fontSize: '0.74rem',
                   fontWeight: 800,
                   textTransform: 'uppercase',
                   letterSpacing: '0.04em',
                   marginBottom: '8px',
                 }}
               >
-                <Database size={16} />
+                <Database size={15} aria-hidden="true" />
                 <span>Banco de Dados Completo</span>
               </div>
               <h2
                 style={{
                   fontFamily: 'var(--font-heading)',
-                  fontSize: '1.65rem',
+                  fontSize: 'clamp(1.30rem, 2.4vw, 1.65rem)',
                   fontWeight: 800,
                   color: 'var(--brand-forest-900)',
-                  lineHeight: 1.25,
-                  marginBottom: '10px',
+                  lineHeight: 1.24,
+                  marginBottom: '8px',
                 }}
               >
-                Deseja consultar a ficha técnica de todas as rações do mercado?
+                Consulte a ficha técnica completa das rações do mercado
               </h2>
-              <p style={{ fontSize: '0.96rem', color: 'var(--text-body)', lineHeight: 1.6, margin: 0 }}>
-                Acesse nossa ferramenta dedicada de catálogo com busca facetada por espécie, porte, fase de vida, índices de proteína na Matéria Seca, conservantes e preços nas principais lojas.
+              <p style={{ fontSize: '0.92rem', color: 'var(--text-body)', lineHeight: 1.55, margin: 0 }}>
+                Filtre por espécie, porte, fase de vida, proteína em Matéria Seca, conservantes naturais e compare até três marcas lado a lado.
               </p>
             </div>
 
@@ -645,32 +513,34 @@ export default async function HomePage() {
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',
+                  justifyContent: 'center',
                   gap: '8px',
                   backgroundColor: 'var(--brand-forest-700)',
                   color: '#ffffff',
-                  padding: '14px 28px',
+                  padding: '13px 24px',
+                  minHeight: '46px',
                   borderRadius: 'var(--radius-sm)',
-                  fontSize: '0.96rem',
+                  fontSize: '0.92rem',
                   fontWeight: 700,
                   textDecoration: 'none',
-                  boxShadow: 'var(--shadow-emerald)',
                 }}
+                className="guide-primary-btn"
               >
-                <span>Acessar o Catálogo de Fichas Técnicas</span>
-                <ArrowRight size={16} />
+                <span>Explorar catálogo técnico</span>
+                <ArrowRight size={16} aria-hidden="true" />
               </Link>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 6. OS 4 PILARES DA METODOLOGIA */}
-      <section style={{ padding: '60px 0', borderTop: '1px solid var(--border-cream)' }}>
+      {/* 6. OS 4 PILARES DA METODOLOGIA (LISTA EDITORIAL NUMERADA — ANTI-SLOP) */}
+      <section style={{ padding: '48px 0', borderTop: '1px solid var(--border-cream)', backgroundColor: '#ffffff' }}>
         <div className="container">
-          <div style={{ textAlign: 'center', maxWidth: '720px', margin: '0 auto 40px auto' }}>
+          <div style={{ maxWidth: '680px', marginBottom: '32px' }}>
             <span
               style={{
-                fontSize: '0.80rem',
+                fontSize: '0.74rem',
                 fontWeight: 800,
                 textTransform: 'uppercase',
                 letterSpacing: '0.06em',
@@ -684,155 +554,57 @@ export default async function HomePage() {
             <h2
               style={{
                 fontFamily: 'var(--font-heading)',
-                fontSize: '1.95rem',
+                fontSize: 'clamp(1.40rem, 2.8vw, 1.90rem)',
                 fontWeight: 800,
                 color: 'var(--brand-forest-900)',
-                marginBottom: '12px',
+                marginBottom: '10px',
               }}
             >
               Os 4 pilares da avaliação nutricional PetRankings
             </h2>
-            <p style={{ fontSize: '0.98rem', color: 'var(--text-body)', lineHeight: 1.6 }}>
-              Nosso motor matemático analisa cada produto sob 4 eixos objetivos, eliminando opiniões subjetivas ou influência de patrocínios comerciais.
+            <p style={{ fontSize: '0.94rem', color: 'var(--text-body)', lineHeight: 1.55, margin: 0 }}>
+              Nosso motor determinístico analisa cada produto sob quatro critérios objetivos, sem opiniões subjetivas ou influência comercial.
             </p>
           </div>
 
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
-              gap: '24px',
-            }}
-          >
-            <div
-              style={{
-                backgroundColor: 'var(--bg-subtle)',
-                borderRadius: 'var(--radius-md)',
-                border: '1px solid var(--border-cream)',
-                padding: '24px 20px',
-              }}
-            >
-              <div
-                style={{
-                  width: '40px',
-                  height: '40px',
-                  borderRadius: '8px',
-                  backgroundColor: 'var(--brand-forest-100)',
-                  color: 'var(--brand-forest-800)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  marginBottom: '16px',
-                  fontWeight: 800,
-                  fontSize: '1.1rem',
-                }}
-              >
-                1
-              </div>
-              <h3 style={{ fontSize: '1.10rem', fontWeight: 800, color: 'var(--brand-forest-900)', marginBottom: '8px' }}>
+          <div className="editorial-pillars-grid">
+            <div className="editorial-pillar-item">
+              <span className="editorial-pillar-index">01 — NUTRIÇÃO REAL</span>
+              <h3 style={{ fontSize: '1.10rem', fontWeight: 800, color: 'var(--brand-forest-900)', margin: '2px 0 4px 0' }}>
                 Matéria Seca (MS)
               </h3>
-              <p style={{ fontSize: '0.88rem', color: 'var(--text-body)', lineHeight: 1.55, margin: 0 }}>
-                Neutralização da água para apurar teores de Proteína Bruta, Extrato Etéreo e controle rigoroso de cinzas (Low Ash) segundo o Manual ABINPET.
+              <p style={{ fontSize: '0.90rem', color: 'var(--text-body)', lineHeight: 1.55, margin: 0 }}>
+                Neutralização da água para apurar teores reais de Proteína Bruta, Extrato Etéreo e controle de cinzas (Low Ash) segundo o Manual ABINPET.
               </p>
             </div>
 
-            <div
-              style={{
-                backgroundColor: 'var(--bg-subtle)',
-                borderRadius: 'var(--radius-md)',
-                border: '1px solid var(--border-cream)',
-                padding: '24px 20px',
-              }}
-            >
-              <div
-                style={{
-                  width: '40px',
-                  height: '40px',
-                  borderRadius: '8px',
-                  backgroundColor: 'var(--brand-forest-100)',
-                  color: 'var(--brand-forest-800)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  marginBottom: '16px',
-                  fontWeight: 800,
-                  fontSize: '1.1rem',
-                }}
-              >
-                2
-              </div>
-              <h3 style={{ fontSize: '1.10rem', fontWeight: 800, color: 'var(--brand-forest-900)', marginBottom: '8px' }}>
+            <div className="editorial-pillar-item">
+              <span className="editorial-pillar-index">02 — EQUILÍBRIO MINERAL</span>
+              <h3 style={{ fontSize: '1.10rem', fontWeight: 800, color: 'var(--brand-forest-900)', margin: '2px 0 4px 0' }}>
                 Balanço Cálcio:Fósforo
               </h3>
-              <p style={{ fontSize: '0.88rem', color: 'var(--text-body)', lineHeight: 1.55, margin: 0 }}>
-                Avaliação da proporção mineral (faixa ideal de 1,1:1 a 1,6:1 para adultos) para proteger a saúde óssea e o trato urinário sem sobrecarga renal.
+              <p style={{ fontSize: '0.90rem', color: 'var(--text-body)', lineHeight: 1.55, margin: 0 }}>
+                Verificação da proporção mineral (faixa ideal de 1,1:1 a 1,6:1 para adultos) para proteger a saúde óssea e o trato urinário sem sobrecarga renal.
               </p>
             </div>
 
-            <div
-              style={{
-                backgroundColor: 'var(--bg-subtle)',
-                borderRadius: 'var(--radius-md)',
-                border: '1px solid var(--border-cream)',
-                padding: '24px 20px',
-              }}
-            >
-              <div
-                style={{
-                  width: '40px',
-                  height: '40px',
-                  borderRadius: '8px',
-                  backgroundColor: 'var(--brand-forest-100)',
-                  color: 'var(--brand-forest-800)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  marginBottom: '16px',
-                  fontWeight: 800,
-                  fontSize: '1.1rem',
-                }}
-              >
-                3
-              </div>
-              <h3 style={{ fontSize: '1.10rem', fontWeight: 800, color: 'var(--brand-forest-900)', marginBottom: '8px' }}>
+            <div className="editorial-pillar-item">
+              <span className="editorial-pillar-index">03 — COMPOSIÇÃO BÁSICA</span>
+              <h3 style={{ fontSize: '1.10rem', fontWeight: 800, color: 'var(--brand-forest-900)', margin: '2px 0 4px 0' }}>
                 Nobreza de Ingredientes
               </h3>
-              <p style={{ fontSize: '0.88rem', color: 'var(--text-body)', lineHeight: 1.55, margin: 0 }}>
+              <p style={{ fontSize: '0.90rem', color: 'var(--text-body)', lineHeight: 1.55, margin: 0 }}>
                 Inspeção da ordem decrescente oficial (IN MAPA 22/2009), priorizando carnes nobres nos primeiros lugares com trava contra fracionamento de grãos.
               </p>
             </div>
 
-            <div
-              style={{
-                backgroundColor: 'var(--bg-subtle)',
-                borderRadius: 'var(--radius-md)',
-                border: '1px solid var(--border-cream)',
-                padding: '24px 20px',
-              }}
-            >
-              <div
-                style={{
-                  width: '40px',
-                  height: '40px',
-                  borderRadius: '8px',
-                  backgroundColor: 'var(--brand-forest-100)',
-                  color: 'var(--brand-forest-800)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  marginBottom: '16px',
-                  fontWeight: 800,
-                  fontSize: '1.1rem',
-                }}
-              >
-                4
-              </div>
-              <h3 style={{ fontSize: '1.10rem', fontWeight: 800, color: 'var(--brand-forest-900)', marginBottom: '8px' }}>
+            <div className="editorial-pillar-item">
+              <span className="editorial-pillar-index">04 — TRANSPARÊNCIA</span>
+              <h3 style={{ fontSize: '1.10rem', fontWeight: 800, color: 'var(--brand-forest-900)', margin: '2px 0 4px 0' }}>
                 Conservantes e Aditivos
               </h3>
-              <p style={{ fontSize: '0.88rem', color: 'var(--text-body)', lineHeight: 1.55, margin: 0 }}>
-                Pontuação para antioxidantes 100% naturais (tocoferóis/alecrim sem BHA/BHT), fórmulas sem transgênicos (OGM) e presença de Ômega-3 ou prebióticos.
+              <p style={{ fontSize: '0.90rem', color: 'var(--text-body)', lineHeight: 1.55, margin: 0 }}>
+                Pontuação para antioxidantes 100% naturais (tocoferóis e alecrim sem BHA/BHT), fórmulas livres de transgênicos e garantia de Ômega-3 ou prebióticos.
               </p>
             </div>
           </div>
@@ -840,12 +612,12 @@ export default async function HomePage() {
       </section>
 
       {/* 7. FAQ INSTITUCIONAL */}
-      <section style={{ padding: '60px 0', backgroundColor: 'var(--bg-subtle)' }}>
+      <section style={{ padding: '48px 0', backgroundColor: 'var(--bg-subtle)' }}>
         <div className="container" style={{ maxWidth: '820px' }}>
-          <div style={{ textAlign: 'center', marginBottom: '36px' }}>
+          <div style={{ marginBottom: '28px' }}>
             <span
               style={{
-                fontSize: '0.78rem',
+                fontSize: '0.74rem',
                 fontWeight: 800,
                 textTransform: 'uppercase',
                 letterSpacing: '0.06em',
@@ -859,15 +631,15 @@ export default async function HomePage() {
             <h2
               style={{
                 fontFamily: 'var(--font-heading)',
-                fontSize: '1.85rem',
+                fontSize: 'clamp(1.35rem, 2.6vw, 1.80rem)',
                 fontWeight: 800,
                 color: 'var(--brand-forest-900)',
-                marginBottom: '10px',
+                marginBottom: '8px',
               }}
             >
               Perguntas frequentes sobre a avaliação técnica
             </h2>
-            <p style={{ fontSize: '0.94rem', color: 'var(--text-muted)' }}>
+            <p style={{ fontSize: '0.92rem', color: 'var(--text-muted)', margin: 0 }}>
               Esclarecimentos sobre nossa metodologia documental, normas do MAPA e conformidade com o Código de Defesa do Consumidor.
             </p>
           </div>

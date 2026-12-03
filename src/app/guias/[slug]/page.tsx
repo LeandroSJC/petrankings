@@ -206,16 +206,16 @@ export default async function GuidePage({ params }: GuidePageProps) {
           }}
         >
           <div className="container">
-            <nav aria-label="Navegação estrutural" style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.82rem' }}>
-              <Link href="/" style={{ color: 'var(--text-body)', textDecoration: 'none' }}>
+            <nav aria-label="Navegação estrutural" style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.80rem', overflow: 'hidden' }}>
+              <Link href="/" style={{ color: 'var(--text-body)', textDecoration: 'none', whiteSpace: 'nowrap', flexShrink: 0 }}>
                 Início
               </Link>
-              <ChevronRight size={13} color="var(--text-subtle)" aria-hidden="true" />
-              <Link href="/#estudos" style={{ color: 'var(--text-body)', textDecoration: 'none' }}>
+              <ChevronRight size={13} color="var(--text-muted)" aria-hidden="true" style={{ flexShrink: 0 }} />
+              <Link href="/#estudos" style={{ color: 'var(--text-body)', textDecoration: 'none', whiteSpace: 'nowrap', flexShrink: 0 }}>
                 Estudos & Guias
               </Link>
-              <ChevronRight size={13} color="var(--text-subtle)" aria-hidden="true" />
-              <span style={{ color: 'var(--brand-forest-700)', fontWeight: 700, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', maxWidth: '380px' }}>
+              <ChevronRight size={13} color="var(--text-muted)" aria-hidden="true" style={{ flexShrink: 0 }} />
+              <span style={{ color: 'var(--brand-forest-700)', fontWeight: 700, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', minWidth: 0 }}>
                 {guide.title}
               </span>
             </nav>
