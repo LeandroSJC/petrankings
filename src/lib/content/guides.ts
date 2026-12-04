@@ -11475,7 +11475,7 @@ export const GUIDES: GuideItem[] = [
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl:
         '/uploads/guias/guabi-natural-vs-quatree-supreme-caes-adultos.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'Quando o tutor decide investir em uma ração Super Premium Natural livre de transgênicos e sem conservantes artificiais para o seu cão adulto, Guabi Natural (BRF Pet) e Quatree Supreme (Granvita) aparecem no topo do ranking com notas de 90 a 92 pontos (Nível Ouro). Colocamos lado a lado as fichas oficiais das versões de porte pequeno e médio/grande para mostrar onde cada marca realmente leva vantagem no comedouro.',
       relatedProductSlugs: [
@@ -11693,6 +11693,197 @@ export const GUIDES: GuideItem[] = [
         text: 'Quer conferir a ficha técnica completa em Matéria Seca (MS), a pontuação pilar a pilar e a custódia oficial de centenas de rações para cães adultos? Acesse o ranking completo.',
         buttonText: 'Ver Ranking de Rações para Cães',
         buttonUrl: '/indice/caes',
+      },
+    },
+    {
+      slug: 'leite-para-gatos-lactose-sem-lactose-seguro',
+      title: 'Leite para gatos: Por que a lactose faz mal e o leite sem lactose é seguro?',
+      subtitle:
+        'Entenda o que muda na digestão felina após o desmame, quais os riscos reais do leite de vaca e dos queijos, o limite seguro do leite zero lactose e o que oferecer a filhotes órfãos.',
+      cluster: 'Ingredientes & Rótulos',
+      speciesTarget: 'Gatos',
+      readingTimeMinutes: 7,
+      publishedAt: '2026-12-03',
+      updatedAt: '2026-12-03',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl: '/uploads/guias/leite-para-gatos-lactose-sem-lactose-seguro.webp',
+      isFeatured: true,
+      summary:
+        'A imagem clássica do gato tomando um pires de leite atravessou gerações nos desenhos animados, mas contraria a biologia felina. Explicamos em linguagem clara por que a maioria dos gatos adultos perde a capacidade de digerir a lactose, se o leite zero lactose humano e o leite próprio de pet shop são liberados e por que filhotes recém-nascidos exigem sucedâneo específico.',
+      relatedProductSlugs: [],
+      sections: [
+        {
+          id: 'por-que-gatos-adultos-nao-digerem-lactose',
+          heading: '1. O mito do pires de leite: Por que a lactose faz mal para a maioria dos gatos?',
+          paragraphs: [
+            'Muitos tutores oferecem um pouco de leite de vaca quando o gato parece curioso na cozinha ou quando querem estimular o pet a ingerir mais líquidos. Como a maioria dos felinos gosta do cheiro e da gordura do leite, o tutor costuma acreditar que está fazendo um agrado saudável.',
+            'Na biologia do gato, porém, a digestão do leite muda completamente depois dos primeiros meses de vida. Para aproveitar a lactose (o açúcar natural do leite), o intestino precisa produzir uma enzima chamada lactase, que funciona como uma tesoura digestiva capaz de quebrar esse açúcar em partes menores para serem absorvidas.',
+            'Os gatinhos nascem com alta produção de lactase para aproveitar o leite da mãe, mas essa produção cai drasticamente após o desmame, geralmente entre 8 e 12 semanas de idade. Sem enzima suficiente no intestino delgado, a lactose do leite de vaca passa inteira para o intestino grosso.',
+            'Quando chega lá intacta, a lactose puxa água para dentro do intestino (fenômeno conhecido como diarreia osmótica) e passa a ser fermentada pelas bactérias intestinais. O resultado típico nas horas seguintes inclui gases, desconforto na barriga, fezes amolecidas ou diarreia e, em alguns casos, vômitos.',
+          ],
+          callout: {
+            type: 'atencao',
+            title: 'Gostar do sabor não significa que o organismo digere bem',
+            text: 'Os gatos são atraídos principalmente pela gordura e pelas proteínas do leite, e não pelo açúcar. Por isso, um felino pode lamber o pires inteiro com entusiasmo e, ainda assim, sofrer cólicas e diarreia poucas horas depois. Alguns indivíduos toleram pequenas quantidades sem apresentar sintomas visíveis, mas a maioria dos adultos desenvolve intolerância à lactose.',
+          },
+        },
+        {
+          id: 'leite-sem-lactose-e-leite-pet-sao-seguros',
+          heading: '2. E o leite sem lactose humano ou o leite próprio para gatos? Estão liberados?',
+          paragraphs: [
+            'Diante dos problemas da lactose, muitos tutores recorrem ao leite humano "zero lactose" do supermercado. Nesse produto, a indústria já adiciona a enzima lactase antes de envasar a bebida, quebrando a lactose em dois açúcares simples (glicose e galactose). Isso de fato evita a diarreia ligada à lactose na maioria dos felinos saudáveis.',
+            'Mesmo sem lactose, contudo, o leite de vaca continua longe de ser um hábito recomendado no dia a dia. Um gato adulto castrado de 4 kg precisa de cerca de 200 kcal por dia; apenas meio copo (100 ml) de leite integral já entrega em torno de 60 kcal, quase um terço da energia diária do animal, favorecendo o ganho de peso rápido e o desbalanço da dieta.',
+            'Outro detalhe frequentemente ignorado é a diferença entre intolerância à lactose e alergia à proteína do leite (como a caseína). Gatos alérgicos a laticínios podem apresentar coceira na pele, lambedura excessiva ou vômitos mesmo consumindo leite zero lactose. Além disso, o leite acrescenta cálcio e fósforo extras fora da conta da ração completa.',
+            'Já o leite pronto para gatos vendido em pet shops é formulado com lactose reduzida e costuma trazer adição de taurina (aminoácido essencial para o coração e a visão felina). Pela classificação do MAPA (IN nº 30/2009), ele é um alimento específico complementar, e não um substituto da água nem da ração. Se o veterinário liberar como agrado ocasional, precisa respeitar rigorosamente o teto da WSAVA: todos os petiscos e agrados somados não devem passar de 10% das calorias do dia.',
+          ],
+          table: {
+            caption:
+              'Comparativo prático de bebidas lácteas e alternativas para gatos (Base: NRC 2006, FEDIAF 2025 e WSAVA)',
+            headers: [
+              'Tipo de Alimento / Bebida',
+              'Contém Lactose?',
+              'Segurança para Gatos Adultos',
+              'Observação Prática no Manejo',
+            ],
+            rows: [
+              [
+                'Leite de vaca comum (integral ou desnatado)',
+                'Sim (cerca de 4,7% a 5,0%)',
+                'Não recomendado',
+                'Alto risco de gases, cólicas e diarreia osmótica na maioria dos gatos adultos',
+              ],
+              [
+                'Leite de vaca zero lactose (humano)',
+                'Quebrada previamente',
+                'Uso muito eventual apenas',
+                'Traz calorias extras, gordura e minerais fora da conta; pode causar reação em alérgicos à caseína',
+              ],
+              [
+                'Leite pronto para gatos (pet shop)',
+                'Reduzida / controlada',
+                'Permitido como agrado raro',
+                'Alimento complementar; entra no limite máximo de 10% das calorias diárias (WSAVA)',
+              ],
+              [
+                'Queijos, requeijão e creme de leite',
+                'Variável (menor em curados)',
+                'Não recomendado',
+                'Excesso de gordura saturada e sódio; risco de ganho de peso e desconforto gastrointestinal',
+              ],
+              [
+                'Sucedâneo lácteo felino em pó (MAPA)',
+                'Balanceada para filhotes',
+                'Indicado para filhotes órfãos',
+                'Fórmula completa que imita o leite da mãe gata em proteína e gordura para recém-nascidos',
+              ],
+              [
+                'Água fresca e sachê úmido completo',
+                'Não (0%)',
+                'Recomendado diariamente',
+                'Melhor forma real de hidratar o gato e proteger os rins sem desbalancear a nutrição',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'filhotes-orfaos-leite-de-vaca-vs-leite-de-gata',
+          heading: '3. Filhotes recém-nascidos e órfãos: Por que o leite de vaca é perigoso?',
+          paragraphs: [
+            'Um dos erros mais graves ao resgatar um gatinho recém-nascido que ainda não come ração é tentar alimentá-lo com leite de vaca, leite sem lactose ou misturas caseiras encontradas na internet (com leite condensado, creme de leite ou gema crua).',
+            'De acordo com as tabelas nutricionais do NRC (National Research Council), o leite materno da gata é muito mais concentrado do que o leite de vaca: ele tem mais do que o dobro de proteína (cerca de 7,5% a 9,0% na base natural, contra 3,2% a 3,5% no leite de vaca) e mais do que o dobro de gordura (8% a 10% contra cerca de 3,5%).',
+            'Na prática, alimentar um filhote lactente com leite de vaca ou leite de caixinha sem lactose gera um duplo problema: além da diarreia que desidrata um recém-nascido rapidamente, o gatinho sofre desnutrição severa porque falta proteína, gordura e taurina suficientes para formar seus órgãos e seu sistema nervoso.',
+            'Para filhotes que perderam a mãe ou não conseguem mamar, a única opção segura é o sucedâneo lácteo específico para felinos (vendido em pó em lojas veterinárias e registrado no MAPA como alimento completo para lactentes), preparado na diluição exata do rótulo e oferecido morno, sob orientação do médico veterinário.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'Atenção à posição ao amamentar filhotes na mamadeira',
+            text: 'Nunca alimente um gatinho recém-nascido de barriga para cima como se fosse um bebê humano. O filhote deve ficar sempre apoiado de barriga para baixo (em posição natural de amamentação), com o leite morno na temperatura do corpo, para evitar que o líquido vá para os pulmões e cause pneumonia por aspiração.',
+          },
+        },
+        {
+          id: 'derivados-e-como-hidratar-seu-gato-de-verdade',
+          heading: '4. Queijo, iogurte e o melhor jeito de estimular seu gato a beber mais líquido',
+          paragraphs: [
+            'Muitos tutores perguntam se um pedacinho de queijo branco, mussarela ou uma colher de iogurte natural podem substituir o leite. Embora queijos maturados e iogurtes tenham menos lactose do que o leite fluido, queijos industrializados carregam muito sódio e gordura saturada, combinação indesejável para gatos sedentários, cardiopatas ou com histórico urinário.',
+            'Um pedaço pequeno de iogurte natural integral sem açúcar e sem adoçantes (jamais oferecer produtos com xilitol ou sabores artificiais) costuma ser melhor tolerado do que o leite puro por conter bactérias que já consomem parte da lactose, mas ainda assim deve ser tratado apenas como exceção esporádica e nunca como necessidade nutricional.',
+            'Se a sua intenção ao oferecer leite é fazer o gato ingerir mais água para proteger os rins e evitar cálculos urinários, existem caminhos muito mais eficientes e seguros. Espalhar potes largos e rasos de cerâmica ou inox em pontos tranquilos da casa (longe da caixa de areia) e usar fontes de água corrente estimulam o instinto natural do felino.',
+            'A estratégia de maior impacto para a hidratação felina, porém, é incluir ração úmida completa (sachês ou patês, que possuem entre 75% e 85% de água na composição) na rotina diária, podendo até misturar uma ou duas colheres de água filtrada morna ao caldinho do sachê.',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'Quer um "caldinho" seguro para agradar seu gato sem lactose?',
+            text: 'Em vez de leite, misture uma colher de sopa de água filtrada morna em uma porção de sachê úmido completo ou ofereça um caldo simples feito apenas com peito de frango cozido em água pura (sem sal, sem cebola, sem alho e sem temperos). O gato recebe hidratação real e aroma irresistível, sem risco de diarreia.',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'O meu gato sempre tomou leite de vaca e nunca teve diarreia. Posso continuar dando?',
+          a: 'Alguns gatos mantêm um nível residual de lactase maior do que a média e não apresentam diarreia visível após pequenas quantidades. Ainda assim, o leite de vaca não traz benefícios nutricionais que uma ração completa já não forneça, adiciona calorias extras que favorecem a obesidade e pode causar desconforto abdominal silencioso ou desbalanço mineral se oferecido com frequência.',
+        },
+        {
+          q: 'Posso dar leite desnatado ou leite em pó diluído para gatos?',
+          a: 'Não é recomendado. O leite desnatado remove a gordura, mas mantém (e às vezes até concentra ligeiramente) a mesma quantidade de lactose que causa gases e diarreia. O leite em pó integral ou desnatado humano também preserva integralmente a lactose.',
+        },
+        {
+          q: 'Leite vegetal (de aveia, amêndoa, coco ou soja) pode ser dado a gatos?',
+          a: 'Também não é indicado. O gato é um carnívoro estrito e não precisa de bebidas vegetais; além disso, muitos leites vegetais industrializados levam açúcar, espessantes, aromatizantes, óleos vegetais e excesso de carboidratos ou gorduras (como o leite de coco) que podem provocar diarreia e ganho de peso.',
+        },
+        {
+          q: 'Qual a quantidade máxima segura de leite próprio para gatos de pet shop?',
+          a: 'O leite específico para gatos (alimento complementar com lactose reduzida) deve ser oferecido apenas como agrado eventual, respeitando a orientação da embalagem e o limite da WSAVA de que todos os petiscos somados não ultrapassem 10% das calorias diárias do pet. Em um gato adulto de 4 kg, isso costuma equivaler a cerca de 2 a 3 colheres de sopa eventuais, sem nunca substituir a água limpa.',
+        },
+      ],
+      conclusion:
+        'A maioria dos gatos adultos perde a enzima lactase após o desmame, o que transforma o leite de vaca comum em uma causa frequente de gases, cólicas e diarreia. Embora o leite zero lactose humano e o leite próprio para gatos evitem a reação à lactose na maioria dos felinos saudáveis, ambos funcionam apenas como agrados calóricos ocasionais e não trazem necessidade nutricional. Para hidratar o seu gato no dia a dia com segurança, prefira sempre água fresca bem distribuída e alimentos úmidos completos, e para filhotes órfãos utilize exclusivamente sucedâneo lácteo felino orientado pelo veterinário.',
+      references: [
+        {
+          title: 'Nutrient Requirements of Dogs and Cats',
+          institution: 'National Research Council (NRC / National Academies Press, 2006)',
+          type: 'literatura',
+          url: 'https://nap.nationalacademies.org/catalog/10668/nutrient-requirements-of-dogs-and-cats',
+          details:
+            'Declínio pós-desmame da atividade da enzima lactase em felinos, limites de tolerância de lactose, diarreia osmótica e composição comparativa do leite materno de gata frente ao leite bovino',
+        },
+        {
+          title: 'FEDIAF Nutritional Guidelines for Complete and Complementary Pet Food for Cats and Dogs',
+          institution: 'European Pet Food Industry Federation (FEDIAF, 2025)',
+          type: 'literatura',
+          url: 'https://europeanpetfood.org/self-regulation/nutritional-guidelines/',
+          details:
+            'Exigências nutricionais de gatos adultos e filhotes em crescimento, equilíbrio cálcio:fósforo e critérios para alimentos complementares e substitutos lácteos',
+        },
+        {
+          title: 'WSAVA Global Nutrition Guidelines',
+          institution: 'World Small Animal Veterinary Association (WSAVA)',
+          type: 'literatura',
+          url: 'https://wsava.org/global-guidelines/global-nutrition-guidelines/',
+          details:
+            'Diretriz clínica do limite máximo de 10% das calorias diárias para petiscos, agrados e alimentos complementares, prevenindo obesidade e desbalanço nutricional',
+        },
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution:
+            'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details:
+            'Classificação zootécnica e regulatória de alimentos completos, alimentos específicos/complementares e sucedâneos lácteos para animais de companhia',
+        },
+        {
+          title: 'Instrução Normativa MAPA nº 30/2009 e Decreto Federal nº 12.031/2024',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal',
+          details:
+            'Critérios legais de enquadramento entre alimento completo (capaz de suprir 100% das necessidades diárias) e alimento específico/complementar voltado a agrado ou suplementação',
+        },
+      ],
+      callToAction: {
+        title: 'Encontre rações úmidas e secas bem avaliadas para o seu gato',
+        text: 'Quer estimular a hidratação do seu felino com alimentos completos e equilibrados em Matéria Seca (MS)? Confira o ranking atualizado de rações para gatos.',
+        buttonText: 'Ver Ranking de Rações para Gatos',
+        buttonUrl: '/indice/gatos',
       },
     },
   ];
