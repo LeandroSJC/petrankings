@@ -11709,7 +11709,7 @@ export const GUIDES: GuideItem[] = [
       coverImageUrl: '/uploads/guias/leite-para-gatos-lactose-sem-lactose-seguro.webp',
       isFeatured: true,
       summary:
-        'A imagem clássica do gato tomando um pires de leite atravessou gerações nos desenhos animados, mas contraria a biologia felina. Explicamos em linguagem clara por que a maioria dos gatos adultos perde a capacidade de digerir a lactose, se o leite zero lactose humano e o leite próprio de pet shop são liberados e por que filhotes recém-nascidos exigem sucedâneo específico.',
+        'A imagem clássica do gato tomando um pires de leite atravessou gerações nos desenhos animados, mas contraria a biologia felina. Explicamos em linguagem clara por que a maioria dos gatos adultos perde a capacidade de digerir a lactose, se o leite de vaca zero lactose e o leite próprio de pet shop são liberados e por que filhotes recém-nascidos exigem sucedâneo específico.',
       relatedProductSlugs: [],
       sections: [
         {
@@ -11729,9 +11729,9 @@ export const GUIDES: GuideItem[] = [
         },
         {
           id: 'leite-sem-lactose-e-leite-pet-sao-seguros',
-          heading: '2. E o leite sem lactose humano ou o leite próprio para gatos? Estão liberados?',
+          heading: '2. E o leite de vaca sem lactose ou o leite próprio para gatos? Estão liberados?',
           paragraphs: [
-            'Diante dos problemas da lactose, muitos tutores recorrem ao leite humano "zero lactose" do supermercado. Nesse produto, a indústria já adiciona a enzima lactase antes de envasar a bebida, quebrando a lactose em dois açúcares simples (glicose e galactose). Isso de fato evita a diarreia ligada à lactose na maioria dos felinos saudáveis.',
+            'Diante dos problemas da lactose, muitos tutores recorrem ao leite de vaca "zero lactose" do supermercado. Nesse produto, a indústria já adiciona a enzima lactase antes de envasar a bebida, quebrando a lactose em dois açúcares simples (glicose e galactose). Isso de fato evita a diarreia ligada à lactose na maioria dos felinos saudáveis.',
             'Mesmo sem lactose, contudo, o leite de vaca continua longe de ser um hábito recomendado no dia a dia. Um gato adulto castrado de 4 kg precisa de cerca de 200 kcal por dia; apenas meio copo (100 ml) de leite integral já entrega em torno de 60 kcal, quase um terço da energia diária do animal, favorecendo o ganho de peso rápido e o desbalanço da dieta.',
             'Outro detalhe frequentemente ignorado é a diferença entre intolerância à lactose e alergia à proteína do leite (como a caseína). Gatos alérgicos a laticínios podem apresentar coceira na pele, lambedura excessiva ou vômitos mesmo consumindo leite zero lactose. Além disso, o leite acrescenta cálcio e fósforo extras fora da conta da ração completa.',
             'Já o leite pronto para gatos vendido em pet shops é formulado com lactose reduzida e costuma trazer adição de taurina (aminoácido essencial para o coração e a visão felina). Pela classificação do MAPA (IN nº 30/2009), ele é um alimento específico complementar, e não um substituto da água nem da ração. Se o veterinário liberar como agrado ocasional, precisa respeitar rigorosamente o teto da WSAVA: todos os petiscos e agrados somados não devem passar de 10% das calorias do dia.',
@@ -11753,7 +11753,7 @@ export const GUIDES: GuideItem[] = [
                 'Alto risco de gases, cólicas e diarreia osmótica na maioria dos gatos adultos',
               ],
               [
-                'Leite de vaca zero lactose (humano)',
+                'Leite de vaca zero lactose (supermercado)',
                 'Quebrada previamente',
                 'Uso muito eventual apenas',
                 'Traz calorias extras, gordura e minerais fora da conta; pode causar reação em alérgicos à caseína',
@@ -11791,7 +11791,7 @@ export const GUIDES: GuideItem[] = [
           paragraphs: [
             'Um dos erros mais graves ao resgatar um gatinho recém-nascido que ainda não come ração é tentar alimentá-lo com leite de vaca, leite sem lactose ou misturas caseiras encontradas na internet (com leite condensado, creme de leite ou gema crua).',
             'De acordo com as tabelas nutricionais do NRC (National Research Council), o leite materno da gata é muito mais concentrado do que o leite de vaca: ele tem mais do que o dobro de proteína (cerca de 7,5% a 9,0% na base natural, contra 3,2% a 3,5% no leite de vaca) e mais do que o dobro de gordura (8% a 10% contra cerca de 3,5%).',
-            'Na prática, alimentar um filhote lactente com leite de vaca ou leite de caixinha sem lactose gera um duplo problema: além da diarreia que desidrata um recém-nascido rapidamente, o gatinho sofre desnutrição severa porque falta proteína, gordura e taurina suficientes para formar seus órgãos e seu sistema nervoso.',
+            'Na prática, alimentar um filhote lactente com leite de vaca ou leite de caixinha sem lactose gera um duplo problema: além da diarreia que desidrata um recém-nascido rapidamente, o gatinho sofre desnutrição severa porque faltam proteína, gordura e taurina suficientes para formar seus órgãos e seu sistema nervoso.',
             'Para filhotes que perderam a mãe ou não conseguem mamar, a única opção segura é o sucedâneo lácteo específico para felinos (vendido em pó em lojas veterinárias e registrado no MAPA como alimento completo para lactentes), preparado na diluição exata do rótulo e oferecido morno, sob orientação do médico veterinário.',
           ],
           callout: {
@@ -11805,7 +11805,7 @@ export const GUIDES: GuideItem[] = [
           heading: '4. Queijo, iogurte e o melhor jeito de estimular seu gato a beber mais líquido',
           paragraphs: [
             'Muitos tutores perguntam se um pedacinho de queijo branco, mussarela ou uma colher de iogurte natural podem substituir o leite. Embora queijos maturados e iogurtes tenham menos lactose do que o leite fluido, queijos industrializados carregam muito sódio e gordura saturada, combinação indesejável para gatos sedentários, cardiopatas ou com histórico urinário.',
-            'Um pedaço pequeno de iogurte natural integral sem açúcar e sem adoçantes (jamais oferecer produtos com xilitol ou sabores artificiais) costuma ser melhor tolerado do que o leite puro por conter bactérias que já consomem parte da lactose, mas ainda assim deve ser tratado apenas como exceção esporádica e nunca como necessidade nutricional.',
+            'Uma pequena quantidade de iogurte natural integral sem açúcar e sem adoçantes (jamais oferecer produtos com xilitol ou sabores artificiais) costuma ser melhor tolerada do que o leite puro por conter bactérias que já consomem parte da lactose, mas ainda assim deve ser tratada apenas como exceção esporádica e nunca como necessidade nutricional.',
             'Se a sua intenção ao oferecer leite é fazer o gato ingerir mais água para proteger os rins e evitar cálculos urinários, existem caminhos muito mais eficientes e seguros. Espalhar potes largos e rasos de cerâmica ou inox em pontos tranquilos da casa (longe da caixa de areia) e usar fontes de água corrente estimulam o instinto natural do felino.',
             'A estratégia de maior impacto para a hidratação felina, porém, é incluir ração úmida completa (sachês ou patês, que possuem entre 75% e 85% de água na composição) na rotina diária, podendo até misturar uma ou duas colheres de água filtrada morna ao caldinho do sachê.',
           ],
@@ -11823,7 +11823,7 @@ export const GUIDES: GuideItem[] = [
         },
         {
           q: 'Posso dar leite desnatado ou leite em pó diluído para gatos?',
-          a: 'Não é recomendado. O leite desnatado remove a gordura, mas mantém (e às vezes até concentra ligeiramente) a mesma quantidade de lactose que causa gases e diarreia. O leite em pó integral ou desnatado humano também preserva integralmente a lactose.',
+          a: 'Não é recomendado. O leite desnatado remove a gordura, mas mantém (e às vezes até concentra ligeiramente) a mesma quantidade de lactose que causa gases e diarreia. O leite de vaca em pó integral ou desnatado também preserva integralmente a lactose.',
         },
         {
           q: 'Leite vegetal (de aveia, amêndoa, coco ou soja) pode ser dado a gatos?',
@@ -11835,7 +11835,7 @@ export const GUIDES: GuideItem[] = [
         },
       ],
       conclusion:
-        'A maioria dos gatos adultos perde a enzima lactase após o desmame, o que transforma o leite de vaca comum em uma causa frequente de gases, cólicas e diarreia. Embora o leite zero lactose humano e o leite próprio para gatos evitem a reação à lactose na maioria dos felinos saudáveis, ambos funcionam apenas como agrados calóricos ocasionais e não trazem necessidade nutricional. Para hidratar o seu gato no dia a dia com segurança, prefira sempre água fresca bem distribuída e alimentos úmidos completos, e para filhotes órfãos utilize exclusivamente sucedâneo lácteo felino orientado pelo veterinário.',
+        'A maioria dos gatos adultos perde a enzima lactase após o desmame, o que transforma o leite de vaca comum em uma causa frequente de gases, cólicas e diarreia. Embora o leite de vaca zero lactose e o leite próprio para gatos evitem a reação à lactose na maioria dos felinos saudáveis, ambos funcionam apenas como agrados calóricos ocasionais e não trazem necessidade nutricional. Para hidratar o seu gato no dia a dia com segurança, prefira sempre água fresca bem distribuída e alimentos úmidos completos, e para filhotes órfãos utilize exclusivamente sucedâneo lácteo felino orientado pelo veterinário.',
       references: [
         {
           title: 'Nutrient Requirements of Dogs and Cats',
