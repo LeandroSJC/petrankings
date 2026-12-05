@@ -11707,7 +11707,7 @@ export const GUIDES: GuideItem[] = [
       updatedAt: '2026-12-03',
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl: '/uploads/guias/leite-para-gatos-lactose-sem-lactose-seguro.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'A imagem clássica do gato tomando um pires de leite atravessou gerações nos desenhos animados, mas contraria a biologia felina. Explicamos em linguagem clara por que a maioria dos gatos adultos perde a capacidade de digerir a lactose, se o leite de vaca zero lactose e o leite próprio de pet shop são liberados e por que filhotes recém-nascidos exigem sucedâneo específico.',
       relatedProductSlugs: [],
@@ -11884,6 +11884,208 @@ export const GUIDES: GuideItem[] = [
         text: 'Quer estimular a hidratação do seu felino com alimentos completos e equilibrados em Matéria Seca (MS)? Confira o ranking atualizado de rações para gatos.',
         buttonText: 'Ver Ranking de Rações para Gatos',
         buttonUrl: '/indice/gatos',
+      },
+    },
+    {
+      slug: 'frutas-e-comidas-humanas-para-caes-seguro-vs-toxico',
+      title: 'Frutas e comidas humanas para cães: O que pode oferecer e o que intoxica?',
+      subtitle:
+        'Guia prático baseado nas listas da ASPCA, do Manual Merck e da WSAVA sobre frutas liberadas, alimentos que causam intoxicação grave e a porção diária segura sem desbalancear a ração.',
+      cluster: 'Petiscos & Enriquecimento',
+      speciesTarget: 'Cães',
+      readingTimeMinutes: 8,
+      publishedAt: '2026-12-04',
+      updatedAt: '2026-12-04',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl: '/uploads/guias/frutas-e-comidas-humanas-para-caes-seguro-vs-toxico.webp',
+      isFeatured: true,
+      summary:
+        'Dividir um pedaço de fruta ou sobra do almoço com o cachorro parece um gesto simples de carinho, mas alguns ingredientes comuns na cozinha brasileira podem causar lesão renal, anemia ou queda brusca de açúcar no sangue dos cães. Reunimos o que é seguro oferecer como agrado natural, o que deve ficar longe do comedouro e como agir em emergências.',
+      relatedProductSlugs: [],
+      sections: [
+        {
+          id: 'alimentos-humanos-toxicos-para-caes',
+          heading: '1. Os 5 maiores perigos da cozinha: Quais alimentos intoxicam cães de verdade?',
+          paragraphs: [
+            'Muitos tutores acreditam que, se um alimento faz bem para a saúde humana, também será inofensivo para o cachorro. O metabolismo canino, porém, processa certas substâncias de forma muito mais lenta ou diferente da nossa, transformando petiscos aparentemente inocentes em emergências veterinárias.',
+            'No topo dos alertas do Centro de Controle de Intoxicações Animais da ASPCA (APCC) e do Manual Veterinário Merck estão as uvas e uvas-passas. Estudos recentes apontam o ácido tartárico presente na fruta como provável gatilho de lesão renal aguda em cães. O maior risco é que não existe uma dose mínima segura previsível: um único cacho ou poucos grãos de passas em um panetone já podem comprometer os rins de um cão sensível.',
+            'O chocolate e o cacau vêm logo atrás por conterem teobromina e cafeína, substâncias estimulantes que o organismo do cachorro demora horas para eliminar. Quanto mais escuro e amargo for o chocolate (ou cacau em pó), maior a concentração de teobromina, podendo causar vômitos, agitação intensa, coração acelerado e convulsões.',
+            'Outro perigo silencioso é o xilitol (também rotulado como açúcar de bétula), um adoçante comum em chicletes, balas sem açúcar, bolos diet e algumas pastas de amendoim industrializadas. Em cães, o xilitol dispara uma liberação súbita de insulina em menos de uma hora, derrubando o açúcar no sangue (hipoglicemia grave) e podendo provocar lesão severa no fígado.',
+            'Por fim, cebola, alho, alho-poró e cebolinha (sejam crus, cozidos, fritos ou em temperos em pó) contêm compostos de enxofre que danificam os glóbulos vermelhos do sangue do cão, causando anemia hemolítica ao longo de alguns dias. Noz-macadâmia (que provoca fraqueza nas patas traseiras e tremores), massa crua de pão com fermento e bebidas alcoólicas completam a lista de itens proibidos.',
+          ],
+          callout: {
+            type: 'atencao',
+            title: 'Cuidado com temperos escondidos no almoço de família',
+            text: 'Mesmo quando o tutor separa apenas um pedacinho de carne ou arroz da panela, o refogado feito com cebola, alho e excesso de sal já transfere os compostos tóxicos para a comida. Se quiser oferecer um agrado caseiro, cozinhe o ingrediente separadamente, apenas em água pura e sem nenhum tempero.',
+          },
+        },
+        {
+          id: 'frutas-e-legumes-seguros-para-caes',
+          heading: '2. Frutas e legumes liberados: Como preparar com segurança?',
+          paragraphs: [
+            'A boa notícia é que várias frutas e legumes frescos da feira podem funcionar como petiscos naturais excelentes, com poucas calorias e cheios de fibras e água. O segredo está sempre no preparo correto antes de colocar no pote.',
+            'Maçã e pera são muito bem aceitas pela maioria dos cães e trazem crocância agradável, mas precisam ser oferecidas sem o miolo e sem as sementes (que carregam traços de substâncias ligadas ao cianeto). Banana, mamão, melancia, melão e manga também entram na lista segura, desde que fiquem sem casca dura, sem sementes e, principalmente, sem o caroço.',
+            'Morango, mirtilo (blueberry) e kiwi bem lavados funcionam como pequenos petiscos prontos para treino, ricos em antioxidantes naturais. Entre os legumes, cenoura crua ou cozida, abobrinha, chuchu, vagem e abóbora cozida em água pura costumam agradar bastante e ajudam na saciedade de cães com tendência ao sobrepeso.',
+            'Atenção especial merece o tamanho dos pedaços: para cães de porte pequeno ou animais que engolem sem mastigar, corte as frutas e a cenoura em cubinhos pequenos ou rale o alimento, reduzindo qualquer risco de engasgo.',
+          ],
+          table: {
+            caption:
+              'Guia rápido de segurança: Frutas, legumes e alimentos humanos para cães (Base: ASPCA, Merck Veterinary Manual e WSAVA)',
+            headers: [
+              'Alimento',
+              'Status para Cães',
+              'Principal Risco ou Benefício',
+              'Cuidado Obrigatório no Preparo',
+            ],
+            rows: [
+              [
+                'Uva e uva-passa',
+                'Proibido (tóxico)',
+                'Risco de lesão renal aguda imprevisível',
+                'Manter totalmente fora do alcance (atenção a bolos e panetones)',
+              ],
+              [
+                'Chocolate e cacau',
+                'Proibido (tóxico)',
+                'Teobromina e cafeína afetam coração e sistema nervoso',
+                'Quanto mais amargo, mais perigoso; nunca oferecer nem lascas',
+              ],
+              [
+                'Xilitol (adoçante)',
+                'Proibido (tóxico)',
+                'Queda brusca de glicose no sangue e dano ao fígado',
+                'Conferir rótulos de pasta de amendoim, bolos diet e chicletes',
+              ],
+              [
+                'Cebola, alho e cebolinha',
+                'Proibido (tóxico)',
+                'Anemia hemolítica (destruição dos glóbulos vermelhos)',
+                'Evitar crus, cozidos, em pó ou em caldos temperados',
+              ],
+              [
+                'Noz-macadâmia',
+                'Proibido (tóxico)',
+                'Fraqueza nas patas traseiras, tremores e vômitos',
+                'Evitar biscoitos, mix de castanhas e doces com macadâmia',
+              ],
+              [
+                'Maçã, pera e melancia',
+                'Liberado com preparo',
+                'Hidratação, fibras leves e baixa densidade calórica',
+                'Retirar sementes, talos e casca dura antes de servir em cubos',
+              ],
+              [
+                'Banana, mamão e manga',
+                'Liberado com moderação',
+                'Boa aceitação e energia natural (mais açúcar natural)',
+                'Sem casca, sem sementes e sem caroço; oferecer em fatias pequenas',
+              ],
+              [
+                'Morango e mirtilo (blueberry)',
+                'Liberado',
+                'Antioxidantes naturais e porção prática para adestramento',
+                'Lavar bem em água corrente e servir inteiros ou picados',
+              ],
+              [
+                'Cenoura, abobrinha e chuchu',
+                'Liberado',
+                'Poucas calorias e ótima saciedade para controle de peso',
+                'Servir crus em pedaços seguros ou cozidos apenas em água sem sal',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'regra-dos-10-por-cento-e-risco-de-carocos',
+          heading: '3. Quantidade certa: Por que até fruta segura engorda e desbalanceia a dieta?',
+          paragraphs: [
+            'Mesmo quando a fruta é totalmente segura, o excesso traz consequências práticas no dia a dia. Frutas doces como banana e manga concentram frutose (açúcar natural) e calorias que se somam rapidamente no caso de raças pequenas.',
+            'As diretrizes globais de nutrição da WSAVA estabelecem uma regra simples e fácil de aplicar em casa: todos os agrados somados (frutas, legumes, bifinhos e biscoitos) nunca devem ultrapassar 10% das calorias diárias do cachorro. Os outros 90% precisam vir da ração completa ou da alimentação natural balanceada por médico veterinário.',
+            'Para visualizar na prática, um cão adulto castrado de 5 kg gasta em torno de 300 kcal por dia, o que limita todos os agrados diários a no máximo 30 kcal. Apenas meia banana pequena já chega perto de 45 kcal, ultrapassando a cota inteira do dia de uma só vez. Para esse porte, duas ou três rodelinhas finas ou dois cubinhos de maçã já bastam.',
+            'Cães diabéticos, acima do peso ou com histórico de gastrite e pancreatite precisam de liberação veterinária específica antes de receber frutas doces ou petiscos extras, pois picos de açúcar ou gordura podem desestabilizar o quadro clínico.',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'O perigo físico dos caroços grandes (manga, pêssego, ameixa e abacate)',
+            text: 'Além da questão química, caroços grandes e escorregadios representam uma das causas mais frequentes de cirurgia de emergência em cães. Ao engolir um caroço inteiro de manga ou pêssego, o objeto pode travar no intestino (obstrução intestinal). Sempre descasque e corte a fruta longe do chão onde o cachorro possa pegar restos.',
+          },
+        },
+        {
+          id: 'emergencia-o-que-fazer-se-o-cao-comeu-alimento-toxico',
+          heading: '4. Meu cachorro comeu algo proibido: O que fazer e o que jamais tentar em casa?',
+          paragraphs: [
+            'Acidentes acontecem mesmo nas casas mais cuidadosas: um chocolate deixado na mesa baixa, um cacho de uvas que caiu da fruteira ou um chiclete achado no chão. Nessas horas, os primeiros minutos fazem toda a diferença para evitar complicações graves.',
+            'O primeiro erro a evitar é esperar o cachorro passar mal para procurar ajuda. Em intoxicações por uvas, cebola ou xilitol, os danos internos aos rins, ao sangue ou ao fígado começam antes de o animal demonstrar apatia ou vômitos visíveis. Quanto mais cedo o veterinário agir, maiores são as chances de descontaminação segura.',
+            'O segundo erro muito comum é tentar provocar vômito em casa usando água com sal, leite, azeite ou água oxigenada. Além de não neutralizarem a toxina, essas receitas caseiras podem causar intoxicação grave por excesso de sódio, queimaduras na garganta ou entrada de líquido nos pulmões.',
+            'Ao notar a ingestão acidental, ligue imediatamente para uma clínica veterinária 24 horas informando quatro dados essenciais: o peso aproximado do cão, exatamente o que ele comeu (leve a embalagem se for produto industrializado), a quantidade estimada e há quantos minutos o acidente aconteceu.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'Abacate, tomate e batata: O que é mito e o que exige cuidado?',
+            text: 'No abacate, a substância persina concentra-se principalmente na casca, nas folhas e no caroço (além de a polpa ter muita gordura, que pode dar dor de barriga e pancreatite em cães sensíveis). Já no tomate e na batata, os compostos tóxicos (solanina) ficam nas partes verdes, ramas, folhas e cascas cruas; batata cozida pura sem casca não é tóxica, mas entra apenas como carboidrato extra sob controle calórico.',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'Cachorro pode comer osso cozido de frango, boi ou porco que sobrou do almoço?',
+          a: 'Jamais ofereça ossos cozidos, assados ou fritos. O calor altera a estrutura do osso e faz com que ele se quebre em lascas pontiagudas capazes de perfurar a boca, o esôfago, o estômago ou o intestino do cachorro, além de causar constipação severa.',
+        },
+        {
+          q: 'Posso dar arroz com frango sem tempero todo dia junto com a ração?',
+          a: 'Misturar arroz ou frango em pequenas porções esporádicas não intoxica um cão saudável, mas transformar isso em hábito diário acima de 10% das calorias dilui o cálcio, as vitaminas e os minerais balanceados da ração completa, podendo gerar ganho de peso e carências nutricionais ao longo dos meses.',
+        },
+        {
+          q: 'Frutas cítricas como laranja e mexerica fazem mal para cães?',
+          a: 'Um gomo pequeno de laranja ou mexerica sem casca e sem sementes não é tóxico para a maioria dos cães saudáveis, mas a acidez elevada costuma causar azia, gases ou desconforto estomacal em animais sensíveis. Casca, parte branca e sementes devem ser sempre descartadas.',
+        },
+        {
+          q: 'Pasta de amendoim é segura para colocar em brinquedos recheáveis?',
+          a: 'Apenas se for 100% pasta de amendoim integral pura, sem açúcar, sem sal e, principalmente, sem o adoçante xilitol na lista de ingredientes. Mesmo a versão pura é muito calórica e rica em gordura, devendo ser usada em quantidade bem pequena (uma ponta de colher de chá para cães pequenos) e evitada em cães com sobrepeso ou histórico de pancreatite.',
+        },
+      ],
+      conclusion:
+        'Oferecer frutas e legumes frescos pode ser uma forma prática e saudável de variar a rotina do seu cão, desde que o tutor conheça a fronteira clara entre o que nutre e o que intoxica. Mantenha uvas, uvas-passas, chocolate, cebola, alho, macadâmia e produtos com xilitol totalmente longe do comedouro, prepare as frutas liberadas sempre sem sementes ou caroços e respeite o teto máximo de 10% das calorias diárias recomendado pela WSAVA. Em qualquer ingestão acidental de item proibido, não tente receitas caseiras e procure imediatamente o médico veterinário.',
+      references: [
+        {
+          title: 'People Foods to Avoid Feeding Your Pets',
+          institution: 'ASPCA Animal Poison Control Center (APCC)',
+          type: 'literatura',
+          url: 'https://www.aspca.org/pet-care/animal-poison-control/people-foods-avoid-feeding-your-pets',
+          details:
+            'Relação toxicológica oficial de alimentos perigosos para cães, incluindo uvas e passas, chocolate (metilxantinas), xilitol, cebola/alho (Allium spp.), macadâmia, massa crua e álcool',
+        },
+        {
+          title: 'Food Hazards in Animals (Chocolate, Xylitol, Grapes/Raisins, Allium spp. & Macadamia)',
+          institution: 'Merck Veterinary Manual (MSD Veterinary Manual)',
+          type: 'literatura',
+          url: 'https://www.merckvetmanual.com/toxicology/food-hazards',
+          details:
+            'Mecanismos toxicológicos em cães: teobromina, liberação de insulina e hipoglicemia por xilitol, ácido tartárico e lesão renal por uvas/passas, anemia hemolítica por Allium spp. e conduta de emergência',
+        },
+        {
+          title: 'WSAVA Global Nutrition Guidelines',
+          institution: 'World Small Animal Veterinary Association (WSAVA)',
+          type: 'literatura',
+          url: 'https://wsava.org/global-guidelines/global-nutrition-guidelines/',
+          details:
+            'Diretriz clínica do teto máximo de 10% das calorias diárias para petiscos, frutas e agrados complementares em cães adultos saudáveis',
+        },
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution:
+            'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details:
+            'Critérios zootécnicos de balanceamento integral de alimentos completos e cuidados com a oferta excessiva de ingredientes avulsos na rotina canina',
+        },
+      ],
+      callToAction: {
+        title: 'Escolha uma ração completa bem avaliada para a base da dieta do seu cão',
+        text: 'Os petiscos e frutas representam no máximo 10% do dia; os outros 90% vêm da refeição principal. Compare proteínas em Matéria Seca (MS) e ingredientes no ranking canino.',
+        buttonText: 'Ver Ranking de Rações para Cães',
+        buttonUrl: '/indice/caes',
       },
     },
   ];
