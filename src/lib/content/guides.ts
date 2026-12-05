@@ -11898,7 +11898,7 @@ export const GUIDES: GuideItem[] = [
       updatedAt: '2026-12-04',
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl: '/uploads/guias/frutas-e-comidas-humanas-para-caes-seguro-vs-toxico.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'Dividir um pedaço de fruta ou sobra do almoço com o cachorro parece um gesto simples de carinho, mas alguns ingredientes comuns na cozinha brasileira podem causar lesão renal, anemia ou queda brusca de açúcar no sangue dos cães. Reunimos o que é seguro oferecer como agrado natural, o que deve ficar longe do comedouro e como agir em emergências.',
       relatedProductSlugs: [],
@@ -12086,6 +12086,199 @@ export const GUIDES: GuideItem[] = [
         text: 'Os petiscos e frutas representam no máximo 10% do dia; os outros 90% vêm da refeição principal. Compare proteínas em Matéria Seca (MS) e ingredientes no ranking canino.',
         buttonText: 'Ver Ranking de Rações para Cães',
         buttonUrl: '/indice/caes',
+      },
+    },
+    {
+      slug: 'casa-com-varios-gatos-dividir-orcamento-racao-qualidade',
+      title: 'Casa com vários gatos: Como dividir o orçamento da ração sem perder qualidade?',
+      subtitle:
+        'A matemática prática para lares com 2, 3 ou mais felinos: quando o pacote de 7,5 kg ou 10,1 kg compensa sem oxidar, como economizar no alimento úmido e como evitar desperdício no pote.',
+      cluster: 'Custo por Dia & Economia',
+      speciesTarget: 'Gatos',
+      readingTimeMinutes: 8,
+      publishedAt: '2026-12-05',
+      updatedAt: '2026-12-05',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl:
+        '/uploads/guias/casa-com-varios-gatos-dividir-orcamento-racao-qualidade.webp',
+      isFeatured: true,
+      summary:
+        'Quando a família felina cresce de um para três ou quatro gatos, a conta mensal do pet shop muda rápido e surge a tentação de trocar para uma ração mais barata. Mostramos com contas simples de consumo mensal como usar embalagens maiores no ponto certo de frescor, reduzir o custo do alimento úmido e organizar os comedouros sem sacrificar a saúde dos rins.',
+      relatedProductSlugs: [],
+      sections: [
+        {
+          id: 'armadilha-da-racao-mais-barata-com-varios-gatos',
+          heading: '1. A armadilha do preço baixo: Por que cair de categoria costuma sair mais caro?',
+          paragraphs: [
+            'Quem tem três ou mais gatos em casa conhece bem o susto na hora de fechar o carrinho do pet shop. Multiplicar pacotes pequenos de ração Super Premium e sachês avulsos pesa no orçamento, e a primeira reação costuma ser descer para uma linha econômica ou standard.',
+            'Na ponta do lápis, porém, essa economia raramente se sustenta. Rações mais simples costumam ter menor digestibilidade (o organismo aproveita menos do que come) e menor densidade calórica (menos energia por grama), o que obriga cada gato a comer uma porção maior por dia para ficar satisfeito.',
+            'Existe ainda um custo invisível que muita gente esquece em casas com vários felinos: a areia sanitária. Quando os gatos comem uma ração com excesso de fibras de baixa qualidade e carboidratos mal digeridos, o volume de fezes na caixa aumenta visivelmente, fazendo o gasto mensal com areia subir junto.',
+            'Somado a isso, fórmulas com excesso de minerais (cinzas) e sem controle adequado de pH urinário aumentam o risco de consultas de emergência por obstrução ou cálculos urinários, cuja conta veterinária supera facilmente meses de economia na ração.',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'O segredo em casas com vários gatos é a escala, e não a queda de qualidade',
+            text: 'Quem tem apenas um gato fica preso a pacotes pequenos (1 kg a 3 kg) para evitar que a ração fique velha. Já quem tem três, quatro ou cinco gatos ganha o poder de comprar embalagens grandes (7,5 kg ou 10,1 kg) com desconto real por quilo, consumindo o pacote inteiro ainda fresco.',
+          },
+        },
+        {
+          id: 'matematica-do-pacote-grande-sem-oxidar',
+          heading: '2. Pacote de 3 kg, 7,5 kg ou 10,1 kg: Qual tamanho compensa para o número de gatos?',
+          paragraphs: [
+            'Para descobrir o tamanho ideal de embalagem sem jogar dinheiro fora nem servir ração oxidada (quando a gordura do grão entra em contato com o ar por tempo demais e fica com cheiro de ranço), basta calcular o consumo mensal real da casa.',
+            'Segundo as equações energéticas da FEDIAF (2025) e do NRC (2006), um gato adulto castrado de 4 kg precisa em média de cerca de 200 kcal por dia. Em uma ração seca de boa qualidade (entre 3.700 e 3.800 kcal/kg), isso equivale a aproximadamente 53 a 55 gramas por dia, ou cerca de 1,6 kg de ração seca por mês por gato.',
+            'Como recomendação prática de conservação do Manual Pet Food Brasil (ABINPET), o ideal é consumir o pacote aberto em cerca de 30 a 45 dias (ou até 60 dias se bem fechado em local fresco, escuro e seco, sempre dentro da própria embalagem original bem vedada).',
+            'Olhando a tabela abaixo, fica claro que o pacote de 10,1 kg (que chega a custar de 25% a 35% menos por quilo em relação ao pacote de 1,5 kg) passa a fazer sentido pleno a partir de 4 gatos adultos. Para 2 ou 3 gatos, o ponto de equilíbrio entre preço e frescor costuma ficar entre 3 kg e 7,5 kg.',
+          ],
+          table: {
+            caption:
+              'Consumo mensal estimado e embalagem ideal por número de gatos adultos castrados de 4 kg (Base: ~55 g/dia por gato em ração seca de ~3.750 kcal/kg)',
+            headers: [
+              'Número de Gatos (4 kg)',
+              'Consumo Mensal Estimado',
+              'Duração de 1 Pacote de 7,5 kg',
+              'Duração de 1 Pacote de 10,1 kg',
+              'Embalagem Mais Indicada',
+            ],
+            rows: [
+              [
+                '1 gato',
+                '~1,6 kg/mês',
+                '~4,5 meses (oxida demais)',
+                '~6,2 meses (inviável)',
+                '1,5 kg a 3 kg (frescor preservado)',
+              ],
+              [
+                '2 gatos',
+                '~3,3 kg/mês',
+                '~2,3 meses (exige vedação rígida)',
+                '~3,1 meses (longo demais)',
+                '3 kg mensal ou 7,5 kg bem vedado',
+              ],
+              [
+                '3 gatos',
+                '~4,9 kg/mês',
+                '~46 dias (ponto ideal)',
+                '~62 dias (no limite)',
+                '7,5 kg (ótimo desconto e frescor)',
+              ],
+              [
+                '4 gatos',
+                '~6,6 kg/mês',
+                '~34 dias (excelente)',
+                '~46 dias (ponto ideal)',
+                '10,1 kg (máxima economia por kg)',
+              ],
+              [
+                '5 gatos ou mais',
+                '8,2 kg/mês ou mais',
+                'Menos de 28 dias',
+                '~37 dias ou menos',
+                '10,1 kg (melhor custo mensal)',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'como-economizar-no-alimento-umido-latas-vs-saches',
+          heading: '3. Alimento úmido para vários gatos: Como baratear sem abrir mão da hidratação?',
+          paragraphs: [
+            'Quem tem vários gatos costuma cortar o alimento úmido primeiro quando o orçamento aperta, mas essa pode ser uma escolha arriscada para os rins felinos. O alimento úmido (com 75% a 85% de água) é a ferramenta mais eficaz para diluir a urina e reduzir o risco de doenças urinárias.',
+            'Em casas com apenas um gato, abrir uma lata grande de patê completo (156 g a 290 g) gera desperdício porque o gato muitas vezes rejeita a sobra depois de dois ou três dias na geladeira. Em uma casa com 3 ou 4 gatos, essa desvantagem vira vantagem financeira imediata: uma lata completa de 290 g dividida em quatro tigelas (cerca de 72 g para cada gato) acaba em uma única refeição, com zero desperdício e custo por grama frequentemente bem menor do que sachês unitários de 85 g.',
+            'Outra alavanca simples de economia é comprar caixas fechadas (packs com 12, 18 ou 24 sachês) em vez de unidades avulsas no balcão, sempre conferindo no rótulo se o produto é Alimento Completo (com vitaminas e minerais balanceados) e não apenas um agrado complementar.',
+            'Além disso, ao oferecer meia porção de alimento úmido por dia (por exemplo, metade de um sachê por gato misturado com uma colher de água filtrada morna), você reduz o consumo diário da ração seca na proporção equivalente de calorias, mantendo o orçamento sob controle.',
+          ],
+          callout: {
+            type: 'atencao',
+            title: 'Nunca transfira o saco inteiro de 10 kg para um balde aberto',
+            text: 'Os pacotes originais das boas rações possuem camadas internas que bloqueiam a entrada de luz e oxigênio. Se você despejar os 10,1 kg direto em um pote plástico grande e abrir a tampa várias vezes ao dia, a gordura oxida mais depressa e acumula resíduos gordurosos no fundo. O ideal é manter a ração dentro do saco original bem dobrado e prender com clipe, retirando apenas a porção de 3 a 5 dias para um pote menor de uso diário.',
+          },
+        },
+        {
+          id: 'manejo-dos-potes-e-gatos-com-dietas-diferentes',
+          heading: '4. Evitando desperdício no pote e lidando com gatos de idades ou dietas diferentes',
+          paragraphs: [
+            'Outro ralo silencioso de dinheiro em lares com vários felinos é encher uma tigela gigante de ração logo cedo para todos comerem à vontade. Além de os grãos perderem o aroma ao longo do dia (fazendo gatos exigentes rejeitarem o fundo do pote), o gato mais guloso ou dominante come a cota dos outros e desenvolve sobrepeso.',
+            'As diretrizes de alimentação felina da AAFP e da ISFM recomendam oferecer pelo menos um comedouro raso por gato, posicionados com espaço entre si ou em pontos separados do ambiente. Isso diminui o estresse silencioso na hora da refeição, reduz vômitos por comer rápido demais e permite que o tutor saiba exatamente quem está comendo bem ou perdendo apetite.',
+            'Quando a casa reúne gatos com fases de vida ou necessidades clínicas distintas (por exemplo, um filhote, dois adultos castrados saudáveis e um idoso que precisa de ração coadjuvante renal pela IN MAPA nº 39/2014), nunca misture as duas rações no mesmo pote para economizar tempo.',
+            'Nesses casos, a estratégia que protege tanto o bolso quanto a saúde clínica é servir refeições fracionadas em horários definidos (3 a 4 vezes ao dia), separando o gato da dieta terapêutica em outro cômodo por 15 minutos, usando locais altos para o gato mais jovem ou recorrendo a comedouros com abertura por microchip quando o orçamento permitir.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'Por que a ração coadjuvante não deve ser dividida com gatos saudáveis?',
+            text: 'Além de custar bem mais caro por quilo, uma dieta coadjuvante (como renal ou urinária) possui restrições específicas de fósforo, proteína ou minerais desenhadas para um animal doente sob prescrição veterinária. Deixar gatos saudáveis ou filhotes comerem a ração terapêutica desperdiça dinheiro e pode causar deficiências nutricionais nos demais pets.',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'Compensa comprar um pacote de 10,1 kg para apenas 2 gatos adultos?',
+          a: 'Na maioria dos casos, não. Dois gatos adultos de 4 kg consomem cerca de 3,3 kg por mês, fazendo um pacote de 10,1 kg durar mais de três meses aberto. Mesmo bem fechado, os óleos da ração perdem aroma e frescor após 45 a 60 dias, aumentando a chance de os gatos enjoarem e recusarem o final do pacote. Para 2 gatos, pacotes de 3 kg a 7,5 kg entregam melhor equilíbrio.',
+        },
+        {
+          q: 'Posso misturar uma ração Super Premium com uma Premium Especial para baratear o mês?',
+          a: 'Embora não seja tóxico misturar duas rações completas da mesma espécie e fase de vida, a mistura dilui os benefícios da fórmula mais cara (como menor teor de cinzas ou conservação 100% natural) e dificulta o controle de calorias e fezes. Costuma ser mais vantajoso escolher uma única boa linha Premium Especial ou Super Premium de ótimo custo-benefício em pacote maior (7,5 kg ou 10,1 kg).',
+        },
+        {
+          q: 'Posso dividir o pacote de 10,1 kg com um amigo ou familiar que também tem gatos?',
+          a: 'Sim, desde que a divisão seja feita na hora em que o pacote é aberto, armazenando cada metade em sacos herméticos próprios para alimentos (ou a vácuo), protegidos da luz e do calor, e consumindo tudo dentro de 30 a 45 dias. Nunca deixe a ração solta em sacos finos abertos ou sob sol direto.',
+        },
+        {
+          q: 'Qual o jeito mais barato de dar ração úmida todo dia para 4 gatos?',
+          a: 'Para 4 gatos, latas completas de 290 g (divididas na hora, rendendo cerca de 72 g por gato) ou caixas fechadas de sachês de 85 g costumam oferecer o menor custo por porção. Outra alternativa econômica é oferecer metade de um sachê por gato ao dia (2 sachês no total para 4 gatos), acrescentando uma colher de água filtrada morna em cada tigela para potencializar a hidratação.',
+        },
+      ],
+      conclusion:
+        'Alimentar vários gatos sem estourar o orçamento não exige migrar para rações de baixa qualidade. Ao ajustar o tamanho do pacote ao consumo mensal real da casa (aproveitando os descontos dos sacos de 7,5 kg e 10,1 kg dentro do prazo seguro de frescor), usar latas completas ou packs fechados de alimento úmido sem sobras e separar os comedouros com porções medidas, o tutor reduz o custo por dia, evita desperdício e protege a saúde urinária de todos os felinos.',
+      references: [
+        {
+          title: 'FEDIAF Nutritional Guidelines for Complete and Complementary Pet Food for Cats and Dogs',
+          institution: 'European Pet Food Industry Federation (FEDIAF, 2025)',
+          type: 'literatura',
+          url: 'https://europeanpetfood.org/self-regulation/nutritional-guidelines/',
+          details:
+            'Equações de necessidade energética de manutenção (MER) para gatos adultos castrados e cálculo de ingestão diária em gramas por quilocaloria',
+        },
+        {
+          title: 'AAFP Consensus Statement: How to Feed a Cat (Promoting Healthy Feeding Behavior)',
+          institution:
+            'American Association of Feline Practitioners (AAFP) / International Society of Feline Medicine (ISFM)',
+          type: 'literatura',
+          url: 'https://journals.sagepub.com/doi/10.1177/1098612X18803753',
+          details:
+            'Diretrizes clínicas de manejo alimentar em lares com múltiplos gatos: separação de comedouros, alimentação fracionada e redução do estresse competitivo',
+        },
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution:
+            'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details:
+            'Densidade energética, digestibilidade de alimentos completos secos e úmidos e boas práticas de conservação contra oxidação lipídica após abertura da embalagem',
+        },
+        {
+          title: 'Nutrient Requirements of Dogs and Cats',
+          institution: 'National Research Council (NRC / National Academies Press, 2006)',
+          type: 'literatura',
+          url: 'https://nap.nationalacademies.org/catalog/10668/nutrient-requirements-of-dogs-and-cats',
+          details:
+            'Balanço energético diário de felinos adultos e impacto da digestibilidade sobre o consumo de matéria seca e o volume fecal',
+        },
+        {
+          title: 'WSAVA Global Nutrition Guidelines',
+          institution: 'World Small Animal Veterinary Association (WSAVA)',
+          type: 'literatura',
+          url: 'https://wsava.org/global-guidelines/global-nutrition-guidelines/',
+          details:
+            'Monitoramento do Escore de Condição Corporal (ECC) e porcionamento individualizado para prevenção de obesidade felina',
+        },
+      ],
+      callToAction: {
+        title: 'Compare o custo-benefício real no Ranking de Rações para Gatos',
+        text: 'Quer descobrir quais linhas Premium Especial e Super Premium entregam mais proteína na Matéria Seca (MS) e menos cinzas antes de escolher seu próximo pacote de 7,5 kg ou 10,1 kg? Veja o ranking completo.',
+        buttonText: 'Ver Ranking de Rações para Gatos',
+        buttonUrl: '/indice/gatos',
       },
     },
   ];
