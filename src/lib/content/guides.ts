@@ -12101,7 +12101,7 @@ export const GUIDES: GuideItem[] = [
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl:
         '/uploads/guias/casa-com-varios-gatos-dividir-orcamento-racao-qualidade.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'Quando a família felina cresce de um para três ou quatro gatos, a conta mensal do pet shop muda rápido e surge a tentação de trocar para uma ração mais barata. Mostramos com contas simples de consumo mensal como usar embalagens maiores no ponto certo de frescor, reduzir o custo do alimento úmido e organizar os comedouros sem sacrificar a saúde dos rins.',
       relatedProductSlugs: [],
@@ -12279,6 +12279,199 @@ export const GUIDES: GuideItem[] = [
         text: 'Quer descobrir quais linhas Premium Especial e Super Premium entregam mais proteína na Matéria Seca (MS) e menos cinzas antes de escolher seu próximo pacote de 7,5 kg ou 10,1 kg? Veja o ranking completo.',
         buttonText: 'Ver Ranking de Rações para Gatos',
         buttonUrl: '/indice/gatos',
+      },
+    },
+    {
+      slug: 'racao-para-obesidade-em-caes-dieta-light-vs-coadjuvante',
+      title: 'Ração para obesidade em cães: O que muda entre dieta light e coadjuvante?',
+      subtitle:
+        'Entenda a diferença legal no MAPA e o confronto em Matéria Seca (MS) entre rações Light de manutenção e dietas coadjuvantes de emagrecimento, incluindo fibras de saciedade, L-carnitina e preservação muscular.',
+      cluster: 'Dietas Coadjuvantes & Clínica',
+      speciesTarget: 'Cães',
+      readingTimeMinutes: 8,
+      publishedAt: '2026-12-06',
+      updatedAt: '2026-12-06',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl:
+        '/uploads/guias/racao-para-obesidade-em-caes-dieta-light-vs-coadjuvante.webp',
+      isFeatured: true,
+      summary:
+        'Quando o cachorro começa a perder a cintura e a ganhar peso, muitos tutores compram uma ração Light no pet shop ou simplesmente cortam a porção da ração atual pela metade. Explicamos o que separa legal e nutricionalmente uma ração Light de manutenção de uma dieta coadjuvante para obesidade (IN MAPA nº 39/2014), por que a proporção de proteína e fibras evita fome excessiva e perda muscular e como conduzir o emagrecimento com segurança.',
+      relatedProductSlugs: [],
+      sections: [
+        {
+          id: 'diferenca-legal-e-clinica-light-vs-coadjuvante',
+          heading: '1. Ração Light ou coadjuvante para obesidade: Qual é a diferença real no rótulo?',
+          paragraphs: [
+            'Perceber que o cão ficou mais arredondado, cansa rápido nos passeios ou já não deixa as costelas fáceis de sentir ao toque é uma cena cada vez mais comum nas casas brasileiras. Na hora de agir, o tutor encontra duas prateleiras bem diferentes: as rações "Light" (ou "Controle de Peso") vendidas livremente e as dietas coadjuvantes de obesidade e saciedade.',
+            'Embora ambas reduzam calorias, cada uma tem uma função distinta na nutrição veterinária. A ração Light é um Alimento Completo de manutenção (regido pela IN MAPA nº 30/2009 e pela IN nº 22/2009) pensado para cães que têm tendência a engordar, acabaram de ser castrados ou já emagreceram e precisam apenas manter o peso estável.',
+            'Já a ração para obesidade (muitas vezes identificada como Obesity, Satiety ou Metabolic) é classificada como Alimento Coadjuvante pela Instrução Normativa MAPA nº 39/2014. Ela é formulada especificamente para promover a perda ativa de gordura corporal em cães com sobrepeso acentuado ou obesidade diagnosticada, sempre sob acompanhamento do médico veterinário.',
+            'Na prática, a diferença aparece tanto na densidade energética quanto na concentração de nutrientes por caloria. Enquanto uma Light corta moderadamente a gordura, a coadjuvante trabalha com restrição calórica mais profunda, fibras específicas para prolongar a sensação de barriga cheia e teores reforçados de proteína, vitaminas e minerais para proteger o organismo durante o déficit de calorias.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'O que diz a IN MAPA nº 39/2014 sobre rações coadjuvantes para obesidade?',
+            text: 'Pela Instrução Normativa MAPA nº 39/2014 (que alterou a IN nº 30/2009), todo Alimento Coadjuvante destina-se exclusivamente a cães com distúrbios metabólicos ou fisiológicos específicos e é integralmente livre de princípios farmacológicos ativos. A dieta de obesidade não contém remédios para emagrecer; o resultado vem da engenharia nutricional de baixa energia metabolizável, alta proteína por caloria e fibras funcionais.',
+          },
+        },
+        {
+          id: 'confronto-bromatologico-em-materia-seca',
+          heading: '2. Calorias, fibras e proteína na Matéria Seca (MS): O que muda dentro do grão?',
+          paragraphs: [
+            'Para comparar fórmulas de categorias diferentes sem distorções, os nutricionistas retiram a água da conta e avaliam os nutrientes em Matéria Seca (MS), ou seja, a fração que realmente nutre o cão depois de descontada a umidade do rótulo.',
+            'O primeiro salto está na Energia Metabolizável (a quantidade de calorias aproveitáveis por quilo de ração). Uma ração seca comum para cães adultos costuma girar entre 3.600 e 4.000 kcal/kg. Uma fórmula Light reduz esse patamar para cerca de 3.200 a 3.500 kcal/kg, mas uma coadjuvante de obesidade desce para a faixa de 2.600 a 3.100 kcal/kg.',
+            'Essa queda acentuada permite servir um volume físico de grãos bem maior no comedouro com menos calorias. Isso só acontece porque as coadjuvantes elevam a Matéria Fibrosa para 12% a 20% em Matéria Seca (combinando fibras solúveis, como o psyllium, que formam um gel suave e retardam o esvaziamento do estômago, com fibras insolúveis, como a celulose, que dão volume sem somar energia).',
+            'Ao mesmo tempo, a Proteína Bruta é mantida alta em relação às calorias (frequentemente entre 30% e 38% em MS), acompanhada de L-carnitina (nutriente que ajuda a levar a gordura corporal para ser queimada dentro das células) e condroprotetores como glicosamina e condroitina, que aliviam as articulações sobrecarregadas pelo excesso de peso.',
+          ],
+          table: {
+            caption:
+              'Confronto bromatológico típico em Matéria Seca (MS): Ração Adulto Comum vs Ração Light Manutenção vs Coadjuvante Obesidade (Base: Manual ABINPET 11ª Ed., FEDIAF 2025 e literatura clínica WSAVA/WALTHAM)',
+            headers: [
+              'Parâmetro Nutricional (em MS)',
+              'Ração Adulto Comum',
+              'Ração Light Manutenção',
+              'Coadjuvante Obesidade (IN MAPA nº 39/2014)',
+            ],
+            rows: [
+              [
+                'Energia Metabolizável (kcal/kg)',
+                '3.600 a 4.000 kcal/kg',
+                '3.200 a 3.500 kcal/kg',
+                '2.600 a 3.100 kcal/kg (restrição profunda)',
+              ],
+              [
+                'Extrato Etéreo (Gordura em MS)',
+                '13% a 18% em MS',
+                '8% a 12% em MS',
+                '7% a 11% em MS (controle rigoroso)',
+              ],
+              [
+                'Matéria Fibrosa (Fibras em MS)',
+                '2,5% a 4,5% em MS',
+                '5% a 9% em MS',
+                '12% a 20% em MS (saciedade prolongada)',
+              ],
+              [
+                'Proteína Bruta (em MS)',
+                '24% a 30% em MS',
+                '26% a 32% em MS',
+                '30% a 38% em MS (preserva massa magra)',
+              ],
+              [
+                'Indicação Principal',
+                'Cães adultos no peso ideal (ECC 4 a 5)',
+                'Tendência a engordar e manutenção pós-dieta',
+                'Perda ativa de peso em sobrepeso grave e obesidade (ECC 7 a 9)',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'por-que-cortar-a-racao-comum-pela-metade-falha',
+          heading: '3. Por que apenas cortar a ração comum pela metade atrapalha o emagrecimento?',
+          paragraphs: [
+            'Uma tentativa muito frequente em casa é manter a ração comum de adulto e reduzir drasticamente o tamanho da porção diária. Embora a conta de calorias pareça simples, essa estratégia costuma falhar tanto na saúde quanto no comportamento do cachorro.',
+            'As rações comuns são formuladas para entregar 100% das vitaminas, dos minerais e dos aminoácidos essenciais quando o cão consome a quantidade recomendada para o peso dele. Se você corta 35% ou 40% dessa porção para forçar o emagrecimento, corta na mesma proporção o cálcio, o zinco, as vitaminas do complexo B e a proteína diária.',
+            'Sem proteína suficiente durante o déficit calórico, o organismo do cão começa a queimar a própria musculatura (perda de massa magra) em vez de eliminar prioritariamente a gordura acumulada. Isso deixa o metabolismo ainda mais lento e favorece o efeito sanfona assim que a dieta termina.',
+            'Outro obstáculo prático é a fome constante. Porções minúsculas de uma ração comum, que tem pouca fibra e muita caloria por grão, deixam o cão pedindo comida o dia inteiro, revirando lixo ou latindo perto do pote, o que quase sempre leva alguém da família a ceder e oferecer petiscos fora de hora.',
+          ],
+          callout: {
+            type: 'atencao',
+            title: 'O perigo invisível dos "agradinhos" durante a dieta',
+            text: 'Em cães de porte pequeno (como Beagle, Dachshund, Shih Tzu e Pug), um único pedaço de pão, meio biscoito canino grande ou dois bifinhos industrializados podem somar de 15% a 25% da meta calórica diária inteira. Mesmo com a melhor ração coadjuvante no pote, petiscos sem controle travam a balança e frustram toda a família.',
+          },
+        },
+        {
+          id: 'como-conduzir-o-emagrecimento-seguro-em-casa',
+          heading: '4. Escore Corporal (ECC), balança de cozinha e ritmo seguro de perda de peso',
+          paragraphs: [
+            'Antes de escolher entre uma fórmula Light ou uma dieta coadjuvante, o médico veterinário avalia o Escore de Condição Corporal (ECC), uma escala de 1 a 9 padronizada pela WSAVA. Nela, o escore 4 a 5 representa o peso ideal (costelas fáceis de apalpar sob fina camada de gordura e cintura bem desenhada vista de cima); escores 6 e 7 indicam sobrepeso, enquanto 8 e 9 caracterizam obesidade clínica (20% ou mais acima do peso ideal).',
+            'Estudos clínicos conduzidos pelo centro de pesquisa de obesidade da Universidade de Liverpool (German et al.) e pelo Instituto WALTHAM mostram que o ritmo saudável de emagrecimento para cães fica entre 1% e 2% do peso corporal por semana. Um cão de 20 kg, por exemplo, deve perder cerca de 200 g a 400 g por semana; perdas muito rápidas aumentam o risco de perda muscular e deficiências.',
+            'Para o plano funcionar sem erro, substitua o copo medidor plástico por uma balança digital de cozinha. Medir a ração em gramas evita variações de até 20% a mais por refeição (diferença comum quando o tutor enche o copo até a borda) e garante que a restrição calórica calculada pelo veterinário aconteça de verdade.',
+            'Por fim, dividir a dose diária pesada em 2 ou 3 refeições, usar comedouros lentos (ou tapetes de lamber com a versão úmida da própria dieta) e investir em caminhadas leves e progressivas aumentam o gasto calórico sem sobrecarregar joelhos e coluna. Assim que o cão atinge o peso-alvo, o veterinário define a transição gradual para uma ração Light ou de manutenção para consolidar o resultado.',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'Separe parte da própria ração pesada para usar como petisco',
+            text: 'Se o seu cachorro está acostumado a ganhar agrados durante o treino ou na volta do passeio, retire cerca de 10% a 15% da cota diária de ração já pesada na balança pela manhã e guarde em um potinho separado. Assim você mantém o vínculo afetivo e recompensa o pet ao longo do dia sem acrescentar nenhuma caloria extra ao plano.',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'Posso comprar ração coadjuvante para obesidade sem consultar o veterinário?',
+          a: 'Não é recomendado. Primeiro, o médico veterinário precisa descartar doenças hormonais que causam ganho de peso mesmo com pouca comida, como o hipotireoidismo ou o hiperadrenocorticismo. Além disso, a quantidade exata em gramas por dia da ração coadjuvante deve ser calculada sobre o peso-alvo (peso ideal estimado do cão), e não sobre o peso obeso atual.',
+        },
+        {
+          q: 'A ração coadjuvante de obesidade faz o cachorro fazer mais cocô?',
+          a: 'Sim, é um efeito esperado e normal. Como essas dietas utilizam teores altos de fibras funcionais (12% a 20% em Matéria Seca) para diluir calorias e gerar saciedade no estômago, o volume das fezes costuma aumentar um pouco, mas elas devem permanecer firmes e bem formadas. Mantenha sempre água fresca à vontade para ajudar o trânsito intestinal.',
+        },
+        {
+          q: 'Depois que o cachorro emagrecer, ele precisa comer ração coadjuvante para o resto da vida?',
+          a: 'Na maioria dos casos, não. Após atingir o peso ideal (ECC 4 a 5), o médico veterinário pode manter a dieta coadjuvante em dose ajustada de manutenção (para cães com altíssima propensão a reganhar peso) ou fazer a transição gradual de 7 a 10 dias para uma ração Light completa, mantendo o controle rigoroso na balança de cozinha.',
+        },
+        {
+          q: 'Posso dar cenoura ou abobrinha cozida para enganar a fome do cão em dieta?',
+          a: 'Vegetais de baixíssima caloria, como pedacinhos de abobrinha cozida no vapor sem sal ou pepino, podem ser usados com moderação se o médico veterinário liberar, respeitando sempre o limite máximo da WSAVA (extras nunca devem passar de 10% das calorias diárias). Já frutas doces em excesso (banana, manga) ou batata somam calorias rápido e podem travar a perda de peso.',
+        },
+      ],
+      conclusion:
+        'A escolha entre ração Light e dieta coadjuvante para obesidade depende diretamente do grau de excesso de peso do cachorro. Enquanto a ração Light de manutenção ajuda a prevenir o ganho de peso e sustentar resultados após o emagrecimento, a dieta coadjuvante regulamentada pela IN MAPA nº 39/2014 entrega baixa densidade calórica, alto teor de fibras de saciedade e alta proporção de proteína, vitaminas e minerais para queimar gordura sem causar fome excessiva nem perda muscular. Com avaliação veterinária do Escore de Condição Corporal, balança de cozinha e corte de petiscos extras, o emagrecimento acontece de forma constante e segura.',
+      references: [
+        {
+          title: 'Instrução Normativa MAPA nº 39, de 21 de novembro de 2014 (alterando IN nº 30/2009)',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/arquivos-alimentacao-animal/legislacao/instrucao-normativa-no-39-de-21-de-novembro-de-2014.pdf',
+          details:
+            'Definição legal de Alimentos Coadjuvantes destinados a cães com distúrbios metabólicos (incluindo obesidade), integralmente balanceados e isentos de princípios farmacológicos ativos',
+        },
+        {
+          title: 'Instrução Normativa MAPA nº 22, de 2 de junho de 2009',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/arquivos-alimentacao-animal/legislacao',
+          details:
+            'Regulamento técnico sobre embalagem, rotulagem e critérios para alegações nutricionais e propriedades comparativas (como produtos Light) na alimentação animal',
+        },
+        {
+          title: 'WSAVA Global Nutrition Guidelines: Body Condition Score (1–9) & Weight Management',
+          institution: 'World Small Animal Veterinary Association (WSAVA)',
+          type: 'literatura',
+          url: 'https://wsava.org/global-guidelines/global-nutrition-guidelines/',
+          details:
+            'Protocolo clínico do Escore de Condição Corporal (ECC), Escore de Massa Muscular (EMM), meta segura de perda de peso e regra máxima de 10% para extras',
+        },
+        {
+          title: 'FEDIAF Nutritional Guidelines for Complete and Complementary Pet Food for Cats and Dogs',
+          institution: 'European Pet Food Industry Federation (FEDIAF, 2025)',
+          type: 'literatura',
+          url: 'https://europeanpetfood.org/self-regulation/nutritional-guidelines/',
+          details:
+            'Requerimentos mínimos de proteína, vitaminas e minerais por 1.000 kcal de Energia Metabolizável e diretrizes para prevenção de deficiências durante restrição calórica',
+        },
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details:
+            'Conversão de níveis de garantia para Matéria Seca (MS), papel das fibras solúveis e insolúveis na saciedade, L-carnitina e classificação entre alimentos completos e coadjuvantes',
+        },
+        {
+          title: 'Weight management in obese pets: the tailoring concept and how it can improve results (Tierärztliche Praxis / University of Liverpool)',
+          institution: 'German, A. J. / University of Liverpool & WALTHAM Petcare Science Institute',
+          type: 'estudo',
+          url: 'https://pubmed.ncbi.nlm.nih.gov/27050317/',
+          details:
+            'Evidências clínicas sobre taxa segura de emagrecimento canino (1% a 2% por semana), preservação de massa magra com dietas ricas em proteína e fibras e uso de balança digital no porcionamento',
+        },
+      ],
+      callToAction: {
+        title: 'Consulte a seção de Alimentos Coadjuvantes e Rações para Cães',
+        text: 'Quer conferir as fichas técnicas oficiais em Matéria Seca (MS) de dietas coadjuvantes de obesidade e linhas Light avaliadas no PetRankings antes da sua consulta veterinária? Acesse nosso catálogo.',
+        buttonText: 'Explorar Dietas Coadjuvantes',
+        buttonUrl: '/coadjuvantes',
       },
     },
   ];
