@@ -79,6 +79,9 @@ export const metadata: Metadata = {
   verification: {
     google: googleSiteVerification,
   },
+  icons: {
+    icon: [{ url: '/icon.svg', type: 'image/svg+xml' }],
+  },
   manifest: '/manifest.json',
   other: {
     'google-adsense-account': 'ca-pub-2889031150261887',

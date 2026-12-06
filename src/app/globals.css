@@ -555,6 +555,26 @@ h3 {
   outline: none;
 }
 
+.form-input:is([aria-invalid="true"], :user-invalid) {
+  border-color: #dc2626 !important;
+  background-color: #fef2f2 !important;
+}
+
+.form-input[aria-invalid="false"]:not(:placeholder-shown):user-valid {
+  border-color: var(--brand-forest-600) !important;
+}
+
+.form-field-error {
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #991b1b;
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
 .submit-btn {
   background-color: var(--brand-forest-800);
   color: #ffffff;
@@ -626,34 +646,100 @@ h3 {
   }
 }
 
-/* Menu Mobile: Bottom Sheet ergonômico na zona do polegar (< 768px) e dropdown no tablet (768-959px) */
-.mobile-drawer-backdrop {
-  position: fixed;
-  inset: 0;
-  background-color: rgba(7, 22, 17, 0.58);
-  backdrop-filter: blur(3px);
-  -webkit-backdrop-filter: blur(3px);
-  z-index: 1090;
-  animation: fadeIn 0.18s ease-out;
+/* Contenção nativa de rolagem para modais <dialog> na Top Layer (evita travar overflow do body) */
+dialog:modal {
+  overscroll-behavior: contain;
 }
 
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Modal de Busca Rápida (Ctrl+K) */
+.quick-search-dialog {
+  width: min(calc(100% - 32px), 700px);
+  max-width: none;
+  max-height: 84dvh;
+  margin: min(10vh, 80px) auto auto auto;
+  padding: 0;
+  border: none;
+  border-radius: 18px;
+  background-color: #ffffff;
+  color: inherit;
+  box-shadow: 0 24px 50px -12px rgba(8, 33, 21, 0.32), 0 0 0 1px rgba(8, 33, 21, 0.08);
+  overflow: hidden;
+}
+
+.quick-search-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.15s ease-out;
+}
+
+.quick-search-dialog::backdrop {
+  background-color: rgba(8, 33, 21, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* Modal de Seleção de Produto do Comparador */
+.comparator-search-dialog {
+  width: min(calc(100% - 32px), 620px);
+  max-width: none;
+  max-height: 90dvh;
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--border-cream-dark);
+  border-radius: var(--radius-lg, 16px);
+  background-color: #ffffff;
+  color: inherit;
+  box-shadow: var(--shadow-xl);
+  overflow: hidden;
+}
+
+.comparator-search-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.15s ease-out;
+}
+
+.comparator-search-dialog::backdrop {
+  background-color: rgba(2, 6, 23, 0.65);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* Menu Mobile: Bottom Sheet ergonômico na zona do polegar (< 768px) e dropdown no tablet (768-959px) */
 .mobile-drawer-sheet {
   position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  inset: auto 0 0 0;
+  width: 100%;
+  max-width: 100%;
   max-height: 84dvh;
+  margin: 0;
+  border: none;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
   background-color: #ffffff;
+  color: inherit;
   border-radius: 22px 22px 0 0;
   box-shadow: 0 -12px 40px rgba(7, 22, 17, 0.24);
   padding: 10px 20px calc(24px + env(safe-area-inset-bottom, 0px)) 20px;
+}
+
+.mobile-drawer-sheet[open] {
   display: flex;
   flex-direction: column;
   gap: 14px;
-  z-index: 1100;
   animation: omniSheetSlideUp 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mobile-drawer-sheet::backdrop {
+  background-color: rgba(7, 22, 17, 0.58);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  animation: fadeIn 0.18s ease-out;
 }
 
 .mobile-drawer-grabber {
@@ -673,6 +759,9 @@ h3 {
     border-bottom: 1px solid var(--border-cream);
     box-shadow: 0 20px 44px rgba(7, 22, 17, 0.18);
     padding: 20px 28px 28px 28px;
+  }
+
+  .mobile-drawer-sheet[open] {
     animation: omniDrawerFadeIn 0.18s ease-out;
   }
 
@@ -3180,7 +3269,28 @@ h3 {
   }
 }
 
-/* FAQ Accordion Responsivo */
+/* FAQ Accordion Responsivo (HTML nativo <details>/<summary>) */
+.faq-list {
+  max-width: 840px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.faq-item {
+  background-color: var(--bg-surface, #ffffff);
+  border: 1.5px solid var(--border-cream);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-xs);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.faq-item[open] {
+  box-shadow: var(--shadow-sm);
+}
+
 .faq-trigger {
   width: 100%;
   padding: 16px;
@@ -3193,6 +3303,43 @@ h3 {
   font-size: 0.96rem;
   color: var(--brand-forest-900);
   min-height: 52px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.faq-trigger::-webkit-details-marker {
+  display: none;
+}
+
+.faq-chevron {
+  flex-shrink: 0;
+  color: var(--brand-forest-700);
+  transform: rotate(0deg);
+}
+
+.faq-item[open] > .faq-trigger .faq-chevron {
+  transform: rotate(180deg);
+}
+
+.faq-item::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+.faq-item:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .faq-chevron {
+    transition: transform 0.22s ease;
+  }
+
+  .faq-item::details-content {
+    transition: block-size 0.28s ease, content-visibility 0.28s ease;
+    transition-behavior: allow-discrete;
+  }
 }
 
 .faq-panel {
@@ -3213,6 +3360,33 @@ h3 {
     padding: 16px 24px 22px 54px;
     font-size: 0.96rem;
   }
+}
+
+/* Isolamento de renderização abaixo da dobra (content-visibility: auto + contain-intrinsic-size) */
+.deferred-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 640px;
+}
+
+.editorial-card:nth-child(n + 5) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 280px;
+}
+
+.guide-grid-card:nth-child(n + 4) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 380px;
+}
+
+/* Foco acessível em campos de busca de modais (preserva clique limpo e foco visível no teclado) */
+.modal-search-input:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.modal-search-input:focus-visible {
+  outline: 2px solid var(--gold-500);
+  outline-offset: 2px;
+  border-radius: 6px;
 }
 
 /* Calculadora Grid Seguro para 360px */

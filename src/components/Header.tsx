@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
@@ -17,11 +17,17 @@ import {
   MessageSquare,
 } from 'lucide-react';
 import QuickSearch from '@/components/QuickSearch';
+import { useModalDialog } from '@/lib/useModalDialog';
 
 
 export default function Header() {
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const closeMobileMenu = useCallback(() => setMobileMenuOpen(false), []);
+  const { dialogRef: mobileDrawerRef, dialogProps: mobileDrawerProps } = useModalDialog(
+    mobileMenuOpen,
+    closeMobileMenu
+  );
 
   const mobileNavLinks = [
     { href: '/', label: 'Início (Observatório)', icon: Home },
@@ -61,24 +67,6 @@ export default function Header() {
     window.dispatchEvent(
       new CustomEvent('mobile-menu-state', { detail: { open: mobileMenuOpen } })
     );
-  }, [mobileMenuOpen]);
-
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && mobileMenuOpen) {
-        setMobileMenuOpen(false);
-      }
-    };
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [mobileMenuOpen]);
-
-  useEffect(() => {
-    if (mobileMenuOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = 'unset';
-    }
   }, [mobileMenuOpen]);
 
   return (
@@ -179,6 +167,7 @@ export default function Header() {
 
           {/* Botão Hambúrguer para Telas Menores */}
           <button
+            type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label={mobileMenuOpen ? 'Fechar menu de navegação' : 'Abrir menu de navegação'}
             aria-expanded={mobileMenuOpen}
@@ -202,21 +191,16 @@ export default function Header() {
         </div>
       </div>
 
-      {/* Menu Mobile (Bottom Sheet ergonômico em celulares / Dropdown em tablets) */}
-      {mobileMenuOpen && (
-        <>
-          <div
-            className="mobile-drawer-backdrop"
-            onClick={() => setMobileMenuOpen(false)}
-          />
-
-          <div
-            id="mobile-navigation-drawer"
-            role="dialog"
-            aria-modal="true"
-            aria-label="Menu de navegação móvel"
-            className="mobile-drawer-sheet"
-          >
+      {/* Menu Mobile Nativo (<dialog> em Top Layer: Bottom Sheet no celular / Dropdown no tablet) */}
+      <dialog
+        ref={mobileDrawerRef}
+        id="mobile-navigation-drawer"
+        aria-label="Menu de navegação móvel"
+        className="mobile-drawer-sheet"
+        {...mobileDrawerProps}
+      >
+        {mobileMenuOpen && (
+          <>
             <div className="mobile-drawer-grabber" aria-hidden="true" />
 
             <div
@@ -333,9 +317,9 @@ export default function Header() {
                 Índice determinístico baseado nas páginas oficiais dos fabricantes e no Manual ABINPET 11ª Edição.
               </span>
             </div>
-          </div>
-        </>
-      )}
+          </>
+        )}
+      </dialog>
     </header>
   );
 }

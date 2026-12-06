@@ -314,7 +314,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
               position: 'relative',
               borderRadius: 'var(--radius-md)',
               overflow: 'hidden',
+              aspectRatio: '1200 / 630',
               maxHeight: '440px',
+              backgroundColor: 'var(--bg-muted)',
               boxShadow: 'var(--shadow-md)',
             }}
           >
@@ -322,6 +324,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
             <img
               src={guide.coverImageUrl}
               alt={guide.title}
+              width={1200}
+              height={630}
+              fetchPriority="high"
               style={{
                 width: '100%',
                 height: '100%',

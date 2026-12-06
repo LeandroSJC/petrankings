@@ -269,6 +269,9 @@ export default async function HomePage() {
                 <img
                   src={featuredGuide.coverImageUrl}
                   alt={featuredGuide.title}
+                  width={1200}
+                  height={630}
+                  fetchPriority="high"
                   style={{
                     position: 'absolute',
                     top: 0,
@@ -612,7 +615,7 @@ export default async function HomePage() {
       </section>
 
       {/* 7. FAQ INSTITUCIONAL */}
-      <section style={{ padding: '48px 0', backgroundColor: 'var(--bg-subtle)' }}>
+      <section className="deferred-section" style={{ padding: '48px 0', backgroundColor: 'var(--bg-subtle)' }}>
         <div className="container" style={{ maxWidth: '820px' }}>
           <div style={{ marginBottom: '28px' }}>
             <span

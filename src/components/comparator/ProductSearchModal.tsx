@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Image from 'next/image';
 import { Search, X, PawPrint, Camera, Check, Sparkles, AlertCircle } from 'lucide-react';
+import { useModalDialog } from '@/lib/useModalDialog';
 
 interface SearchResultItem {
   id: string;
@@ -25,6 +26,7 @@ interface ProductSearchModalProps {
   onSelectProduct: (productSlug: string) => void;
   slotIndex: number;
   selectedSlugs: string[];
+  totalProductsCount?: number;
   initialSpeciesFilter?: 'ALL' | 'CAO' | 'GATO';
 }
 
@@ -34,6 +36,7 @@ export default function ProductSearchModal({
   onSelectProduct,
   slotIndex,
   selectedSlugs,
+  totalProductsCount,
   initialSpeciesFilter = 'ALL',
 }: ProductSearchModalProps) {
   const [query, setQuery] = useState('');
@@ -42,40 +45,18 @@ export default function ProductSearchModal({
   const [isLoading, setIsLoading] = useState(false);
   const [hasSearched, setHasSearched] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
+  const { dialogRef, dialogProps } = useModalDialog(isOpen, onClose);
 
-  // Auto-focus no input ao abrir
+  // Reset e foco no input ao abrir
   useEffect(() => {
     if (isOpen) {
       setQuery('');
       setResults([]);
       setHasSearched(false);
-      setTimeout(() => {
+      requestAnimationFrame(() => {
         inputRef.current?.focus();
-      }, 50);
+      });
     }
-  }, [isOpen]);
-
-  // Tecla Escape para fechar
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && isOpen) {
-        onClose();
-      }
-    };
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isOpen, onClose]);
-
-  // Bloqueio de scroll do body quando modal está aberto
-  useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = 'unset';
-    }
-    return () => {
-      document.body.style.overflow = 'unset';
-    };
   }, [isOpen]);
 
   // Busca debounced
@@ -112,44 +93,16 @@ export default function ProductSearchModal({
     return () => clearTimeout(timer);
   }, [query, speciesFilter, isOpen]);
 
-  if (!isOpen) return null;
-
   return (
-    <div
-      role="dialog"
-      aria-modal="true"
+    <dialog
+      ref={dialogRef}
+      className="comparator-search-dialog"
       aria-labelledby="search-modal-title"
-      style={{
-        position: 'fixed',
-        inset: 0,
-        zIndex: 9999,
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        padding: '16px',
-        backgroundColor: 'rgba(2, 6, 23, 0.65)',
-        backdropFilter: 'blur(4px)',
-      }}
-      onClick={(e) => {
-        if (e.target === e.currentTarget) onClose();
-      }}
+      {...dialogProps}
     >
-      <div
-        style={{
-          width: '100%',
-          maxWidth: '620px',
-          maxHeight: '90vh',
-          display: 'flex',
-          flexDirection: 'column',
-          backgroundColor: '#ffffff',
-          borderRadius: 'var(--radius-lg, 16px)',
-          boxShadow: 'var(--shadow-xl)',
-          border: '1px solid var(--border-cream-dark)',
-          overflow: 'hidden',
-          animation: 'fadeIn 0.15s ease-out',
-        }}
-      >
-        {/* Cabeçalho do Modal */}
+      {isOpen && (
+        <>
+          {/* Cabeçalho do Modal */}
         <div
           style={{
             display: 'flex',
@@ -187,6 +140,7 @@ export default function ProductSearchModal({
             </h2>
           </div>
           <button
+            type="button"
             onClick={onClose}
             aria-label="Fechar busca"
             style={{
@@ -228,10 +182,12 @@ export default function ProductSearchModal({
             <input
               ref={inputRef}
               type="text"
+              autoFocus
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Digite o nome da ração ou marca (ex: PremieR, Golden, Royal Canin)..."
               aria-label="Pesquisar alimento por nome ou marca"
+              className="modal-search-input"
               style={{
                 width: '100%',
                 padding: '12px 40px 12px 42px',
@@ -240,12 +196,12 @@ export default function ProductSearchModal({
                 backgroundColor: 'var(--bg-main)',
                 fontSize: '0.94rem',
                 color: 'var(--text-main)',
-                outline: 'none',
                 fontFamily: 'inherit',
               }}
             />
             {query && (
               <button
+                type="button"
                 onClick={() => setQuery('')}
                 aria-label="Limpar texto"
                 style={{
@@ -273,6 +229,7 @@ export default function ProductSearchModal({
             ].map((tab) => (
               <button
                 key={tab.id}
+                type="button"
                 onClick={() => setSpeciesFilter(tab.id as any)}
                 style={{
                   padding: '4px 12px',
@@ -324,7 +281,9 @@ export default function ProductSearchModal({
             <div style={{ padding: '40px 16px', textAlign: 'center', color: 'var(--text-muted)' }}>
               <PawPrint size={36} color="var(--brand-forest-300)" style={{ margin: '0 auto 12px' }} />
               <p style={{ fontSize: '0.90rem', fontWeight: 600, color: 'var(--brand-forest-900)', margin: '0 0 4px' }}>
-                Pesquise entre mais de 1.080 produtos cadastrados
+                {totalProductsCount && totalProductsCount > 0
+                  ? `Pesquise entre ${totalProductsCount.toLocaleString('pt-BR')} produtos cadastrados`
+                  : 'Pesquise no catálogo oficial de produtos cadastrados'}
               </p>
               <p style={{ fontSize: '0.80rem', margin: 0 }}>
                 Digite ao menos 2 caracteres para visualizar as opções em tempo real.
@@ -351,6 +310,7 @@ export default function ProductSearchModal({
                 return (
                   <button
                     key={product.id}
+                    type="button"
                     onClick={() => {
                       if (!isAlreadySelected) {
                         onSelectProduct(product.slug);
@@ -523,7 +483,8 @@ export default function ProductSearchModal({
           <span>Pressione ESC para fechar</span>
           <span>Observatório PetRankings • Dados Oficiais</span>
         </div>
-      </div>
-    </div>
+        </>
+      )}
+    </dialog>
   );
 }

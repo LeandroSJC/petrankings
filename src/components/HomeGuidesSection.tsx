@@ -238,8 +238,11 @@ export default function HomeGuidesSection({
                   <img
                     src={guide.coverImageUrl}
                     alt={guide.title}
+                    width={1200}
+                    height={630}
                     style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
                     loading="lazy"
+                    decoding="async"
                   />
                   <div
                     style={{

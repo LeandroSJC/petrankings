@@ -424,9 +424,6 @@ ${pointsSummary}`;
     for (let attempt = 0; attempt < modelsToTry.length; attempt++) {
       const currentModel = modelsToTry[attempt];
       try {
-        const controller = new AbortController();
-        const timeoutId = setTimeout(() => controller.abort(), 35000);
-
         res = await fetch(
           `https://generativelanguage.googleapis.com/v1beta/models/${currentModel}:generateContent?key=${apiKey}`,
           {
@@ -444,11 +441,9 @@ ${pointsSummary}`;
                 { category: 'HARM_CATEGORY_DANGEROUS_CONTENT', threshold: 'BLOCK_ONLY_HIGH' },
               ],
             }),
-            signal: controller.signal,
+            signal: AbortSignal.timeout(35000),
           }
         );
-
-        clearTimeout(timeoutId);
 
         if (res.ok) {
           break;

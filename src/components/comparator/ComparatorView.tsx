@@ -39,11 +39,13 @@ import {
 interface ComparatorViewProps {
   initialProducts: ComparedProduct[];
   popularPresets?: ComparisonPreset[];
+  totalProductsCount?: number;
 }
 
 export default function ComparatorView({
   initialProducts,
   popularPresets = POPULAR_COMPARISON_PRESETS,
+  totalProductsCount,
 }: ComparatorViewProps) {
   const router = useRouter();
   const [isPending, startTransition] = useTransition();
@@ -1230,6 +1232,7 @@ export default function ComparatorView({
         }}
         slotIndex={activeModalSlot ?? 0}
         selectedSlugs={selectedSlugs}
+        totalProductsCount={totalProductsCount}
         initialSpeciesFilter={
           populatedProducts.length > 0
             ? (populatedProducts[0].species as any)

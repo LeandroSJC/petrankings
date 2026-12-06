@@ -1,10 +1,11 @@
 'use client';
 
-import React, { useState, useEffect, useRef, useTransition } from 'react';
+import React, { useState, useEffect, useRef, useTransition, useCallback } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { Search, X, Loader2, Compass, ArrowRight, Dog, Cat } from 'lucide-react';
+import { useModalDialog } from '@/lib/useModalDialog';
 
 interface SearchProduct {
   id: string;
@@ -42,29 +43,27 @@ export default function QuickSearch() {
 
   const inputRef = useRef<HTMLInputElement>(null);
   const router = useRouter();
+  const handleClose = useCallback(() => setIsOpen(false), []);
+  const { dialogRef, dialogProps } = useModalDialog(isOpen, handleClose);
 
-  // Atalho de teclado global Ctrl+K / Cmd+K para abrir a busca
+  // Atalho de teclado global Ctrl+K / Cmd+K para abrir a busca (Esc é tratado nativamente pelo <dialog>)
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
         setIsOpen((prev) => !prev);
-      } else if (e.key === 'Escape' && isOpen) {
-        setIsOpen(false);
       }
     };
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isOpen]);
+  }, []);
 
-  // Foca no input ao abrir
+  // Foca no input ao abrir e limpa estado ao fechar
   useEffect(() => {
     if (isOpen) {
-      document.body.style.overflow = 'hidden';
-      setTimeout(() => inputRef.current?.focus(), 50);
+      requestAnimationFrame(() => inputRef.current?.focus());
     } else {
-      document.body.style.overflow = 'unset';
       setQuery('');
       setResults({ products: [], categories: [] });
       setSelectedIndex(-1);
@@ -184,42 +183,15 @@ export default function QuickSearch() {
         </kbd>
       </button>
 
-      {/* Modal Overlay / Backdrop */}
-      {isOpen && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-label="Busca instantânea de alimentos"
-          onClick={() => setIsOpen(false)}
-          style={{
-            position: 'fixed',
-            inset: 0,
-            backgroundColor: 'rgba(8, 33, 21, 0.45)',
-            backdropFilter: 'blur(4px)',
-            zIndex: 9999,
-            display: 'flex',
-            alignItems: 'flex-start',
-            justifyContent: 'center',
-            padding: '16px',
-            paddingTop: 'min(10vh, 80px)',
-            animation: 'fadeIn 0.15s ease-out',
-          }}
-        >
-          {/* Caixa Central da Busca */}
-          <div
-            onClick={(e) => e.stopPropagation()}
-            style={{
-              width: '100%',
-              maxWidth: '700px',
-              backgroundColor: '#ffffff',
-              borderRadius: '18px',
-              boxShadow: '0 24px 50px -12px rgba(8, 33, 21, 0.32), 0 0 0 1px rgba(8, 33, 21, 0.08)',
-              overflow: 'hidden',
-              display: 'flex',
-              flexDirection: 'column',
-              maxHeight: '84vh',
-            }}
-          >
+      {/* Modal Nativo <dialog> (Top Layer, inert automático e retorno de foco ao gatilho) */}
+      <dialog
+        ref={dialogRef}
+        className="quick-search-dialog"
+        aria-label="Busca instantânea de alimentos"
+        {...dialogProps}
+      >
+        {isOpen && (
+          <>
             {/* Input Bar */}
             <div
               style={{
@@ -235,15 +207,16 @@ export default function QuickSearch() {
               <input
                 ref={inputRef}
                 type="text"
+                autoFocus
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 onKeyDown={handleKeyDownInput}
                 placeholder="Digite a marca ou ração (ex: PremieR, N&D, Gatos Castrados)..."
                 aria-label="Campo de pesquisa rápida"
+                className="modal-search-input"
                 style={{
                   width: '100%',
                   border: 'none',
-                  outline: 'none',
                   fontSize: '1.05rem',
                   fontFamily: 'var(--font-inter)',
                   color: 'var(--brand-forest-900)',
@@ -370,10 +343,14 @@ export default function QuickSearch() {
                       const isCat = prod.species === 'GATO';
 
                       return (
-                        <div
+                        <button
                           key={prod.id}
+                          type="button"
                           onClick={() => handleSelectProduct(prod.slug)}
                           style={{
+                            width: '100%',
+                            textAlign: 'left',
+                            font: 'inherit',
                             display: 'flex',
                             alignItems: 'center',
                             justifyContent: 'space-between',
@@ -444,9 +421,9 @@ export default function QuickSearch() {
                                     {isCat ? 'Gato' : 'Cão'}
                                   </span>
                               </div>
-                              <h4
+                              <span
                                 style={{
-                                  margin: 0,
+                                  display: 'block',
                                   fontSize: '0.88rem',
                                   fontWeight: 600,
                                   color: 'var(--brand-forest-900)',
@@ -456,7 +433,7 @@ export default function QuickSearch() {
                                 }}
                               >
                                 {prod.commercialName}
-                              </h4>
+                              </span>
                             </div>
                           </div>
 
@@ -485,9 +462,9 @@ export default function QuickSearch() {
                                 Nota Técnica
                               </span>
                             </div>
-                            <ArrowRight size={14} style={{ color: 'var(--text-muted)' }} />
+                            <ArrowRight size={14} style={{ color: 'var(--text-muted)' }} aria-hidden="true" />
                           </div>
-                        </div>
+                        </button>
                       );
                     })}
                   </div>
@@ -549,9 +526,9 @@ export default function QuickSearch() {
                 Ver tudo no Catálogo →
               </Link>
             </div>
-          </div>
-        </div>
-      )}
+          </>
+        )}
+      </dialog>
     </>
   );
 }

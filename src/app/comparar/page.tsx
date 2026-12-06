@@ -115,8 +115,11 @@ export default async function CompararPage({
     ],
   };
 
-  // Busca os duelos mais acessados com base nos dados do Umami Analytics (com fallback)
-  const popularPresets = await getPopularComparisonPresets();
+  // Busca os duelos mais acessados (Umami com fallback) e a contagem real de produtos publicados
+  const [popularPresets, totalProductsCount] = await Promise.all([
+    getPopularComparisonPresets(),
+    prisma.product.count({ where: { isPublished: true } }),
+  ]);
 
   return (
     <div style={{ backgroundColor: 'var(--bg-subtle)', minHeight: '100vh', paddingBottom: '80px' }}>
@@ -223,7 +226,11 @@ export default async function CompararPage({
       <div className="container" style={{ paddingTop: '24px' }}>
 
         {/* COMPONENTE INTERATIVO DO COMPARADOR COM DUELOS FREQUENTES DINÂMICOS */}
-        <ComparatorView initialProducts={formattedProducts} popularPresets={popularPresets} />
+        <ComparatorView
+          initialProducts={formattedProducts}
+          popularPresets={popularPresets}
+          totalProductsCount={totalProductsCount}
+        />
       </div>
     </div>
   );

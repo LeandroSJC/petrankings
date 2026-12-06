@@ -1,9 +1,38 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { Mail, Send, CheckCircle2, AlertCircle, Building2, ChevronRight } from 'lucide-react';
 import { useToast } from '@/components/Toast';
+
+type FieldErrors = {
+  name?: string;
+  email?: string;
+  message?: string;
+};
+
+function validateContactField(field: keyof FieldErrors, value: string): string | undefined {
+  const trimmed = value.trim();
+  if (field === 'name') {
+    if (trimmed.length < 2) {
+      return 'Informe seu nome com ao menos 2 caracteres.';
+    }
+    return undefined;
+  }
+  if (field === 'email') {
+    if (!trimmed || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmed)) {
+      return 'Informe um endereço de e-mail válido (ex.: nome@exemplo.com.br).';
+    }
+    return undefined;
+  }
+  if (field === 'message') {
+    if (trimmed.length < 10) {
+      return 'Escreva ao menos 10 caracteres na sua mensagem.';
+    }
+    return undefined;
+  }
+  return undefined;
+}
 
 export default function ContatoClient() {
   const { showToast } = useToast();
@@ -18,6 +47,12 @@ export default function ContatoClient() {
   const [submitting, setSubmitting] = useState(false);
   const [submittedSuccess, setSubmittedSuccess] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
+  const [fieldErrors, setFieldErrors] = useState<FieldErrors>({});
+  const [touchedFields, setTouchedFields] = useState<Partial<Record<keyof FieldErrors, boolean>>>({});
+
+  const nameRef = useRef<HTMLInputElement>(null);
+  const emailRef = useRef<HTMLInputElement>(null);
+  const messageRef = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => {
     // Gravar timestamp de abertura do formulário
@@ -25,25 +60,49 @@ export default function ContatoClient() {
   }, []);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
+    const { name, value } = e.target;
+    setFormData((prev) => ({ ...prev, [name]: value }));
     if (errorMessage) setErrorMessage('');
+    if (name === 'name' || name === 'email' || name === 'message') {
+      if (touchedFields[name] || fieldErrors[name]) {
+        const nextErr = validateContactField(name, value);
+        setFieldErrors((prev) => ({ ...prev, [name]: nextErr }));
+      }
+    }
+  };
+
+  const handleBlur = (field: keyof FieldErrors) => {
+    setTouchedFields((prev) => ({ ...prev, [field]: true }));
+    const nextErr = validateContactField(field, formData[field]);
+    setFieldErrors((prev) => ({ ...prev, [field]: nextErr }));
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setErrorMessage('');
 
-    // Validações básicas no cliente
-    if (formData.name.trim().length < 2) {
-      setErrorMessage('Por favor, informe seu nome com ao menos 2 caracteres.');
+    const nextErrors: FieldErrors = {
+      name: validateContactField('name', formData.name),
+      email: validateContactField('email', formData.email),
+      message: validateContactField('message', formData.message),
+    };
+
+    setTouchedFields({ name: true, email: true, message: true });
+    setFieldErrors(nextErrors);
+
+    if (nextErrors.name) {
+      setErrorMessage(nextErrors.name);
+      nameRef.current?.focus();
       return;
     }
-    if (!formData.email || !formData.email.includes('@')) {
-      setErrorMessage('Por favor, informe um endereço de e-mail válido para podermos responder.');
+    if (nextErrors.email) {
+      setErrorMessage(nextErrors.email);
+      emailRef.current?.focus();
       return;
     }
-    if (formData.message.trim().length < 10) {
-      setErrorMessage('Por favor, escreva um pouquinho mais na mensagem (ao menos 10 caracteres).');
+    if (nextErrors.message) {
+      setErrorMessage(nextErrors.message);
+      messageRef.current?.focus();
       return;
     }
 
@@ -69,6 +128,8 @@ export default function ContatoClient() {
 
       setSubmittedSuccess(true);
       showToast('Mensagem enviada com sucesso! 🐾', 'success');
+      setFieldErrors({});
+      setTouchedFields({});
       setFormData({
         name: '',
         email: '',
@@ -303,15 +364,21 @@ export default function ContatoClient() {
                   Como podemos te chamar? <span aria-hidden="true" style={{ color: '#dc2626' }}>*</span>
                 </label>
                 <input
+                  ref={nameRef}
                   type="text"
                   id="name"
                   name="name"
                   required
+                  minLength={2}
+                  autoComplete="name"
                   aria-required="true"
+                  aria-invalid={fieldErrors.name ? 'true' : 'false'}
+                  aria-describedby={fieldErrors.name ? 'name-error' : undefined}
                   maxLength={120}
                   placeholder="Ex: Ana Silva (Tutora do Thor e da Mel)"
                   value={formData.name}
                   onChange={handleChange}
+                  onBlur={() => handleBlur('name')}
                   style={{
                     width: '100%',
                     padding: '14px 18px',
@@ -324,6 +391,12 @@ export default function ContatoClient() {
                   }}
                   className="form-input"
                 />
+                {fieldErrors.name && (
+                  <p id="name-error" className="form-field-error">
+                    <AlertCircle size={15} aria-hidden="true" style={{ flexShrink: 0 }} />
+                    <span>{fieldErrors.name}</span>
+                  </p>
+                )}
               </div>
 
               {/* E-mail */}
@@ -341,15 +414,20 @@ export default function ContatoClient() {
                   Seu melhor e-mail <span aria-hidden="true" style={{ color: '#dc2626' }}>*</span>
                 </label>
                 <input
+                  ref={emailRef}
                   type="email"
                   id="email"
                   name="email"
                   required
+                  autoComplete="email"
                   aria-required="true"
+                  aria-invalid={fieldErrors.email ? 'true' : 'false'}
+                  aria-describedby={fieldErrors.email ? 'email-error' : undefined}
                   maxLength={320}
                   placeholder="Ex: ana.silva@exemplo.com.br"
                   value={formData.email}
                   onChange={handleChange}
+                  onBlur={() => handleBlur('email')}
                   style={{
                     width: '100%',
                     padding: '14px 18px',
@@ -362,6 +440,12 @@ export default function ContatoClient() {
                   }}
                   className="form-input"
                 />
+                {fieldErrors.email && (
+                  <p id="email-error" className="form-field-error">
+                    <AlertCircle size={15} aria-hidden="true" style={{ flexShrink: 0 }} />
+                    <span>{fieldErrors.email}</span>
+                  </p>
+                )}
               </div>
 
               {/* Assunto (Opcional) */}
@@ -421,16 +505,20 @@ export default function ContatoClient() {
                   </span>
                 </div>
                 <textarea
+                  ref={messageRef}
                   id="message"
                   name="message"
                   required
                   aria-required="true"
+                  aria-invalid={fieldErrors.message ? 'true' : 'false'}
+                  aria-describedby={fieldErrors.message ? 'message-error' : undefined}
                   rows={5}
                   minLength={10}
                   maxLength={5000}
                   placeholder="Conte para a gente sua sugestão, dúvida ou experiência com os produtos..."
                   value={formData.message}
                   onChange={handleChange}
+                  onBlur={() => handleBlur('message')}
                   style={{
                     width: '100%',
                     padding: '14px 18px',
@@ -444,6 +532,12 @@ export default function ContatoClient() {
                   }}
                   className="form-input"
                 />
+                {fieldErrors.message && (
+                  <p id="message-error" className="form-field-error">
+                    <AlertCircle size={15} aria-hidden="true" style={{ flexShrink: 0 }} />
+                    <span>{fieldErrors.message}</span>
+                  </p>
+                )}
               </div>
 
               {/* Botão de Envio (WCAG 2.5.5 Touch Target >= 48px) */}
