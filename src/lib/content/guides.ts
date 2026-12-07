@@ -12294,7 +12294,7 @@ export const GUIDES: GuideItem[] = [
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl:
         '/uploads/guias/racao-para-obesidade-em-caes-dieta-light-vs-coadjuvante.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'Quando o cachorro começa a perder a cintura e a ganhar peso, muitos tutores compram uma ração Light no pet shop ou simplesmente cortam a porção da ração atual pela metade. Explicamos o que separa legal e nutricionalmente uma ração Light de manutenção de uma dieta coadjuvante para obesidade (IN MAPA nº 39/2014), por que a proporção de proteína e fibras evita fome excessiva e perda muscular e como conduzir o emagrecimento com segurança.',
       relatedProductSlugs: [],
@@ -12472,6 +12472,232 @@ export const GUIDES: GuideItem[] = [
         text: 'Quer conferir as fichas técnicas oficiais em Matéria Seca (MS) de dietas coadjuvantes de obesidade e linhas Light avaliadas no PetRankings antes da sua consulta veterinária? Acesse nosso catálogo.',
         buttonText: 'Explorar Dietas Coadjuvantes',
         buttonUrl: '/coadjuvantes',
+      },
+    },
+    {
+      slug: 'purina-one-vs-golden-gatos-castrados',
+      title: 'Purina ONE vs GoldeN Gatos Castrados: O que muda na prática além do preço?',
+      subtitle:
+        'Confronto técnico em Matéria Seca (MS) entre duas das rações para gatos castrados mais buscadas do Brasil: o impacto dos 12% de umidade, teor de cinzas para os rins, transgênicos e aditivos funcionais.',
+      cluster: 'Duelo de Marcas',
+      speciesTarget: 'Gatos',
+      readingTimeMinutes: 8,
+      publishedAt: '2026-12-07',
+      updatedAt: '2026-12-07',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl: '/uploads/guias/purina-one-vs-golden-gatos-castrados.webp',
+      isFeatured: true,
+      summary:
+        'Na prateleira de supermercados e pet shops, Purina ONE Plus (Nestlé) e GoldeN Gatos (PremieRpet) protagonizam uma das dúvidas mais frequentes dos tutores de gatos castrados. Colocamos as fichas oficiais das duas marcas lado a lado na Matéria Seca (MS) para explicar por que a GoldeN atinge 90 pontos (Nível Ouro) em controle mineral e peso, enquanto a Purina ONE (75 a 80 pontos) vence em receita livre de milho, soja e transgênicos.',
+      relatedProductSlugs: [
+        'purina-one-gatos-adultos-sistema-indoor-castrados',
+        'purina-one-gatos-adultos-nutricao-proactiva-castrados',
+        'golden-gatos-castrados-sabor-salmao',
+        'golden-gatos-castrados-frango',
+      ],
+      sections: [
+        {
+          id: 'super-premium-vs-premium-especial-o-que-compartilham',
+          heading: '1. Super Premium contra Premium Especial: O que muda logo na embalagem?',
+          paragraphs: [
+            'Ao comparar pacotes para gatos castrados no pet shop ou nas lojas online, muitos tutores ficam divididos entre a Purina ONE Plus (posicionada comercialmente pela Nestlé como Super Premium) e a GoldeN Gatos Castrados (linha Premium Especial fabricada pela PremieRpet).',
+            'Antes de olhar as diferenças, vale destacar um avanço importante nas duas marcas: tanto a Purina ONE Plus quanto a nova geração da GoldeN Gatos eliminaram corantes artificiais e conservantes químicos derivados de petróleo (como BHA e BHT). Ambas protegem as gorduras do grão exclusivamente com antioxidantes naturais, como concentrado de tocoferóis (vitamina E) e extrato de alecrim.',
+            'As duas linhas também incluem taurina em nível idêntico (mínimo de 1.500 mg/kg no rótulo, aminoácido essencial para o coração e a visão felina), DL-metionina e reguladores de acidez para auxiliar no controle do pH da urina, além de minerais quelatados (mais fáceis de absorver no intestino) e fontes de ômega-3 marinho.',
+            'Quando avaliamos as fichas oficiais em profundidade no PetRankings, porém, surge uma surpresa que quebra o senso comum da prateleira: a GoldeN Gatos Castrados (tanto em Frango quanto em Salmão) soma 90 pontos (Nível Ouro), superando a Purina ONE Plus Sistema Indoor Salmão (80 pontos, Nível Prata) e a Purina ONE Plus Nutrição Proativa Frango (75 pontos, Nível Prata).',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'Por que a GoldeN pontua mais mesmo carregando o símbolo "T" de transgênicos?',
+            text: 'A Purina ONE ganha a pontuação máxima em Transparência (15/15) por ser livre de milho, soja e transgênicos, enquanto a GoldeN fica com 10/15 nesse pilar por usar milho e soja transgênicos. Na soma total, porém, a GoldeN vira o placar porque entrega teor bem mais baixo de cinzas minerais (8,89% MS contra 10,23% MS) e uma relação cálcio:fósforo mais equilibrada (1,19:1 contra 1,00:1).',
+          },
+        },
+        {
+          id: 'confronto-materia-seca-umidade-proteina-e-cinzas',
+          heading: '2. O peso dos 12% de umidade na Matéria Seca (MS): Proteína, gordura e cinzas',
+          paragraphs: [
+            'Um detalhe que quase sempre passa despercebido no verso da embalagem muda completamente a conta nutricional desse duelo: a Purina ONE Plus declara até 12,0% de umidade máxima (sobrando 88,0% de Matéria Seca útil em cada grão), enquanto a GoldeN Gatos trabalha com grãos mais secos, com 10,0% de umidade máxima (90,0% de Matéria Seca).',
+            'Feita a conversão matemática para a Matéria Seca (MS), que retira a água para comparar nutrientes reais, o teor de Proteína Bruta fica praticamente empatado no topo: 40,91% MS na Purina ONE Sistema Indoor Salmão (36,0% no rótulo), 40,56% MS na GoldeN Castrados Frango e Salmão (36,5% no rótulo) e 39,77% MS na Purina ONE Nutrição Proativa Frango (35,0% no rótulo). Todas superam com folga o piso mínimo de 26% a 30% MS do Manual ABINPET para gatos adultos.',
+            'Na gordura (Extrato Etéreo), surge uma diferença prática importante para gatos castrados que vivem em apartamento. A GoldeN trabalha com um corte mais enxuto de lipídios: 11,67% MS (10,5% no rótulo), contra 13,64% MS (12,0% no rótulo) nas duas versões da Purina ONE. Para felinos sedentários que engordam facilmente, esses dois pontos percentuais a menos de gordura ajudam a controlar as calorias diárias.',
+            'O ponto mais sensível da tabela está na Matéria Mineral (também chamada de cinzas, que soma o total de minerais presentes na ração). Como a Purina ONE declara 9,0% de cinzas em 12% de umidade, o valor real na Matéria Seca sobe para 10,23% MS, acima do limite de 9,5% MS adotado como teto enxuto na avaliação felina. Já a GoldeN declara 8,0% em 10% de umidade, ficando em 8,89% MS, além de entregar menos fósforo (0,93% MS contra 1,02% MS) e menos sódio (0,28% MS contra 0,34% a 0,40% MS).',
+          ],
+          table: {
+            caption:
+              'Confronto bromatológico em Matéria Seca (MS): Purina ONE Plus vs GoldeN Gatos Castrados',
+            headers: [
+              'Parâmetro Analisado',
+              'Purina ONE Sistema Indoor Salmão',
+              'Purina ONE Nutrição Proativa Frango',
+              'GoldeN Gatos Castrados (Frango / Salmão)',
+            ],
+            rows: [
+              [
+                'Umidade Máxima / Base Seca',
+                '12,0% (88,0% de Matéria Seca)',
+                '12,0% (88,0% de Matéria Seca)',
+                '10,0% (90,0% de Matéria Seca)',
+              ],
+              [
+                'Proteína Bruta (Mín. MS)',
+                '40,91% MS (36,0% MN)',
+                '39,77% MS (35,0% MN)',
+                '40,56% MS (36,5% MN)',
+              ],
+              [
+                'Extrato Etéreo / Gordura (Mín. MS)',
+                '13,64% MS (12,0% MN)',
+                '13,64% MS (12,0% MN)',
+                '11,67% MS (10,5% MN)',
+              ],
+              [
+                'Matéria Fibrosa (Máx. MS)',
+                '5,68% MS (5,0% MN)',
+                '5,11% MS (4,5% MN)',
+                '5,00% MS (4,5% MN)',
+              ],
+              [
+                'Matéria Mineral / Cinzas (Máx. MS)',
+                '10,23% MS (9,0% MN)',
+                '10,23% MS (9,0% MN)',
+                '8,89% MS (8,0% MN)',
+              ],
+              [
+                'Fósforo (Mín. MS)',
+                '1,02% MS (0,90% MN)',
+                '1,02% MS (0,90% MN)',
+                '0,93% MS (0,84% MN)',
+              ],
+              [
+                'Cálcio (Faixa MN) e Relação Ca:P',
+                '0,90% a 1,50% MN (1,00:1 a 1,67:1)',
+                '0,90% a 1,50% MN (1,00:1 a 1,67:1)',
+                '1,00% a 1,50% MN (1,19:1 a 1,79:1)',
+              ],
+              [
+                'Sódio (Mín. MS)',
+                '0,40% MS (0,35% MN)',
+                '0,34% MS (0,30% MN)',
+                '0,28% MS (0,25% MN)',
+              ],
+              [
+                'Transgênicos (OGM) / Conservantes',
+                'Livre de OGM / 100% Naturais',
+                'Livre de OGM / 100% Naturais',
+                'Contém OGM ("T") / 100% Naturais',
+              ],
+              [
+                'Nota Técnica PetRankings',
+                '80 pontos (Nível Prata)',
+                '75 pontos (Nível Prata)',
+                '90 pontos (Nível Ouro)',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'raio-x-ingredientes-salmao-frango-e-transgenicos',
+          heading: '3. Raio-X dos ingredientes: O que realmente sustenta a proteína de cada marca?',
+          paragraphs: [
+            'Pela Instrução Normativa nº 22/2009 do MAPA, a lista de ingredientes precisa ser impressa em ordem decrescente de peso antes do cozimento. E é exatamente nesse bloco que a Purina ONE Plus mostra seu grande trunfo frente à GoldeN tradicional.',
+            'Na Purina ONE Plus Sistema Indoor Salmão (80 pontos), a receita abre com pedaços de salmão (mínimo de 17%), seguidos de farinha de vísceras de aves, farinha de torresmo (proteína suína purificada de alta digestibilidade) e ovo em pó, conquistando nota máxima (25 de 25 pontos) nos ingredientes principais. Já na versão Nutrição Proativa Frango (75 pontos), o primeiro item é carne mecanicamente separada de frango (mínimo de 17%), que tem valor biológico menor que o corte inteiro, seguida pelas mesmas farinhas de aves e torresmo (20 de 25 pontos).',
+            'Nos carboidratos, a Purina ONE Plus dispensa completamente o milho e a soja, usando glúten de trigo, grão de cevada, trigo integral, quirera de arroz, cenoura e ervilha desidratada. Por isso, ela fica 100% livre do símbolo triangular amarelo "T" de transgênicos exigido pelo Decreto nº 4.680/2003.',
+            'A GoldeN Gatos Castrados também abre muito forte nos primeiros ingredientes, com proteínas já desidratadas: farinha de vísceras de frango em primeiro lugar e farinha de torresmo (no sabor Frango) ou farinha de salmão (no sabor Salmão) em segundo lugar, somando 25 de 25 pontos nesse pilar. Logo na sequência, porém, entra um bloco expressivo de proteínas e grãos vegetais transgênicos (glúten de milho, glúten de trigo, proteína concentrada de soja e grão de milho) antes da quirera de arroz.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'Atenção à escolha do sabor dentro da família Purina ONE Plus',
+            text: 'Embora os dois pacotes tenham aparência parecida na prateleira, a Purina ONE Plus Sistema Indoor Salmão (80 pontos) usa pedaços de salmão como primeiro ingrediente e traz 5,68% MS de fibras (com fibra de cana-de-açúcar para ajudar contra bolas de pelo). A versão Nutrição Proativa Frango (75 pontos) abre com carne mecanicamente separada de frango e aposta na adição de biomassa de microalgas (500 mg/kg de DHA) e betacaroteno.',
+          },
+        },
+        {
+          id: 'trato-urinario-dentes-e-aditivos-funcionais',
+          heading: '4. Trato urinário, controle de peso, dentes e cheiro da caixa de areia',
+          paragraphs: [
+            'No cuidado preventivo com a bexiga e os rins do gato castrado, a GoldeN Gatos Castrados leva vantagem nos números minerais. Ao manter o fósforo em 0,84% no rótulo (0,93% MS) com cálcio entre 1,00% e 1,50%, ela entrega uma relação cálcio:fósforo ideal de 1,19:1 no piso (pontuação máxima de 20/20 nesse pilar). Na Purina ONE Plus, o fósforo sobe para 0,90% (1,02% MS) e o cálcio mínimo parte de 0,90%, gerando relação mínima de 1,00:1 (faixa aceitável de tolerância, 10/20).',
+            'Nos aditivos funcionais voltados à rotina dentro de casa, a GoldeN Gatos Castrados oferece um pacote bem completo para sua faixa de preço: inclui L-carnitina (mínimo de 200 mg/kg, que ajuda o organismo a queimar gordura após a castração), hexametafosfato de sódio (sal mineral que captura o cálcio da saliva para reduzir a formação de tártaro nos dentes), extrato de Yucca (0,05%, que ameniza o odor forte das fezes na caixa de areia), biomassa de microalgas ricas em DHA e prebióticos (MOS e beta-glucanas).',
+            'A Purina ONE Plus não declara L-carnitina, hexametafosfato de sódio nem extrato de Yucca nessas duas fichas de gatos castrados, mas compensa na saúde digestiva com uma inclusão declarada alta de inulina (no mínimo 1%, fibra prebiótica que nutre as bactérias benéficas do intestino e favorece fezes mais firmes) e fibra de cana-de-açúcar na versão Indoor.',
+            'Outro ponto prático a considerar é o formato de venda e o custo por quilo: a GoldeN Gatos Castrados é encontrada facilmente em pacotes de 1 kg, 3 kg e 10,1 kg, o que reduz bastante o preço diário em casas com mais de um gato, enquanto a Purina ONE costuma ser comercializada em embalagens menores e com valor por quilo mais alto.',
+          ],
+        },
+        {
+          id: 'veredito-qual-racao-escolher-para-gato-castrado',
+          heading: '5. Veredito prático: Qual das duas vale mais para o seu gato castrado?',
+          paragraphs: [
+            'Se a sua prioridade é o melhor equilíbrio técnico geral e o melhor custo-benefício por quilo, a GoldeN Gatos Castrados (90 pontos, Nível Ouro, nos sabores Frango ou Salmão) vence o confronto. Ela entrega menos cinzas minerais (8,89% MS), menos fósforo (0,93% MS), menos gordura para controle de peso (11,67% MS), relação cálcio:fósforo ideal (1,19:1), conservação 100% natural, L-carnitina, hexametafosfato de sódio contra o tártaro e extrato de Yucca contra o odor das fezes.',
+            'A Purina ONE Plus Sistema Indoor Salmão (80 pontos, Nível Prata) faz mais sentido para tutores que fazem questão de retirar milho, soja e ingredientes transgênicos da tigela do gato (algo que a GoldeN tradicional não oferece), valorizam pedaços de salmão no topo da lista e querem alta dose de inulina (1%) junto a mais fibras para ajudar a reduzir bolas de pelo.',
+            'Caso você goste do perfil mineral enxuto da PremieRpet, mas prefira fugir dos transgênicos da GoldeN tradicional, vale conferir também a linha GoldeN Seleção Natural Gatos Castrados (que elimina transgênicos mantendo o mesmo padrão de 90 pontos) ou outras opções Super Premium Natural no ranking.',
+            'Independentemente da marca escolhida, lembre-se de fazer a troca de ração de forma gradual em 7 a 10 dias e de combinar a ração seca com fontes de água e alimentos úmidos completos para proteger os rins do seu gato.',
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: 'A GoldeN Gatos Castrados ainda usa conservantes artificiais BHA e BHT?',
+          a: 'Não. A geração atual da GoldeN Gatos Castrados (Frango e Salmão) utiliza exclusivamente antioxidantes naturais (concentrado de tocoferóis, extrato de alecrim, chá verde, menta e hortelã, no mínimo 0,05%), sem BHA, sem BHT e sem corantes artificiais.',
+        },
+        {
+          q: 'Por que a Purina ONE Plus tem cinzas mais altas na Matéria Seca se declara 9% no rótulo?',
+          a: 'Porque a Purina ONE Plus declara até 12,0% de umidade máxima no grão, deixando 88,0% de Matéria Seca. Ao dividir 9,0% por 0,88, o teor real de Matéria Mineral na base seca sobe para 10,23% MS. Na GoldeN (8,0% de cinzas em 10,0% de umidade), a conta fica em 8,89% MS, um patamar mineral mais enxuto.',
+        },
+        {
+          q: 'Qual das duas marcas ajuda mais a controlar o peso do gato castrado?',
+          a: 'A GoldeN Gatos Castrados leva vantagem para gatos com tendência a engordar: apresenta teor menor de gordura na Matéria Seca (11,67% MS contra 13,64% MS da Purina ONE Plus) e declara adição de L-carnitina (mínimo de 200 mg/kg), nutriente que auxilia no metabolismo de gorduras.',
+        },
+        {
+          q: 'Entre as versões da Purina ONE Plus para castrados, qual pontua melhor?',
+          a: 'A Purina ONE Plus Sistema Indoor Sabor Salmão alcança 80 pontos (Nível Prata), contra 75 pontos da versão Nutrição Proativa Sabor Frango. A diferença de 5 pontos ocorre porque a versão Salmão inicia a composição com pedaços de salmão (mínimo de 17%), enquanto a versão Frango abre com carne mecanicamente separada de frango.',
+        },
+      ],
+      conclusion:
+        'Embora a Purina ONE Plus ocupe a prateleira Super Premium e se destaque por ser 100% livre de milho, soja e transgênicos com boa dose de inulina e pedaços de salmão na versão Indoor (80 pontos), a GoldeN Gatos Castrados (90 pontos, Nível Ouro) vence o duelo técnico geral. Com menos cinzas minerais (8,89% MS), menos fósforo, relação cálcio:fósforo ideal, menor teor de gordura, conservação natural e adição de L-carnitina, hexametafosfato de sódio e extrato de Yucca, a GoldeN entrega mais equilíbrio bromatológico por um preço geralmente mais competitivo.',
+      references: [
+        {
+          title:
+            'Ficha Técnica Oficial: Purina ONE Plus Gatos Adultos Castrados (Sistema Indoor Salmão e Nutrição Proativa Frango)',
+          institution: 'Nestlé Brasil Ltda',
+          type: 'rotulagem',
+          url: 'https://purina.com.br/purina-one/produtos/gatos/adultos-sistema-indoor-castrados',
+          details:
+            'Níveis de garantia em 12,0% de umidade máxima (36,0% e 35,0% PB, 12,0% EE, 5,0% e 4,5% FB, 9,0% MM, Ca 0,90% a 1,50%, P 0,90%, Na 0,30% a 0,35%, Taurina 1.500 mg/kg) e composição básica sem milho, sem soja e sem transgênicos custodiados no PetRankings',
+        },
+        {
+          title: 'Ficha Técnica Oficial: GoldeN Gatos Castrados (Sabor Frango e Sabor Salmão)',
+          institution: 'Grandfood Indústria e Comércio Ltda (PremieRpet)',
+          type: 'rotulagem',
+          url: 'https://premierpet.com.br/produto/golden-gatos-castrados-sabor-salmao/',
+          details:
+            'Níveis de garantia em 10,0% de umidade máxima (36,5% PB, 10,5% EE, 4,5% FB, 8,0% MM, Ca 1,00% a 1,50%, P 0,84%, Na 0,25%, Ômega-3 0,20%, Taurina 1.500 mg/kg, L-carnitina 200 mg/kg, pH urinário 6,2 a 6,8 e 3.800 kcal/kg) e composição básica custodiados no PetRankings',
+        },
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution:
+            'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details:
+            'Conversão de níveis de garantia para Matéria Seca (MS), exigências nutricionais de felinos adultos castrados e limites de matéria mineral e relação cálcio:fósforo',
+        },
+        {
+          title: 'Instrução Normativa MAPA nº 22, de 2 de junho de 2009',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal',
+          details:
+            'Regulamento técnico de rotulagem de alimentos para animais de companhia e obrigatoriedade de listagem dos ingredientes em ordem decrescente de peso',
+        },
+        {
+          title: 'Decreto Federal nº 4.680, de 24 de abril de 2003',
+          institution: 'Presidência da República (Brasil)',
+          type: 'regulamento',
+          url: 'https://www.planalto.gov.br/ccivil_03/decreto/2003/d4680.htm',
+          details:
+            'Obrigatoriedade de identificação de alimentos com presença acima de 1% de organismos geneticamente modificados (símbolo triangular amarelo "T")',
+        },
+      ],
+      callToAction: {
+        title: 'Compare Purina ONE, GoldeN e outras marcas no Ranking de Gatos',
+        text: 'Quer ver a ficha técnica completa em Matéria Seca (MS), o extrato pilar a pilar e a custódia oficial de dezenas de rações para gatos castrados? Acesse o ranking completo.',
+        buttonText: 'Ver Ranking de Rações para Gatos',
+        buttonUrl: '/indice/gatos',
       },
     },
   ];
