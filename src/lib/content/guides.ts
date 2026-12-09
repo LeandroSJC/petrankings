@@ -12486,7 +12486,7 @@ export const GUIDES: GuideItem[] = [
       updatedAt: '2026-12-07',
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl: '/uploads/guias/purina-one-vs-golden-gatos-castrados.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'Na prateleira de supermercados e pet shops, Purina ONE Plus (Nestlé) e GoldeN Gatos (PremieRpet) protagonizam uma das dúvidas mais frequentes dos tutores de gatos castrados. Colocamos as fichas oficiais das duas marcas lado a lado na Matéria Seca (MS) para explicar por que a GoldeN atinge 90 pontos (Nível Ouro) em controle mineral e peso, enquanto a Purina ONE (75 a 80 pontos) vence em receita livre de milho, soja e transgênicos.',
       relatedProductSlugs: [
@@ -12698,6 +12698,192 @@ export const GUIDES: GuideItem[] = [
         text: 'Quer ver a ficha técnica completa em Matéria Seca (MS), o extrato pilar a pilar e a custódia oficial de dezenas de rações para gatos castrados? Acesse o ranking completo.',
         buttonText: 'Ver Ranking de Rações para Gatos',
         buttonUrl: '/indice/gatos',
+      },
+    },
+    {
+      slug: 'cachorro-comeu-racao-de-gato-faz-mal-rotina',
+      title: 'Cachorro comeu ração de gato: Faz mal dar de vez em quando ou na rotina?',
+      subtitle:
+        'Entenda por que os cães adoram o pote dos felinos, qual é a diferença real entre um episódio isolado e o hábito diário, os riscos para o pâncreas e os rins e como separar os comedouros em casa.',
+      cluster: 'Manejo & Rotina Alimentar',
+      speciesTarget: 'Cães',
+      readingTimeMinutes: 7,
+      publishedAt: '2026-12-08',
+      updatedAt: '2026-12-08',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl: '/uploads/guias/cachorro-comeu-racao-de-gato-faz-mal-rotina.webp',
+      isFeatured: true,
+      summary:
+        'Em casas com cães e gatos, basta um segundo de distração para o cachorro limpar a tigela do felino. Explicamos o que muda na fórmula das duas espécies segundo a ABINPET, a FEDIAF e o MAPA, quando o consumo ocasional não exige pânico, por que oferecer ração de gato na rotina pode causar diarreia, sobrepeso e pancreatite e como organizar os potes sem estresse.',
+      relatedProductSlugs: [],
+      sections: [
+        {
+          id: 'por-que-caes-adoram-racao-de-gato-e-episodio-isolado',
+          heading: '1. Meu cachorro atacou o pote do gato: É emergência ou posso ficar tranquilo?',
+          paragraphs: [
+            'Quem divide a casa com um cachorro e um gato já presenciou essa cena: o cão deixa a própria ração de lado e corre direto para a tigela do felino assim que surge uma brecha. O motivo é simples e biológico: como o gato é um carnívoro estrito e muito exigente com o cheiro do alimento, a ração felina leva teores maiores de proteína animal, gorduras e aromas naturais intensos.',
+            'Para o olfato do cachorro, o pote do gato funciona quase como um prato de petiscos concentrados. A primeira dúvida do tutor ao flagrar o roubo é se a ração felina é tóxica para o cão.',
+            'Se um cachorro adulto saudável comeu uma pequena porção de ração de gato uma única vez por descuido, não há motivo para pânico. Os ingredientes comuns de um alimento completo felino não são venenosos para cães. Na maioria das vezes, o animal passa bem ou apresenta apenas gases ou fezes um pouco mais moles nas 24 horas seguintes por causa da mudança súbita de gordura.',
+            'A exceção imediata vale para cães que já têm histórico de pancreatite (inflamação dolorosa do pâncreas), gastrite sensível, alergia alimentar grave ou doença renal. Nesses animais, mesmo um único exagero no pote do gato pode desencadear vômitos, dor abdominal ou diarreia forte, exigindo observação atenta e contato com o médico veterinário.',
+          ],
+          callout: {
+            type: 'atencao',
+            title: 'Um descuido isolado não intoxica, mas dar de propósito todo dia faz mal',
+            text: 'Alguns tutores misturam um punhado de ração de gato na tigela do cachorro enjoado para fazê-lo comer melhor, ou deixam o cão "limpar a sobra" do felino diariamente. Essa prática desequilibra a dieta canina e acumula calorias, gordura e minerais fora dos limites recomendados para o cachorro.',
+          },
+        },
+        {
+          id: 'diferenca-real-na-materia-seca-cao-vs-gato',
+          heading: '2. O que muda na fórmula? Comparando ração de cachorro e ração de gato na Matéria Seca',
+          paragraphs: [
+            'Pela Instrução Normativa MAPA nº 30/2009 e pelas diretrizes do Manual Pet Food Brasil (ABINPET 11ª Edição), do NRC (2006) e da FEDIAF (2025), cada ração completa é calculada sob medida para o metabolismo da espécie indicada no pacote.',
+            'Enquanto o cachorro é um onívoro facultativo (consegue aproveitar bem tanto proteínas animais quanto carboidratos cozidos e vegetais), o gato é um carnívoro obrigatório que exige muito mais proteína e nutrientes específicos que seu corpo não fabrica sozinho.',
+            'Quando comparamos os dois alimentos na Matéria Seca (MS), que retira a água do cálculo para mostrar os nutrientes reais, a diferença salta aos olhos. Para cães adultos em manutenção, o mínimo legal de Proteína Bruta é de 18% MS (com as rações comerciais ficando em geral entre 24% e 32% MS). Já para gatos adultos, o piso sobe para 25% a 26% MS, e muitas rações felinas entregam entre 34% e 44% MS.',
+            'Além da proteína mais concentrada, as rações felinas (especialmente as versões para gatos adultos não castrados ou filhotes) trazem mais gordura, maior densidade calórica por grama, vitamina A pré-formada em doses mais altas e acidificantes urinários (como DL-metionina reforçada, cloreto de amônio ou bissulfato de sódio) pensados para manter o pH da urina do gato mais ácido.',
+          ],
+          table: {
+            caption:
+              'Diferenças nutricionais típicas em Matéria Seca (MS): Ração para Cães Adultos vs Ração para Gatos Adultos (Base: Manual ABINPET 11ª Ed., FEDIAF 2025 e NRC 2006)',
+            headers: [
+              'Parâmetro em Matéria Seca (MS)',
+              'Ração Completa para Cães Adultos',
+              'Ração Completa para Gatos Adultos',
+              'Impacto no Cão se Comer na Rotina',
+            ],
+            rows: [
+              [
+                'Proteína Bruta (faixa típica MS)',
+                '24% a 32% MS (mín. legal 18%)',
+                '34% a 44% MS (mín. legal 25% a 26%)',
+                'Excesso calórico e sobrecarga em cães idosos ou com doença renal',
+              ],
+              [
+                'Extrato Etéreo / Gordura (MS)',
+                '10% a 17% MS (mín. legal 5,5%)',
+                '12% a 22% MS (mín. legal 9,0%)',
+                'Risco de fezes moles, obesidade e crises de pancreatite em cães sensíveis',
+              ],
+              [
+                'Acidificantes Urinários',
+                'Ausentes ou leves na manutenção',
+                'Frequentes (DL-metionina, sais ácidos)',
+                'Podem acidificar demais a urina do cão, favorecendo cálculos de oxalato em predispostos',
+              ],
+              [
+                'Tamanho e Densidade do Grão',
+                'Adaptado ao porte da mandíbula',
+                'Grãos bem pequenos e muito calóricos',
+                'Cão engole rápido sem mastigar e consome muitas calorias sem saciedade',
+              ],
+              [
+                'Vitamina A e Taurina',
+                'Cão converte betacaroteno e sintetiza taurina',
+                'Níveis altos obrigatórios pré-formados',
+                'Desbalanceamento gradual de micronutrientes frente às exigências caninas',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'riscos-de-dar-racao-de-gato-para-cachorro-na-rotina',
+          heading: '3. O que acontece se o cachorro comer ração de gato com frequência?',
+          paragraphs: [
+            'Quando o acesso ao comedouro do gato vira rotina, o primeiro efeito visível costuma ser o ganho de peso silencioso. Como os grãos felinos são pequenos e muito calóricos, apenas duas ou três colheres extras por dia já representam uma fatia expressiva das calorias diárias de um cão de porte pequeno (como Dachshund, Shih Tzu, Poodle ou Yorkshire).',
+            'O segundo risco clínico relevante é a irritação gastrointestinal e a pancreatite aguda. Cães com predisposição racial ou acima do peso não toleram bem picos recorrentes de gordura animal, podendo desenvolver vômitos, perda de apetite, diarreia e dor intensa na barriga.',
+            'Em cães idosos ou que já têm algum grau de comprometimento nos rins ou no fígado, o problema é ainda maior: dietas felinas carregam teores mais elevados de proteína, fósforo e sódio do que o ideal para um cão sênior ou nefropata, acelerando o desgaste desses órgãos.',
+            'Por fim, como muitas rações para gatos castrados usam acidificantes urinários para prevenir cristais felinos, a ingestão diária por cães predispostos a cálculos de oxalato de cálcio (comuns em raças pequenas como Schnauzer, Lhasa Apso e Shih Tzu) pode deixar a urina canina ácida demais.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'E o contrário: gato pode comer ração de cachorro?',
+            text: 'O inverso é muito mais grave. A ração de cachorro não contém os níveis obrigatórios de taurina, ácido araquidônico e vitamina A pré-formada que o gato não consegue fabricar no próprio corpo. Um gato que passa a comer ração de cão regularmente corre risco sério de desenvolver cegueira irreversível (degeneração da retina) e insuficiência cardíaca (cardiomiopatia dilatada).',
+          },
+        },
+        {
+          id: 'como-organizar-potes-em-casas-com-caes-e-gatos',
+          heading: '4. Como impedir o cachorro de comer a ração do gato sem briga nem estresse?',
+          paragraphs: [
+            'Dar bronca no cachorro toda vez que ele chega perto do pote do gato raramente resolve o problema, porque ele simplesmente espera você sair do cômodo. A solução que funciona de verdade está na organização inteligente do ambiente.',
+            'A estratégia mais simples e recomendada pelas diretrizes da AAFP e da ISFM é aproveitar a agilidade natural do felino: coloque o comedouro do gato em um local alto e firme (como uma bancada livre, um aparador estável ou uma prateleira de gatificação larga). Além de ficar fora do alcance do cachorro, muitos gatos se sentem muito mais tranquilos comendo no alto.',
+            'Se o seu gato é idoso ou tem dificuldade para pular, a alternativa prática é alimentar o felino em um cômodo separado usando um portão pet com passagem estreita para gatos ou uma trava simples de porta (que deixa uma fresta suficiente para o gato entrar, mas impede cães médios e grandes de passar).',
+            'Outra mudança que ajuda imediatamente é abandonar o hábito de deixar o pote do gato cheio no chão o dia todo. Servir porções medidas em horários combinados (enquanto o cachorro também come a própria ração em outro espaço) reduz o desperdício e elimina a tentação. Para casas com cães bem pequenos que passam nos mesmos vãos que o gato, existem ainda comedouros automáticos que só abrem com o microchip ou pingente na coleira do felino.',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'E se o cachorro só rejeita a própria ração porque quer a do gato?',
+            text: 'Nunca ceda misturando ração de gato na tigela do cachorro. Para aumentar o interesse pela ração canina de forma segura, tente amornar levemente o alimento com uma colher de água filtrada morna (que libera o aroma natural do grão) ou misture uma pequena porção de alimento úmido completo específico para cães.',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'Cachorro pode comer sachê úmido de gato de vez em quando como petisco?',
+          a: 'Se um cão saudável lamber uma pequena quantidade de sachê de gato por acidente, não há risco de intoxicação. Contudo, não vale a pena usar sachê felino como petisco rotineiro porque ele tem perfil mais rico em gordura, proteína e minerais voltados a felinos; hoje existem sachês e patês completos formulados especificamente para cães com ótima aceitação e equilíbrio seguro.',
+        },
+        {
+          q: 'Posso dar ração de gato para o meu cachorro filhote que está magro para ajudar a engordar?',
+          a: 'Não é recomendado. Filhotes de cães precisam de uma proporção muito específica de cálcio e fósforo (especialmente em raças médias e grandes) para formar ossos e articulações saudáveis. A ração de gato não respeita essa relação mineral canina e pode causar problemas ósseos ou diarreia no filhote; se o cão estiver abaixo do peso, converse com o veterinário para ajustar a dose ou escolher uma ração de filhote canina mais calórica.',
+        },
+        {
+          q: 'A ração de gato tem algum ingrediente que causa queda de pelo no cachorro?',
+          a: 'A ração felina não tem um ingrediente específico que "faça o pelo cair" imediatamente, mas alimentar o cachorro fora da formulação da sua espécie ao longo de semanas gera desequilíbrio nutricional e pode disparar alergias ou inflamações gastrointestinais, o que acaba refletindo em pelagem opaca, coceira e queda excessiva.',
+        },
+        {
+          q: 'Cães e gatos podem dividir o mesmo pote de água?',
+          a: 'Sim, desde que a água seja trocada todos os dias, os potes fiquem sempre limpos (cães costumam deixar mais saliva e migalhas na tigela, o que faz muitos gatos rejeitarem a água) e existam outros potes exclusivos para o gato em locais calmos e elevados, garantindo que o felino beba bastante líquido sem se intimidar com o cachorro.',
+        },
+      ],
+      conclusion:
+        'Se o seu cachorro roubou um punhado de ração do gato uma vez por descuido, não precisa entrar em desespero: o alimento felino não é tóxico para cães saudáveis, embora possa provocar gases ou fezes moles em cães sensíveis. Transformar isso em rotina, porém, aumenta o risco de ganho de peso, desconforto digestivo, pancreatite e sobrecarga renal. Colocar o pote do gato no alto, usar travas de porta ou separar os horários das refeições resolve o problema de forma definitiva e protege a saúde das duas espécies.',
+      references: [
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution:
+            'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details:
+            'Tabelas comparativas de exigências nutricionais em Matéria Seca (MS) para cães e gatos em manutenção: pisos de proteína, gordura, taurina, vitamina A e minerais',
+        },
+        {
+          title: 'FEDIAF Nutritional Guidelines for Complete and Complementary Pet Food for Cats and Dogs',
+          institution: 'European Pet Food Industry Federation (FEDIAF, 2025)',
+          type: 'literatura',
+          url: 'https://europeanpetfood.org/self-regulation/nutritional-guidelines/',
+          details:
+            'Diferenças fisiológicas entre o carnívoro estrito (felino) e o onívoro facultativo (canino) e requisitos espécie-específicos de nutrientes essenciais',
+        },
+        {
+          title: 'Nutrient Requirements of Dogs and Cats',
+          institution: 'National Research Council (NRC / National Academies Press, 2006)',
+          type: 'literatura',
+          url: 'https://nap.nationalacademies.org/catalog/10668/nutrient-requirements-of-dogs-and-cats',
+          details:
+            'Bases metabólicas das exigências proteicas, lipídicas, de vitamina A pré-formada, ácido araquidônico e taurina em cães e gatos',
+        },
+        {
+          title: 'Instrução Normativa MAPA nº 30, de 5 de agosto de 2009',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal',
+          details:
+            'Enquadramento legal de alimentos completos formulados exclusivamente para atender 100% das necessidades nutricionais da espécie de destino declarada no rótulo',
+        },
+        {
+          title: 'AAFP Consensus Statement: How to Feed a Cat (Multi-Pet Households)',
+          institution:
+            'American Association of Feline Practitioners (AAFP) / International Society of Feline Medicine (ISFM)',
+          type: 'literatura',
+          url: 'https://journals.sagepub.com/doi/10.1177/1098612X18803753',
+          details:
+            'Recomendações práticas de verticalização de comedouros, separação de espaços e manejo alimentar sem estresse em lares com cães e gatos',
+        },
+      ],
+      callToAction: {
+        title: 'Encontre uma ração bem avaliada e saborosa feita sob medida para o seu cão',
+        text: 'Se o seu cachorro está desanimado com o próprio pote, compare proteínas reais na Matéria Seca (MS) e ingredientes naturais no ranking completo de rações para cães.',
+        buttonText: 'Ver Ranking de Rações para Cães',
+        buttonUrl: '/indice/caes',
       },
     },
   ];
