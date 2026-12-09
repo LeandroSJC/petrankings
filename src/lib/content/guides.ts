@@ -12712,7 +12712,7 @@ export const GUIDES: GuideItem[] = [
       updatedAt: '2026-12-08',
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl: '/uploads/guias/cachorro-comeu-racao-de-gato-faz-mal-rotina.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'Em casas com cães e gatos, basta um segundo de distração para o cachorro limpar a tigela do felino. Explicamos o que muda na fórmula das duas espécies segundo a ABINPET, a FEDIAF e o MAPA, quando o consumo ocasional não exige pânico, por que oferecer ração de gato na rotina pode causar diarreia, sobrepeso e pancreatite e como organizar os potes sem estresse.',
       relatedProductSlugs: [],
@@ -12884,6 +12884,190 @@ export const GUIDES: GuideItem[] = [
         text: 'Se o seu cachorro está desanimado com o próprio pote, compare proteínas reais na Matéria Seca (MS) e ingredientes naturais no ranking completo de rações para cães.',
         buttonText: 'Ver Ranking de Rações para Cães',
         buttonUrl: '/indice/caes',
+      },
+    },
+    {
+      slug: 'racao-para-gatos-filhotes-quando-trocar-adulto-castrado',
+      title: 'Ração para gatos filhotes: Quando trocar para adulto ou castrado sem errar?',
+      subtitle:
+        'Entenda por que o filhote precisa de mais proteína, cálcio, fósforo e DHA até os 12 meses, o que fazer quando a castração acontece aos 5 ou 6 meses e como fazer a troca gradual sem desregular o intestino.',
+      cluster: 'Saúde & Fases de Vida',
+      speciesTarget: 'Gatos',
+      readingTimeMinutes: 7,
+      publishedAt: '2026-12-09',
+      updatedAt: '2026-12-09',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl: '/uploads/guias/racao-para-gatos-filhotes-quando-trocar-adulto-castrado.webp',
+      isFeatured: true,
+      summary:
+        'Com 6 ou 7 meses, o gatinho já parece um adulto em tamanho, e muitos tutores ficam em dúvida se chegou a hora de trocar o pacote, especialmente logo após a castração. Explicamos o que a ABINPET, a FEDIAF e o MAPA exigem na fase de crescimento, o risco de antecipar a fórmula de adulto e o roteiro seguro para a transição.',
+      relatedProductSlugs: [],
+      sections: [
+        {
+          id: 'por-que-filhote-nao-pode-comer-racao-de-adulto-cedo',
+          heading: '1. Por que o filhote de gato não pode comer ração de adulto antes da hora?',
+          paragraphs: [
+            'Quem adota um gatinho costuma se surpreender com a velocidade com que ele cresce. Aos 6 ou 7 meses de idade, o animal já tem quase o tamanho de um adulto e corre pela casa inteira, levando muitos tutores a achar que a ração de filhote já cumpriu seu papel.',
+            'Por dentro, porém, a obra ainda está longe de terminar. Durante os primeiros 12 meses de vida, o gato multiplica o peso de nascimento por 20 a 40 vezes, calcifica os ossos, troca os dentes de leite pelos definitivos, amadurece o sistema imunológico e conclui o desenvolvimento do cérebro e da visão.',
+            'Para sustentar esse ritmo acelerado, as tabelas do Manual Pet Food Brasil (ABINPET 11ª Edição), da FEDIAF (2025) e do NRC (2006) exigem uma formulação muito mais concentrada do que a de manutenção. Olhando na Matéria Seca (MS), que retira a água do cálculo para mostrar os nutrientes reais, o mínimo de Proteína Bruta sobe de 26% MS no adulto para 30% MS no filhote.',
+            'O salto nos minerais estruturais é ainda mais nítido: o piso de cálcio vai de 0,60% MS para 1,00% MS, e o de fósforo passa de 0,50% MS para 0,80% MS. Além disso, rações de crescimento costumam concentrar mais calorias por grama e incluem ômega-3 marinho (especialmente DHA), um ácido graxo ligado ao aprendizado e à formação da retina.',
+          ],
+          callout: {
+            type: 'atencao',
+            title: 'Antecipar a ração de adulto castrado pode frear o desenvolvimento',
+            text: 'Fórmulas para gatos adultos castrados são desenhadas de propósito para conter menos gordura, menos energia e menos minerais do que o filhote precisa. Oferecer esse tipo de ração para um gatinho de 3, 4 ou 5 meses pode prejudicar o ganho de massa magra e a mineralização óssea ao longo dos meses.',
+          },
+        },
+        {
+          id: 'o-que-muda-no-rotulo-filhote-vs-adulto-ms',
+          heading: '2. O que muda no rótulo? Ração de filhote vs. ração de adulto na Matéria Seca',
+          paragraphs: [
+            'Pela Instrução Normativa MAPA nº 30/2009, todo alimento completo precisa deixar clara no painel frontal a espécie e a fase de vida para a qual foi formulado. Um pacote indicado apenas para "Gatos Adultos" cumpre os pisos de manutenção, mas não tem obrigação legal de atender às exigências de crescimento.',
+            'Além dos teores nutricionais na Matéria Seca, o próprio formato físico do alimento muda. Os grãos de ração para filhotes são menores, mais finos e menos duros, facilitando a apreensão e a mastigação justamente durante a troca dentária, que costuma acontecer entre o terceiro e o sexto mês de vida.',
+            'Vale lembrar que o período de filhote também é a melhor janela para apresentar diferentes texturas. Incluir alimento úmido completo próprio para filhotes (sachês ou patês com indicação de "alimento completo para crescimento") ajuda na hidratação desde cedo e reduz a chance de o gato virar um adulto exigente que recusa comida úmida no futuro.',
+          ],
+          table: {
+            caption:
+              'Comparação de exigências mínimas e perfil típico em Matéria Seca (MS): Gato Filhote vs. Gato Adulto (Base: Manual ABINPET 11ª Ed., FEDIAF 2025 e NRC 2006)',
+            headers: [
+              'Parâmetro em Matéria Seca (MS)',
+              'Gato Filhote (Crescimento)',
+              'Gato Adulto (Manutenção)',
+              'Por que faz diferença na prática',
+            ],
+            rows: [
+              [
+                'Proteína Bruta (mínimo MS)',
+                '30,0% MS (excelência >= 38% MS)',
+                '26,0% MS (excelência >= 35% MS)',
+                'Constrói músculos, órgãos e anticorpos durante o crescimento',
+              ],
+              [
+                'Extrato Etéreo / Gordura (MS)',
+                'Mín. 9,0% MS (típico 15% a 22% MS)',
+                'Mín. 9,0% MS (castrados 9% a 14% MS)',
+                'Entrega energia concentrada para caber no estômago pequeno do filhote',
+              ],
+              [
+                'Cálcio (faixa segura MS)',
+                '1,00% a 2,00% MS',
+                '0,60% a 2,00% MS',
+                'Piso mais alto garante ossos e dentes firmes sem descalcificação',
+              ],
+              [
+                'Fósforo (faixa segura MS)',
+                '0,80% a 1,60% MS',
+                '0,50% a 1,60% MS',
+                'Trabalha junto ao cálcio na formação esquelética (Ca:P de 1,1:1 a 1,5:1)',
+              ],
+              [
+                'Ômega-3 (EPA + DHA)',
+                'Mínimo obrigatório (FEDIAF 2025)',
+                'Benéfico, sem piso rígido de crescimento',
+                'Essencial para amadurecimento neurológico, memória e visão do gatinho',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'castrei-meu-filhote-aos-5-ou-6-meses-o-que-dar',
+          heading: '3. Castrei meu filhote aos 5 ou 6 meses: Dou ração de filhote ou de gato castrado?',
+          paragraphs: [
+            'Essa é a dúvida mais frequente entre tutores de gatos no Brasil. Muitos veterinários recomendam a castração entre 5 e 6 meses de idade, o que derruba o gasto energético do animal em cerca de 20% a 30% e aumenta o apetite, mas o gatinho ainda precisa completar o crescimento até perto de 1 ano.',
+            'Se você trocar imediatamente para uma ração comum de "Adultos Castrados" aos 5 meses, pode faltar cálcio, fósforo e proteína de crescimento. Por outro lado, manter uma ração de filhote muito gordurosa no pote cheio o dia inteiro costuma provocar ganho de peso rápido na barriga.',
+            'Na prática, existem duas saídas seguras e alinhadas às diretrizes da WSAVA e da FEDIAF. A primeira é escolher uma fórmula específica para "Gatos Filhotes Castrados", já disponível no mercado brasileiro, que preserva proteína e minerais de crescimento com um teor moderado de gordura e fibras para dar saciedade.',
+            'A segunda opção é continuar com a ração de filhote tradicional até perto dos 10 a 12 meses, porém abandonando o comedouro livre: pese a dose diária na balança de cozinha, divida em 3 ou 4 pequenas refeições e palpe as costelas do gato toda semana. Se ele começar a acumular gordura mesmo com porção controlada, converse com o médico veterinário antes de adiantar a troca.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'Raças gigantes levam mais tempo para virar adultas',
+            text: 'Enquanto gatos sem raça definida (SRD) e raças pequenas ou médias concluem o crescimento por volta dos 12 meses, raças de grande porte como o Maine Coon podem continuar se desenvolvendo até os 15 a 18 meses. Nesses casos, vale confirmar com o veterinário o momento exato de encerrar a fase filhote.',
+          },
+        },
+        {
+          id: 'linha-do-tempo-e-transicao-gradual-sem-diarreia',
+          heading: '4. Quando trocar para a ração de adulto e como fazer a transição sem diarreia?',
+          paragraphs: [
+            'Para organizar a rotina sem confusão, pense na alimentação do primeiro ano em três etapas bem claras. Entre 4 e 8 semanas ocorre o desmame, passando do leite materno (ou sucedâneo próprio para gatos) para alimento úmido completo de filhotes ou grãos secos umedecidos em água morna filtrada.',
+            'Dos 2 aos 12 meses, o gato permanece em dieta completa para filhotes, com ajuste na quantidade diária (ou migração para linha de filhotes castrados) caso seja castrado antes de completar 1 ano. Ao redor dos 12 meses de idade, chega a hora de fazer a mudança definitiva para a ração de "Adultos" ou "Adultos Castrados".',
+            'O segredo para evitar fezes moles, gases ou recusa total do novo pacote é respeitar uma transição gradual de 7 a 10 dias. Nos dias 1 a 3, sirva 75% da ração de filhote misturada a 25% da nova ração de adulto; nos dias 4 a 6, divida meio a meio (50% de cada); nos dias 7 a 9, passe para 25% da antiga e 75% da nova; a partir do dia 10, ofereça 100% da fórmula adulta.',
+            'Se durante qualquer etapa as fezes ficarem muito amolecidas ou o gato separar os grãos deixando a ração nova de lado, segure a proporção atual por mais dois ou três dias antes de avançar. Gatos são sensíveis a novidades de cheiro e textura, e paciência nessa semana evita recusa alimentar.',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'Filhote e gato adulto na mesma casa: como não misturar os potes',
+            text: 'Deixar a ração calórica do filhote disponível no chão o dia todo faz o gato adulto engordar rápido, enquanto o filhote acaba beliscando a fórmula mais fraca do adulto. Sirva as refeições em horários combinados e em cômodos separados, recolhendo o que sobrar após 20 a 30 minutos.',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'A partir de quantos meses o filhote de gato pode comer ração seca sem precisar molhar?',
+          a: 'Por volta das 7 a 8 semanas de vida, a maioria dos filhotes já tem dentes de leite suficientes para mastigar grãos secos próprios para crescimento sem precisar amolecer em água. Antes disso, durante o desmame (4 a 6 semanas), umedecer levemente o grão com água morna ou oferecer patê completo para filhotes facilita a mastigação e a adaptação.',
+        },
+        {
+          q: 'Se o meu filhote de 8 meses já estiver acima do peso após a castração, posso adiantar a ração de adulto castrado?',
+          a: 'Apenas com avaliação do médico veterinário. A partir dos 8 a 10 meses, a maior parte do crescimento ósseo já ocorreu em gatos de porte médio, e o profissional pode autorizar a migração antecipada ou indicar uma linha específica de filhotes castrados com porção pesada na balança.',
+        },
+        {
+          q: 'Ração de filhote faz mal para o gato adulto saudável que divide a casa com ele?',
+          a: 'Ela não é tóxica para o gato adulto, mas traz mais gordura, mais calorias e níveis mais altos de cálcio e fósforo do que um adulto precisa. Comida na rotina por meses, tende a causar obesidade e, em gatos adultos ou idosos com tendência renal, entrega fósforo além do desejável.',
+        },
+        {
+          q: 'Preciso dar suplemento de cálcio ou vitaminas junto com a ração de filhote?',
+          a: 'Não, se o filhote come um alimento completo de boa procedência registrado para a fase de crescimento. Adicionar cálcio ou polivitamínicos por conta própria desequilibra a relação cálcio:fósforo (Ca:P) e pode prejudicar justamente a formação dos ossos e dos rins; suplementação só deve entrar com prescrição veterinária.',
+        },
+      ],
+      conclusion:
+        'Para a grande maioria dos gatos, a ração de filhote deve acompanhar todo o primeiro ano de vida até os 12 meses, garantindo proteína, cálcio, fósforo e DHA suficientes para ossos, músculos e cérebro. Se a castração acontecer antes disso, o caminho seguro é controlar a dose pesada na balança ou optar por uma fórmula de filhotes castrados, deixando a mudança definitiva para adulto para perto de 1 ano, sempre em transição gradual de 7 a 10 dias.',
+      references: [
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution:
+            'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details:
+            'Perfis nutricionais oficiais em Matéria Seca (MS) para crescimento felino vs. manutenção de adultos: proteína bruta, gordura, cálcio, fósforo e relação Ca:P',
+        },
+        {
+          title: 'FEDIAF Nutritional Guidelines for Complete and Complementary Pet Food for Cats and Dogs',
+          institution: 'European Pet Food Industry Federation (FEDIAF, 2025)',
+          type: 'literatura',
+          url: 'https://europeanpetfood.org/self-regulation/nutritional-guidelines/',
+          details:
+            'Requisitos nutricionais mínimos de crescimento felino, inclusão obrigatória de EPA + DHA e ajuste energético após a gonadectomia (castração)',
+        },
+        {
+          title: 'Nutrient Requirements of Dogs and Cats',
+          institution: 'National Research Council (NRC / National Academies Press, 2006)',
+          type: 'literatura',
+          url: 'https://nap.nationalacademies.org/catalog/10668/nutrient-requirements-of-dogs-and-cats',
+          details:
+            'Demandas energéticas, proteicas, minerais (Ca e P) e de ácidos graxos essenciais durante o crescimento pós-desmame em felinos',
+        },
+        {
+          title: 'Instrução Normativa MAPA nº 30, de 5 de agosto de 2009',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal',
+          details:
+            'Critérios obrigatórios de rotulagem e indicação de uso por espécie e fase de vida (crescimento vs. manutenção) em alimentos completos',
+        },
+        {
+          title: 'WSAVA Global Nutritional Assessment Guidelines & Selecting the Best Food for Your Pet',
+          institution: 'World Small Animal Veterinary Association (WSAVA)',
+          type: 'literatura',
+          url: 'https://wsava.org/global-guidelines/global-nutrition-guidelines/',
+          details:
+            'Avaliação de escore de condição corporal (ECC), manejo alimentar pós-castração e transição dietética segura em cães e gatos',
+        },
+      ],
+      callToAction: {
+        title: 'Compare rações para gatos filhotes e castrados no Ranking de Gatos',
+        text: 'Quer conferir proteína real em Matéria Seca (MS), relação cálcio:fósforo e ingredientes declarados nas fórmulas felinas vendidas no Brasil? Acesse o ranking completo.',
+        buttonText: 'Ver Ranking de Rações para Gatos',
+        buttonUrl: '/indice/gatos',
       },
     },
   ];
