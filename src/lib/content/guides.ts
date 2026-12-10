@@ -12898,7 +12898,7 @@ export const GUIDES: GuideItem[] = [
       updatedAt: '2026-12-09',
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl: '/uploads/guias/racao-para-gatos-filhotes-quando-trocar-adulto-castrado.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'Com 6 ou 7 meses, o gatinho já parece um adulto em tamanho, e muitos tutores ficam em dúvida se chegou a hora de trocar o pacote, especialmente logo após a castração. Explicamos o que a ABINPET, a FEDIAF e o MAPA exigem na fase de crescimento, o risco de antecipar a fórmula de adulto e o roteiro seguro para a transição.',
       relatedProductSlugs: [],
@@ -13068,6 +13068,188 @@ export const GUIDES: GuideItem[] = [
         text: 'Quer conferir proteína real em Matéria Seca (MS), relação cálcio:fósforo e ingredientes declarados nas fórmulas felinas vendidas no Brasil? Acesse o ranking completo.',
         buttonText: 'Ver Ranking de Rações para Gatos',
         buttonUrl: '/indice/gatos',
+      },
+    },
+    {
+      slug: 'racao-falsificada-ou-adulterada-caes-checar-lote-registro-mapa',
+      title: 'Ração falsificada ou adulterada para cães: Como checar o lote e o registro MAPA?',
+      subtitle:
+        'Saiba reconhecer sinais de reensaque clandestino ou pacote adulterado, como confirmar o registro do fabricante no MAPA e o lote oficial no SAC da marca e quais direitos o CDC garante ao tutor.',
+      cluster: 'Direito do Consumidor & Mercado',
+      speciesTarget: 'Cães',
+      readingTimeMinutes: 7,
+      publishedAt: '2026-12-10',
+      updatedAt: '2026-12-10',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl: '/uploads/guias/racao-falsificada-ou-adulterada-caes-checar-lote-registro-mapa.webp',
+      isFeatured: true,
+      summary:
+        'Descontos muito abaixo do mercado, soldas refeitas e grãos diferentes do habitual acendem o alerta sobre ração falsificada ou reensacada. Explicamos quais informações o Decreto nº 12.031/2024 e a IN MAPA nº 22/2009 obrigam no rótulo, como validar o lote direto no SAC da fábrica e como acionar o CDC e os órgãos de fiscalização.',
+      relatedProductSlugs: [],
+      sections: [
+        {
+          id: 'sinais-de-racao-falsificada-ou-reensacada-antes-de-abrir',
+          heading: '1. Ração falsificada ou reensacada existe no Brasil? Sinais de alerta no pacote',
+          paragraphs: [
+            'Todo tutor que busca economizar em um saco de 10 kg ou 15 kg já esbarrou em anúncios de marketplaces ou lojas desconhecidas oferecendo uma ração Super Premium por 35% ou 40% abaixo do preço habitual. Quando o pacote chega em casa, o cachorro cheira o pote e recusa, ou o grão parece mais seco, pálido ou com formato diferente do costume.',
+            'No mercado brasileiro, mais frequente do que imprimir embalagens falsas do zero é o reensaque clandestino: fraudadores reaproveitam sacos originais vazios de marcas valorizadas, preenchem com ração econômica de baixo custo e fecham novamente a boca com seladora térmica artesanal ou costura improvisada.',
+            'Outro golpe recorrente é a adulteração de validade, em que o carimbo industrial original de lote e vencimento é apagado com solvente e substituído por uma impressão borrada ou por uma etiqueta adesiva colada por cima. Antes de servir ao cão, observe três indícios imediatos: solda dupla ou queimada nas bordas do pacote, mancha ou raspagem na área da validade e cheiro forte de ranço ou de milho puro no lugar do aroma habitual da linha.',
+          ],
+          callout: {
+            type: 'atencao',
+            title: 'Variação natural de cor não é o mesmo que falsificação',
+            text: 'Rações formuladas sem corantes artificiais podem apresentar pequenas variações de tonalidade entre safras diferentes de grãos e carnes. Entretanto, o acabamento industrial do lacre, o formato do croquete e a existência do código de lote no sistema do fabricante permanecem íntegros.',
+          },
+        },
+        {
+          id: 'o-que-decreto-12031-2024-e-in-mapa-22-2009-obrigam',
+          heading: '2. O que o Decreto nº 12.031/2024 e a IN MAPA nº 22/2009 exigem no rótulo oficial?',
+          paragraphs: [
+            'No Brasil, nenhum estabelecimento pode fabricar, fracionar ou comercializar alimento para cães sem registro e fiscalização do Ministério da Agricultura e Pecuária (MAPA), conforme a Lei nº 6.198/1974 e o Decreto Federal nº 12.031/2024.',
+            'Somada a essa regra, a Instrução Normativa MAPA nº 22/2009 determina que todo pacote lacrado exiba de forma clara e indelével os dados de rastreabilidade: razão social e CNPJ do fabricante, número de registro do estabelecimento no MAPA (cadastrado no sistema SIPEAGRO), código do lote ou partida, data de fabricação, prazo de validade e canal de atendimento ao consumidor (SAC).',
+            'Adulterar validade, substituir o conteúdo do pacote, apagar o lote ou comercializar produto fraudado constitui infração sanitária grave pelo Decreto nº 12.031/2024, sujeita à apreensão cautelar do estoque, interdição do estabelecimento e multas administrativas, além de responsabilização civil e criminal.',
+          ],
+          table: {
+            caption:
+              'Checklist rápido de autenticidade antes de servir a ração ao seu cão (Base: Decreto nº 12.031/2024, IN MAPA nº 22/2009 e CDC)',
+            headers: [
+              'Ponto de Verificação',
+              'Padrão em Produto Autêntico',
+              'Sinal de Alerta / Suspeita',
+              'O que Fazer na Hora',
+            ],
+            rows: [
+              [
+                'Lacre e solda do pacote',
+                'Selagem industrial uniforme, limpa e contínua (ou zíper íntegro)',
+                'Solda dupla, plástico derretido torto, furos tampados com fita ou costura refeita',
+                'Não abra para servir; fotografe e recuse ou peça devolução imediata',
+              ],
+              [
+                'Lote, fabricação e validade',
+                'Carimbo nítido a jato de tinta ou laser direto no plástico da embalagem',
+                'Área raspada, tinta borrada com solvente ou etiqueta adesiva cobrindo o carimbo',
+                'Anote o código e valide a existência do lote no SAC oficial da fabricante',
+              ],
+              [
+                'Registro no MAPA (SIPEAGRO)',
+                'CNPJ, endereço da planta fabril e registro oficial no MAPA legíveis no verso',
+                'Ausência de CNPJ, falta de registro MAPA ou dados genéricos de "distribuidor"',
+                'Consulte o estabelecimento no cadastro público do MAPA antes de usar',
+              ],
+              [
+                'Nota fiscal e vendedor',
+                'NF-e emitida com nome exato do produto, peso e CNPJ do revendedor',
+                'Recusa de emissão de nota fiscal ou preço 35% a 40% abaixo da média sem explicação',
+                'Desconfie antes de fechar o pedido e priorize lojas oficiais ou autorizadas',
+              ],
+              [
+                'Aspecto e cheiro dos grãos',
+                'Formato uniforme do croquete, oleosidade padrão e aroma característico',
+                'Mistura de grãos de cores/formatos diferentes, excesso de farelo ou cheiro de ranço',
+                'Interrompa a oferta e guarde amostra lacrada no próprio pacote original',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'passo-a-passo-validar-lote-sac-e-registro-mapa',
+          heading: '3. Passo a passo: Como checar o lote no SAC oficial e o registro no MAPA',
+          paragraphs: [
+            'Se você desconfiou de um saco de ração, evite tirar conclusões apenas pelo olfato ou discutir primeiro com um vendedor suspeito. O caminho mais rápido e confiável leva menos de cinco minutos e gera provas oficiais a seu favor.',
+            'Comece fotografando o pacote inteiro (frente, verso, solda superior e close legível da área de lote, hora, fabricação e validade) e separe a nota fiscal eletrônica (NF-e). Em seguida, procure o telefone, e-mail ou WhatsApp do SAC diretamente no site oficial da fabricante da ração, nunca pelos dados informados em um anúncio duvidoso.',
+            'Passe ao atendente o código completo do lote, a data de fabricação, o peso e a linha exata do produto. O controle de qualidade da indústria consulta o histórico fabril na hora e confirma se aquela partida existiu, para qual fórmula foi embalada e se houve alguma mudança recente de cor ou formato do croquete.',
+            'Para checar marcas novas ou menos conhecidas, você também pode conferir o CNPJ e o número de registro do fabricante no cadastro público de estabelecimentos registrados do MAPA (SIPEAGRO), disponível no portal gov.br. Caso o cachorro já tenha comido e apresente vômito, diarreia ou apatia, suspenda a ração imediatamente e leve o animal ao médico veterinário.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'Nunca descarte a embalagem nem o restante da ração suspeita',
+            text: 'Guarde o pacote original com o código de lote legível e uma amostra dos grãos bem fechada. Sem a embalagem e a nota fiscal, fica muito mais difícil para a fabricante abrir investigação de fraude ou para o Procon e o MAPA autuarem o vendedor.',
+          },
+        },
+        {
+          id: 'direitos-pelo-cdc-e-onde-denunciar-adulteracao',
+          heading: '4. Quais são os seus direitos pelo CDC e onde denunciar produto adulterado?',
+          paragraphs: [
+            'O Código de Defesa do Consumidor (Lei nº 8.078/1990) protege o tutor com rigor nesses casos. Pelo Art. 18, § 6º, incisos II e III, produtos adulterados, falsificados, fraudados ou em desacordo com as normas regulamentares de fabricação e apresentação são considerados legalmente impróprios para o consumo.',
+            'Constatada a irregularidade, você tem direito imediato de escolher entre a devolução integral do valor pago corrigido, a troca por um pacote autêntico ou o abatimento proporcional do preço. Além disso, pelos artigos 12 e 14 do CDC, se o alimento adulterado causar intoxicação ou doença no cão, o fornecedor responde pela reparação dos danos materiais comprovados, como consultas, exames e medicamentos veterinários.',
+            'Em compras pela internet (regidas também pelo Decreto nº 7.962/2013), lembre-se de que a responsabilidade é solidária (Art. 7º, parágrafo único, e Art. 18 do CDC): tanto o lojista parceiro quanto a plataforma de marketplace que intermediou o pagamento respondem perante o consumidor e não podem lavar as mãos.',
+            'Para proteger outros tutores e retirar o lote irregular de circulação, registre o ocorrido em quatro frentes sempre que o SAC confirmar inconsistência: no atendimento do marketplace ou da loja (exigindo estorno), no Procon ou Consumidor.gov.br, na Ouvidoria do MAPA (via plataforma Fala.BR, anexando fotos do lote e da nota fiscal) e, diante de falsificação confirmada, em um Boletim de Ocorrência (Art. 66 do CDC tipifica como crime enganar o consumidor sobre qualidade e segurança do produto).',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'Como reduzir drasticamente o risco antes de passar o cartão',
+            text: 'Consulte no site da própria fabricante a lista de lojas oficiais e revendedores autorizados, desconfie de anúncios em marketplaces muito abaixo do valor praticado pelas grandes redes e prefira sempre vendedores que emitam NF-e completa com o nome exato da ração.',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'Uma diferença leve na cor ou no tamanho do croquete sempre significa que a ração é falsa?',
+          a: 'Não necessariamente. Fórmulas sem corantes artificiais variam levemente de tom conforme a safra de carnes, grãos e vegetais usados naquela semana, e a fábrica também pode atualizar o molde do grão. Por isso, o primeiro passo seguro é sempre confirmar o número do lote diretamente no SAC oficial da marca.',
+        },
+        {
+          q: 'Etiqueta adesiva colada por cima da data de validade no saco de ração é permitida?',
+          a: 'Não. Pela IN MAPA nº 22/2009, lote, fabricação e validade devem ser impressos de forma legível e indelével diretamente na embalagem pelo fabricante (ou constar em rotulagem complementar oficial para produtos importados sem ocultar o carimbo original). Adesivo cobrindo texto raspado ou alterado é sinal grave de adulteração e motivo para recusar o produto.',
+        },
+        {
+          q: 'Comprei em um marketplace e o vendedor sumiu depois da entrega: quem devolve meu dinheiro?',
+          a: 'Pelo Código de Defesa do Consumidor (responsabilidade solidária da cadeia de fornecimento), o marketplace que intermediou o anúncio e o pagamento responde junto com o lojista. Abra reclamação formal na plataforma anexando a confirmação do SAC da marca e, se não houver estorno rápido, acione o Consumidor.gov.br ou o Procon.',
+        },
+        {
+          q: 'Como saber se um pet shop físico ou loja online é revendedor autorizado da marca?',
+          a: 'A maioria das fabricantes de rações Super Premium e Premium Especial disponibiliza em seu site oficial a ferramenta "Onde Encontrar" ou confirma pelo SAC se determinado CNPJ recebe carga direta da fábrica ou de distribuidor credenciado na sua região.',
+        },
+      ],
+      conclusion:
+        'A forma mais segura de evitar ração falsificada ou adulterada começa na desconfiança de preços muito fora do padrão e termina em duas checagens objetivas: inspecionar o lacre e o carimbo original da embalagem e confirmar o lote diretamente no SAC oficial da fabricante. Diante de qualquer fraude ou irregularidade sanitária, a combinação do Decreto nº 12.031/2024 com o Art. 18 do CDC garante devolução do valor pago, responsabilização solidária de loja e marketplace e fiscalização pelo MAPA.',
+      references: [
+        {
+          title: 'Decreto Federal nº 12.031, de 24 de maio de 2024',
+          institution: 'Presidência da República / Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12031.htm',
+          details:
+            'Regulamento de inspeção e fiscalização de produtos destinados à alimentação animal: registro obrigatório de estabelecimentos, rastreabilidade de lotes e sanções contra fraude e adulteração',
+        },
+        {
+          title: 'Instrução Normativa MAPA nº 22, de 2 de junho de 2009',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal',
+          details:
+            'Regulamento de rotulagem obrigatória de alimentos para animais de companhia: identificação do fabricante, registro no MAPA, lote/partida, data de fabricação e validade indeléveis',
+        },
+        {
+          title: 'Lei Federal nº 6.198, de 26 de dezembro de 1974',
+          institution: 'Presidência da República',
+          type: 'regulamento',
+          url: 'https://www.planalto.gov.br/ccivil_03/leis/l6198.htm',
+          details:
+            'Dispõe sobre a inspeção e a fiscalização obrigatórias dos produtos destinados à alimentação animal em todo o território nacional',
+        },
+        {
+          title: 'Código de Defesa do Consumidor (Lei nº 8.078, de 11 de setembro de 1990)',
+          institution: 'Presidência da República',
+          type: 'regulamento',
+          url: 'https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm',
+          details:
+            'Art. 6º (direito à segurança e informação), Art. 12 e 14 (reparação de danos), Art. 18, § 6º, II e III (produtos adulterados ou falsificados impróprios ao consumo e responsabilidade solidária) e Art. 66',
+        },
+        {
+          title: 'Decreto Federal nº 7.962, de 15 de março de 2013',
+          institution: 'Presidência da República',
+          type: 'regulamento',
+          url: 'https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm',
+          details:
+            'Regulamentação do comércio eletrônico no Brasil: identificação clara do fornecedor, transparência na oferta e canais eficazes de atendimento ao consumidor',
+        },
+      ],
+      callToAction: {
+        title: 'Consulte fichas técnicas com custódia oficial no catálogo do PetRankings',
+        text: 'Antes de comprar, confira os níveis de garantia oficiais, a composição básica e o fabricante registrado de mais de 2.200 alimentos para cães e gatos no Brasil.',
+        buttonText: 'Explorar Catálogo Completo',
+        buttonUrl: '/catalogo',
       },
     },
   ];
