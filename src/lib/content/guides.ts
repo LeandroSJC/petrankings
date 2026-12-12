@@ -13264,7 +13264,7 @@ export const GUIDES: GuideItem[] = [
       updatedAt: '2026-12-11',
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl: '/uploads/guias/racao-de-salmao-vs-frango-para-gatos-rins-cinzas-minerais.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'Na prateleira do pet shop, o pacote de salmão costuma custar mais caro e passar a impressão de ser automaticamente mais nobre do que o de frango. Comparamos as duas proteínas na Matéria Seca (MS) segundo a ABINPET, a FEDIAF e as normas do MAPA para mostrar qual tende a ter menos cinzas minerais, menos fósforo e melhor aproveitamento para o seu gato.',
       relatedProductSlugs: [],
@@ -13432,6 +13432,181 @@ export const GUIDES: GuideItem[] = [
         text: 'Veja a conversão automática para Matéria Seca (MS), o teor exato de matéria mineral e a composição básica oficial de dezenas de rações para gatos no Brasil.',
         buttonText: 'Ver Ranking de Rações para Gatos',
         buttonUrl: '/indice/gatos',
+      },
+    },
+    {
+      slug: 'omega-3-e-omega-6-racao-para-caes-proporcao-pele-pelo',
+      title: 'Ômega-3 e ômega-6 na ração para cães: Por que a proporção muda a pele e o pelo?',
+      subtitle:
+        'Entenda como equilibrar a relação ômega-6:ômega-3 segundo a ABINPET, a FEDIAF e o NRC, por que a linhaça não substitui o óleo de peixe e como calcular a proporção no rótulo em 10 segundos.',
+      cluster: 'Nutrição & Bromatologia',
+      speciesTarget: 'Cães',
+      readingTimeMinutes: 7,
+      publishedAt: '2026-12-12',
+      updatedAt: '2026-12-12',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl: '/uploads/guias/omega-3-e-omega-6-racao-para-caes-proporcao-pele-pelo.webp',
+      isFeatured: true,
+      summary:
+        'Quase toda ração promete "pele saudável e pelos brilhantes" na capa, mas poucas mostram se o equilíbrio entre ômega-6 e ômega-3 faz sentido na prática. Explicamos o papel de cada gordura, a diferença entre linhaça (ALA) e óleo de peixe (EPA e DHA) e como conferir a conta exata no painel traseiro.',
+      relatedProductSlugs: [],
+      sections: [
+        {
+          id: 'por-que-proporcao-omega-6-omega-3-importa',
+          heading: '1. Por que não basta ter "ômega-3 e 6" na capa? O segredo está na proporção',
+          paragraphs: [
+            'Ao olhar a prateleira de rações para cães, o selo "Rico em Ômega 3 e 6 para Pele e Pelagem" aparece em praticamente todas as embalagens, das fórmulas econômicas às Super Premium. Mesmo assim, muitos tutores continuam lidando com pelo opaco, descamação (caspa seca), coceira leve ou queda intensa fora da época de troca.',
+            'O motivo está na matemática dessas duas gorduras dentro do organismo do cão. O ômega-6 (especialmente o ácido linoleico) é indispensável para manter a barreira de proteção da pele intacta, segurando a hidratação natural e evitando ressecamento. Já o ômega-3 atua como o freio anti-inflamatório natural do corpo, acalmando a pele irritada e protegendo as células.',
+            'O problema é que ômega-6 e ômega-3 competem pelas mesmas enzimas no metabolismo canino. Como a gordura de frango, o óleo de soja e o milho usados na maioria das rações já são naturalmente carregados de ômega-6, quando o fabricante não adiciona ômega-3 suficiente para contrabalançar, o organismo pende para um estado mais inflamatório.',
+          ],
+          callout: {
+            type: 'atencao',
+            title: 'Queda de pelo forte e coceira constante nem sempre se resolvem só com ração',
+            text: 'Um bom equilíbrio de ômega-3 e ômega-6 melhora visivelmente o brilho e a resistência da pelagem em 4 a 8 semanas, mas não trata causas clínicas como dermatite alérgica à picada de pulga (DAPP), sarna, fungos, alergia alimentar ou hipotireoidismo. Se a pele estiver vermelha, com feridas ou falhas de pelo, leve o cão ao médico veterinário.',
+          },
+        },
+        {
+          id: 'linhaca-ala-vs-oleo-de-peixe-epa-dha',
+          heading: '2. Semente de linhaça vs. óleo de peixe: Por que a fonte do ômega-3 muda tudo?',
+          paragraphs: [
+            'Outro detalhe que quase nunca aparece em letras grandes na frente do pacote é a origem do ômega-3. No rótulo da Composição Básica (obrigatória pela Instrução Normativa MAPA nº 22/2009), existem dois caminhos bem diferentes usados pela indústria.',
+            'O primeiro é a fonte vegetal, geralmente semente ou óleo de linhaça, que fornece um tipo de ômega-3 chamado ALA (ácido alfa-linolênico). Segundo o NRC (2006) e as diretrizes da FEDIAF (2025), o organismo do cachorro tem uma capacidade muito limitada de converter o ALA vegetal nas formas realmente ativas contra a inflamação da pele, conhecidas como EPA e DHA (a taxa de conversão costuma ficar abaixo de 10%).',
+            'O segundo caminho são as fontes marinhas diretas, como óleo de peixe refinado, óleo de salmão ou óleo de microalgas (Schizochytrium), que entregam EPA e DHA prontos para uso imediato. Quando uma fórmula lista apenas linhaça, ela até cumpre a declaração de "ômega-3" nos Níveis de Garantia, mas entrega um efeito anti-inflamatório bem mais modesto do que uma fórmula enriquecida com óleo de peixe ou microalgas.',
+          ],
+          table: {
+            caption:
+              'Comparação técnica das fontes de ácidos graxos essenciais na ração para cães (Base: Manual ABINPET 11ª Ed., FEDIAF 2025 e NRC 2006)',
+            headers: [
+              'Ácido Graxo / Fonte',
+              'Onde Aparece no Rótulo',
+              'Função Principal no Cão',
+              'Aproveitamento na Prática',
+            ],
+            rows: [
+              [
+                'Ômega-6 (Ácido Linoleico)',
+                'Gordura de frango, óleo de aves, óleo de soja ou girassol',
+                'Integridade da barreira cutânea, hidratação da pele e brilho',
+                'Abundante na maioria das rações (mín. 1,1% a 1,3% MS; fácil sobrar)',
+              ],
+              [
+                'Ômega-3 Vegetal (ALA)',
+                'Semente de linhaça integral ou óleo de linhaça',
+                'Apoio leve à pelagem e complemento lipídico geral',
+                'Conversão muito baixa em EPA/DHA ativos no organismo canino',
+              ],
+              [
+                'Ômega-3 Marinho (EPA e DHA)',
+                'Óleo de peixe refinado, óleo de salmão ou óleo de microalgas',
+                'Ação anti-inflamatória real na pele, articulações, cérebro e visão',
+                'Pronto para absorção imediata; destaque em fórmulas Super Premium',
+              ],
+              [
+                'Relação Ômega-6 : Ômega-3',
+                'Divisão entre os valores garantidos (na mesma unidade)',
+                'Equilíbrio entre proteção de barreira e controle de inflamação',
+                'Faixa funcional clássica: 5:1 a 10:1 (excesso acima de 15:1 desequilibra)',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'como-calcular-proporcao-no-rotulo-em-10-segundos',
+          heading: '3. Como calcular a proporção Ômega-6 : Ômega-3 no verso do pacote em 10 segundos',
+          paragraphs: [
+            'Muitos tutores tentam checar o painel de Níveis de Garantia e travam logo na unidade de medida, porque as marcas costumam misturar gramas por quilo (g/kg), miligramas por quilo (mg/kg) e porcentagem (%). A regra de conversão é simples: 1% equivale a 10 g/kg, e 1 g/kg equivale a 1.000 mg/kg.',
+            'Veja um exemplo real típico de ração para cães adultos: o rótulo declara Ômega-6 (mín.) de 25 g/kg e Ômega-3 (mín.) de 3.000 mg/kg. Transformando o ômega-3 para gramas por quilo, 3.000 mg/kg vira 3 g/kg. Agora basta dividir 25 por 3: o resultado é 8,3, ou seja, uma proporção de 8,3:1 (dentro da faixa equilibrada de 5:1 a 10:1).',
+            'Agora compare com um pacote que declara Ômega-6 de 28 g/kg e Ômega-3 de apenas 1.000 mg/kg (1 g/kg). A conta dá 28:1, muito distante do equilíbrio ideal. Em rações de melhor padrão nutricional, além de a relação ficar perto de 5:1 a 10:1, o fabricante costuma declarar explicitamente "EPA + DHA" nos Níveis de Garantia.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'Ômega-3 oxida rápido: por que a vitamina E e o fechamento do saco importam',
+            text: 'Os ácidos graxos EPA e DHA são muito sensíveis ao oxigênio, à luz e ao calor. Sem antioxidantes adequados (como tocoferóis e vitamina E reforçada) e sem manter a embalagem bem fechada na própria bolsa original, o ômega-3 rancifica antes do fim do pacote, perde o efeito na pele e pode irritar o estômago do cão.',
+          },
+        },
+        {
+          id: 'suplementar-capsula-de-omega-3-por-conta-propria',
+          heading: '4. Vale a pena pingar óleo de peixe ou dar cápsula de ômega-3 por cima da ração?',
+          paragraphs: [
+            'Se o seu cachorro já come uma ração completa bem formulada, com óleo de peixe na composição e relação ômega-6:ômega-3 entre 5:1 e 10:1, normalmente não há necessidade de adicionar óleo extra no comedouro de um cão adulto saudável.',
+            'Colocar óleo por conta própria sem calcular a dose traz dois riscos práticos. Primeiro, gordura pura soma muitas calorias rapidamente e pode disparar fezes moles, ganho de peso ou até crises de pancreatite em cães sensíveis. Segundo, altas doses de EPA e DHA sem acompanhamento aumentam a demanda por vitamina E e podem interferir na coagulação sanguínea.',
+            'A suplementação direcionada de ômega-3 costuma ser muito bem-vinda em quadros específicos, como dermatite atópica, osteoartrite em cães idosos ou suporte cardíaco e renal, mas sempre com dose calculada em miligramas de EPA + DHA por quilo de peso pelo médico veterinário.',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'Três checagens rápidas para escolher uma ração forte em pele e pelo',
+            text: 'Procure na Composição Básica a presença explícita de "óleo de peixe refinado", "óleo de salmão" ou "óleo de microalgas", confira se a divisão Ômega-6 por Ômega-3 fica entre 5:1 e 10:1 e prefira pacotes conservados com antioxidantes naturais (tocoferóis) em tamanho que o cão consuma em até 45 dias após aberto.',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'Quanto tempo demora para o pelo do cachorro melhorar depois de trocar para uma ração rica em ômega-3?',
+          a: 'Como o ciclo de renovação das células da pele e do folículo piloso leva semanas, os primeiros sinais de menos ressecamento e mais brilho costumam aparecer entre 4 e 8 semanas de uso contínuo da nova dieta.',
+        },
+        {
+          q: 'Posso dar cápsula de ômega-3 de farmácia humana para o meu cachorro?',
+          a: 'Não dê por conta própria. Além de a concentração de EPA e DHA variar muito entre marcas humanas, algumas cápsulas trazem aromatizantes, óleo de alho ou adoçantes inadequados para cães, e o excesso de gordura pode causar diarreia ou pancreatite. Peça sempre a dose exata e um produto seguro ao médico veterinário.',
+        },
+        {
+          q: 'Se o rótulo da ração não mostra ômega-3 nem ômega-6 nos Níveis de Garantia, significa que não tem nada?',
+          a: 'Não necessariamente. Pela IN MAPA nº 22/2009, a gordura total (Extrato Etéreo) já inclui ácidos graxos ômega-6 presentes naturalmente na gordura de aves e óleos vegetais. Contudo, a ausência de garantia declarada de ômega-3 (e de óleo de peixe na composição) costuma indicar que a fórmula não foi reforçada com EPA e DHA.',
+        },
+        {
+          q: 'Azeite de oliva ou óleo de coco substitui o ômega-3 de peixe para melhorar a pele do cão?',
+          a: 'Não. O azeite de oliva é rico em ômega-9 e o óleo de coco é composto basicamente por gorduras saturadas; nenhum dos dois fornece EPA e DHA. Para o efeito anti-inflamatório na pele e brilho com equilíbrio lipídico, as fontes eficazes são o óleo de peixe refinado, o óleo de salmão e o óleo de microalgas.',
+        },
+      ],
+      conclusion:
+        'Para transformar a saúde da pele e o brilho da pelagem do seu cão, o segredo não está no selo genérico da capa, mas em dois fatores objetivos no verso do pacote: a presença de fontes diretas de EPA e DHA (como óleo de peixe ou microalgas, muito mais eficazes do que a linhaça isolada) e uma proporção Ômega-6 : Ômega-3 equilibrada entre 5:1 e 10:1. Fazer essa conta em 10 segundos e armazenar o pacote bem vedado contra oxidação garante o benefício real no comedouro.',
+      references: [
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution:
+            'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details:
+            'Exigências de ácidos graxos essenciais (ácido linoleico ômega-6 e ômega-3) em Matéria Seca (MS) e equilíbrio lipídico para cães em manutenção e crescimento',
+        },
+        {
+          title: 'FEDIAF Nutritional Guidelines for Complete and Complementary Pet Food for Cats and Dogs',
+          institution: 'European Pet Food Industry Federation (FEDIAF, 2025)',
+          type: 'literatura',
+          url: 'https://europeanpetfood.org/self-regulation/nutritional-guidelines/',
+          details:
+            'Requisitos de ácido linoleico, conversão limitada de ALA vegetal em EPA/DHA em cães e necessidade de vitamina E proporcional aos ácidos graxos poli-insaturados',
+        },
+        {
+          title: 'Nutrient Requirements of Dogs and Cats',
+          institution: 'National Research Council (NRC / National Academies Press, 2006)',
+          type: 'literatura',
+          url: 'https://nap.nationalacademies.org/catalog/10668/nutrient-requirements-of-dogs-and-cats',
+          details:
+            'Metabolismo competitivo das séries ômega-6 e ômega-3, proporções funcionais para pele e resposta inflamatória e limites seguros de EPA + DHA em cães',
+        },
+        {
+          title: 'Instrução Normativa MAPA nº 22, de 2 de junho de 2009',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal',
+          details:
+            'Regras de declaração de Níveis de Garantia (unidades g/kg, mg/kg e %) e obrigatoriedade de discriminar fontes lipídicas na Composição Básica',
+        },
+        {
+          title: 'WALTHAM Pocket Book of Essential Nutrition for Cats and Dogs',
+          institution: 'Waltham Petcare Science Institute (WALTHAM)',
+          type: 'literatura',
+          url: 'https://www.waltham.com/',
+          details:
+            'Papel dos ácidos graxos essenciais na barreira epidérmica, qualidade da pelagem e estabilidade oxidativa de lipídios em alimentos secos',
+        },
+      ],
+      callToAction: {
+        title: 'Compare ômega-3 e fontes de gordura no Ranking de Rações para Cães',
+        text: 'Confira o teor real de Extrato Etéreo em Matéria Seca (MS), o nível garantido de ômega-3 e os ingredientes oficiais de centenas de rações para cães no Brasil.',
+        buttonText: 'Ver Ranking de Rações para Cães',
+        buttonUrl: '/indice/caes',
       },
     },
   ];
