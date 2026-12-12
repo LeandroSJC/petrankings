@@ -13082,7 +13082,7 @@ export const GUIDES: GuideItem[] = [
       updatedAt: '2026-12-10',
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl: '/uploads/guias/racao-falsificada-ou-adulterada-caes-checar-lote-registro-mapa.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'Descontos muito abaixo do mercado, soldas refeitas e grãos diferentes do habitual acendem o alerta sobre ração falsificada ou reensacada. Explicamos quais informações o Decreto nº 12.031/2024 e a IN MAPA nº 22/2009 obrigam no rótulo, como validar o lote direto no SAC da fábrica e como acionar o CDC e os órgãos de fiscalização.',
       relatedProductSlugs: [],
@@ -13250,6 +13250,188 @@ export const GUIDES: GuideItem[] = [
         text: 'Antes de comprar, confira os níveis de garantia oficiais, a composição básica e o fabricante registrado de mais de 2.200 alimentos para cães e gatos no Brasil.',
         buttonText: 'Explorar Catálogo Completo',
         buttonUrl: '/catalogo',
+      },
+    },
+    {
+      slug: 'racao-de-salmao-vs-frango-para-gatos-rins-cinzas-minerais',
+      title: 'Ração de salmão vs frango para gatos: Qual pesa menos nos rins e tem menos cinzas?',
+      subtitle:
+        'Entenda por que farinhas de peixe com espinhas podem elevar cinzas e fósforo, quando o salmão realmente entrega EPA e DHA e como ler o verso do pacote para não pagar por frango com aroma de peixe.',
+      cluster: 'Ingredientes & Rótulos',
+      speciesTarget: 'Gatos',
+      readingTimeMinutes: 7,
+      publishedAt: '2026-12-11',
+      updatedAt: '2026-12-11',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl: '/uploads/guias/racao-de-salmao-vs-frango-para-gatos-rins-cinzas-minerais.webp',
+      isFeatured: true,
+      summary:
+        'Na prateleira do pet shop, o pacote de salmão costuma custar mais caro e passar a impressão de ser automaticamente mais nobre do que o de frango. Comparamos as duas proteínas na Matéria Seca (MS) segundo a ABINPET, a FEDIAF e as normas do MAPA para mostrar qual tende a ter menos cinzas minerais, menos fósforo e melhor aproveitamento para o seu gato.',
+      relatedProductSlugs: [],
+      sections: [
+        {
+          id: 'salmao-e-sempre-mais-nobre-que-frango-no-rotulo',
+          heading: '1. O mito da prateleira: Salmão é sempre superior ao frango na ração de gatos?',
+          paragraphs: [
+            'Diante de dois pacotes da mesma marca, um de frango e outro de salmão, muitos tutores escolhem o de salmão por achar que peixe é automaticamente uma proteína mais limpa, mais saudável e melhor para a pelagem. Na prática, porém, a qualidade nutricional não depende apenas do animal estampado na frente do saco.',
+            'O primeiro detalhe que surpreende quem vira a embalagem é a diferença de rótulo regulamentada pelas Instruções Normativas MAPA nº 22/2009 e nº 39/2014. Como a lista de Composição Básica segue ordem decrescente de peso antes do cozimento, várias rações vendidas como "Sabor Salmão" trazem farinha de vísceras de aves (frango) no topo da fórmula e apenas uma fração pequena de farinha de salmão, óleo de peixe ou aroma mais adiante.',
+            'Mesmo quando o salmão realmente aparece entre os primeiros ingredientes, entra em cena um ponto técnico crucial para a saúde dos gatos: a quantidade de osso ou espinha que acompanhou aquela carne na hora de virar farinha, medida no rótulo pela linha "Matéria Mineral" (também chamada de cinzas).',
+          ],
+          callout: {
+            type: 'atencao',
+            title: 'Gato com alergia a frango precisa ler a lista inteira, não só a capa',
+            text: 'Se o médico veterinário suspeitou de sensibilidade à proteína de frango, comprar um pacote de salmão apenas pelo nome na frente pode falhar. Muitas fórmulas de salmão no mercado continuam usando farinha de vísceras de aves, gordura de frango ou hidrolisado de fígado de aves na composição.',
+          },
+        },
+        {
+          id: 'cinzas-minerais-fosforo-e-rins-peixe-vs-aves',
+          heading: '2. Cinzas minerais e fósforo: Por que a farinha de peixe exige atenção redobrada com os rins?',
+          paragraphs: [
+            'A Matéria Mineral (cinzas) indica o total de minerais presentes na ração, como cálcio, fósforo e magnésio. Em termos simples para o dia a dia, cinzas mais baixas costumam sinalizar cortes cárneos mais limpos e com menos osso moído, poupando o trabalho de filtragem dos rins do felino ao longo dos anos.',
+            'Pelos parâmetros do Manual Pet Food Brasil (ABINPET 11ª Edição) e da FEDIAF (2025) convertidos para Matéria Seca (MS), que retira a água da conta para comparar alimentos de forma justa, o patamar nobre de cinzas (Low Ash) para gatos adultos secos fica em até 8,0% MS, com teto seguro até 9,5% MS. Já o fósforo deve atender ao mínimo de 0,50% MS e respeitar um equilíbrio seguro com o cálcio (relação Ca:P ideal entre 1,1:1 e 1,6:1).',
+            'É exatamente nesse ponto que surge a diferença entre as matérias-primas. A farinha de vísceras de aves de baixo teor de cinzas (Low Ash), padronizada pelas normas brasileiras de ingredientes (como a IN MAPA nº 34/2008 e a IN MAPA nº 110/2020), passa por separação rigorosa de ossos e entrega proteína altamente digestível com cinzas e fósforo mais fáceis de manter baixos.',
+            'Já a farinha de peixe ou de salmão feita a partir das aparas da indústria de filetagem (carcaças, cabeças e espinhas) carrega naturalmente mais cálcio, fósforo e magnésio. Quando a fabricante não equilibra a fórmula com carnes desossadas ou controle mineral fino, o pacote de salmão acaba saindo com cinzas mais altas do que a versão de frango da mesma linha.',
+          ],
+          table: {
+            caption:
+              'Comparação técnica de perfil típico: Fórmula de Salmão vs. Fórmula de Frango Low Ash para Gatos Adultos (Base: Manual ABINPET 11ª Ed., FEDIAF 2025 e IN MAPA nº 22/2009)',
+            headers: [
+              'Critério no Rótulo',
+              'Base Salmão / Peixe',
+              'Base Frango (Vísceras Low Ash)',
+              'O que observar na prática',
+            ],
+            rows: [
+              [
+                'Matéria Mineral (Cinzas em MS)',
+                'Tende a ser mais alta se usar carcaça/espinha',
+                'Mais fácil de manter no padrão Low Ash (<= 8,0% MS)',
+                'Cinzas baixas indicam menos osso/espinha e menor carga mineral',
+              ],
+              [
+                'Fósforo e Magnésio',
+                'Exigem checagem (podem subir em farinhas integrais)',
+                'Controle mais previsível para gatos adultos e idosos',
+                'Para gatos castrados ou +7 anos, prefira fósforo moderado',
+              ],
+              [
+                'Ômega-3 Marinho (EPA e DHA)',
+                'Naturalmente mais rico quando leva carne/óleo de salmão',
+                'Precisa de adição extra de óleo de peixe ou microalgas',
+                'EPA e DHA prontos beneficiam pele, brilho do pelo e articulações',
+              ],
+              [
+                'Digestibilidade da Proteína',
+                'Alta em filé ou farinha nobre; cai se houver muita espinha',
+                'Muito alta e estável em farinha de vísceras Low Ash',
+                'Proteína bem digerida gera fezes menores, firmes e com menos odor',
+              ],
+              [
+                'Palatabilidade (Aceitação)',
+                'Aroma marinho costuma atrair gatos exigentes',
+                'Alta aceitação geral e bom custo por dia no pote',
+                'Vale checar se o cheiro vem de salmão real ou só de aromatizante',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'quando-salmao-vale-a-pena-omega-3-epa-dha',
+          heading: '3. Quando a ração de salmão realmente compensa para o seu gato?',
+          paragraphs: [
+            'Saber que a farinha de peixe pode trazer mais cinzas não significa que o salmão seja um vilão. Quando uma marca utiliza salmão fresco sem espinhas ou farinha de salmão de baixa cinza com controle mineral bem ajustado, o ingrediente oferece vantagens reais que o frango sozinho não entrega.',
+            'O principal ganho está nos ácidos graxos ômega-3 de cadeia longa, chamados EPA e DHA. Diferente de alguns mamíferos, os gatos quase não conseguem converter o ômega-3 vegetal (como o da linhaça) em EPA e DHA ativos. Receber esses lipídios diretamente de fontes marinhas ajuda a manter a barreira da pele íntegra, reduz a descamação seca e deixa a pelagem mais macia e brilhante.',
+            'Além disso, o salmão bem formulado funciona como ótima opção para gatos com paladar seletivo que enjoam da ração de frango tradicional ou para tutores que buscam uma proteína alternativa sob orientação veterinária. A regra de ouro é simples: se o pacote de salmão mantiver a Matéria Mineral sob controle (perto de 7% a 8% na Matéria Natural, o que dá cerca de 7,7% a 8,8% MS) e fósforo moderado, você leva o benefício do ômega-3 sem sobrecarregar os rins.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'Gato pode comer ração de frango com óleo de salmão e ter os dois benefícios?',
+            text: 'Sim. Muitas fórmulas de frango Super Premium combinam farinha de vísceras Low Ash (baixas cinzas e ótima digestibilidade) com óleo de peixe refinado ou óleo de salmão. Assim, o gato recebe EPA e DHA de origem marinha mantendo o perfil mineral enxuto do frango.',
+          },
+        },
+        {
+          id: 'como-escolher-no-painel-traseiro-em-3-passos',
+          heading: '4. Como decidir entre salmão e frango olhando o verso do pacote em 30 segundos',
+          paragraphs: [
+            'Em vez de escolher apenas pela cor da embalagem ou pelo preço mais alto, faça três checagens rápidas no painel traseiro antes de colocar o pacote no carrinho.',
+            'Primeiro, olhe os três primeiros ingredientes da Composição Básica: confirme se há carne de salmão ou farinha de salmão no topo (caso você realmente queira peixe como base) ou se o primeiro item é farinha de vísceras de aves com o salmão aparecendo apenas no fim da lista. Em segundo lugar, compare a linha "Matéria Mineral (máx.)" entre as duas versões da marca: entre dois pacotes parecidos, o que declara menor teto de cinzas tende a ter carne mais limpa e menos osso ou espinha.',
+            'Terceiro, verifique o Fósforo (mín.) e a presença de Óleo de Peixe ou Óleo de Salmão nos ingredientes. Para gatos adultos saudáveis e castrados, alternar ou escolher a versão com menos cinzas e fósforo moderado protege o trato urinário e os rins a longo prazo; já para gatos com doença renal diagnosticada, nenhuma ração comum de salmão ou frango substitui a dieta coadjuvante prescrita pelo médico veterinário.',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'Trocar de frango para salmão na mesma marca também pede adaptação?',
+            text: 'Sim. Mesmo mantendo o fabricante, mudar a proteína principal e o teor de gordura altera a digestão do felino. Faça a troca gradual em 7 dias misturando a ração nova aos poucos para evitar fezes moles ou recusa repentina.',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'Ração de salmão sempre dá pedra nos rins ou problema urinário em gatos?',
+          a: 'Não. O risco urinário e renal não vem do salmão em si, mas do excesso de minerais (cinzas, fósforo e magnésio) e da baixa ingestão de água. Se a ração de salmão tiver matéria mineral controlada, fósforo moderado e o gato beber bastante água (ou consumir sachês úmidos), ela pode ser usada com segurança em gatos saudáveis.',
+        },
+        {
+          q: 'Por que a ração de salmão deixa o cocô do gato com cheiro mais forte em alguns casos?',
+          a: 'Compostos nitrogenados e óleos marinhos presentes nas farinhas de peixe tendem a gerar um odor fecal naturalmente mais pronunciado do que fórmulas à base de frango, especialmente se o produto tiver digestibilidade intermediária ou poucos prebióticos e extrato de Yucca.',
+        },
+        {
+          q: 'Posso ficar alternando entre ração de frango e ração de salmão toda semana para o gato não enjoar?',
+          a: 'Trocas bruscas toda semana costumam desregular a flora intestinal do gato e provocar diarreia ou vômitos. Se quiser variar sabores com segurança, prefira variar o sabor dos sachês úmidos completos dentro da rotina de alimentação mista, mantendo uma ração seca principal estável por mais tempo.',
+        },
+        {
+          q: 'Como saber na hora se a Matéria Mineral de um pacote de ração seca está baixa ou alta?',
+          a: 'Para uma ração seca com cerca de 10% de umidade, valores de Matéria Mineral (máx.) até 7,2% no rótulo equivalem a até 8,0% na Matéria Seca (padrão Low Ash nobre). Valores entre 7,3% e 8,5% no rótulo ainda ficam na faixa segura (até 9,5% MS), enquanto números acima de 9,0% no rótulo já indicam carga mineral mais pesada.',
+        },
+      ],
+      conclusion:
+        'Entre ração de salmão e ração de frango para gatos, não existe um vencedor automático pelo nome na capa. Fórmulas de frango com farinha de vísceras Low Ash costumam entregar menos cinzas minerais e controle de fósforo mais enxuto para os rins, enquanto boas fórmulas de salmão se destacam pelo aporte direto de EPA e DHA para a pele e pela alta aceitação. Virar o pacote para conferir a posição real do peixe na composição, o teto de matéria mineral e o nível de fósforo garante a escolha mais segura para o seu felino.',
+      references: [
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution:
+            'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details:
+            'Parâmetros nutricionais em Matéria Seca (MS) para gatos adultos: proteína bruta, matéria mineral (cinzas), cálcio, fósforo, relação Ca:P e ácidos graxos ômega-3',
+        },
+        {
+          title: 'FEDIAF Nutritional Guidelines for Complete and Complementary Pet Food for Cats and Dogs',
+          institution: 'European Pet Food Industry Federation (FEDIAF, 2025)',
+          type: 'literatura',
+          url: 'https://europeanpetfood.org/self-regulation/nutritional-guidelines/',
+          details:
+            'Limites minerais seguros para manutenção felina, biodisponibilidade proteica e metabolismo limitado de ácidos graxos ômega-3 vegetais em gatos',
+        },
+        {
+          title: 'Nutrient Requirements of Dogs and Cats',
+          institution: 'National Research Council (NRC / National Academies Press, 2006)',
+          type: 'literatura',
+          url: 'https://nap.nationalacademies.org/catalog/10668/nutrient-requirements-of-dogs-and-cats',
+          details:
+            'Digestibilidade de farinhas proteicas de origem animal (aves vs. peixes), teores de cinzas e exigências lipídicas de EPA e DHA em felinos',
+        },
+        {
+          title: 'Instrução Normativa MAPA nº 22, de 2 de junho de 2009 (e alterações pela IN nº 39/2014)',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal',
+          details:
+            'Ordem decrescente obrigatória de ingredientes na Composição Básica e regras para declarações de sabor ("Sabor Salmão" vs. ingrediente principal)',
+        },
+        {
+          title: 'Instrução Normativa MAPA nº 110, de 24 de novembro de 2020 (e IN nº 34/2008)',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal',
+          details:
+            'Classificação oficial de matérias-primas de origem animal na alimentação pet: definição técnica de farinha de vísceras de aves e farinhas de peixes',
+        },
+      ],
+      callToAction: {
+        title: 'Compare cinzas minerais e fósforo das rações de salmão e frango no Ranking de Gatos',
+        text: 'Veja a conversão automática para Matéria Seca (MS), o teor exato de matéria mineral e a composição básica oficial de dezenas de rações para gatos no Brasil.',
+        buttonText: 'Ver Ranking de Rações para Gatos',
+        buttonUrl: '/indice/gatos',
       },
     },
   ];
