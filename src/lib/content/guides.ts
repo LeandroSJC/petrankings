@@ -13737,7 +13737,7 @@ export const GUIDES: GuideItem[] = [
       updatedAt: '2026-12-12',
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl: '/uploads/guias/omega-3-e-omega-6-racao-para-caes-proporcao-pele-pelo.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'Quase toda ração promete "pele saudável e pelos brilhantes" na capa, mas poucas mostram se o equilíbrio entre ômega-6 e ômega-3 faz sentido na prática. Explicamos o papel de cada gordura, a diferença entre linhaça (ALA) e óleo de peixe (EPA e DHA) e como conferir a conta exata no painel traseiro.',
       relatedProductSlugs: [],
@@ -13898,6 +13898,239 @@ export const GUIDES: GuideItem[] = [
         text: 'Confira o teor real de Extrato Etéreo em Matéria Seca (MS), o nível garantido de ômega-3 e os ingredientes oficiais de centenas de rações para cães no Brasil.',
         buttonText: 'Ver Ranking de Rações para Cães',
         buttonUrl: '/indice/caes',
+      },
+    },
+    {
+      slug: 'whiskas-vs-golden-gatos-castrados',
+      title: 'Whiskas vs GoldeN Gatos Castrados: O que muda na prática além do preço?',
+      subtitle:
+        'Confronto técnico em Matéria Seca (MS) entre as duas linhas para gatos castrados mais buscadas do Brasil: o impacto dos 12% de umidade, cinzas para os rins, relação cálcio:fósforo e ingredientes reais.',
+      cluster: 'Duelo de Marcas',
+      speciesTarget: 'Gatos',
+      readingTimeMinutes: 8,
+      publishedAt: '2026-12-17',
+      updatedAt: '2026-12-17',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl: '/uploads/guias/whiskas-vs-golden-gatos-castrados.webp',
+      isFeatured: true,
+      summary:
+        'No supermercado ou no pet shop, o pacote roxo da Whiskas e o pacote preto da GoldeN disputam o carrinho de quem tem gato castrado. Colocamos as fichas oficiais das duas marcas lado a lado na Matéria Seca (MS) para explicar o abismo técnico entre a GoldeN Gatos Castrados (90 pontos, Nível Ouro) e a Whiskas Gatos Castrados (40 a 47 pontos, Sob Observação).',
+      relatedProductSlugs: [
+        'racao-whiskas-peixe-gatos-adultos-castrados',
+        'racao-whiskas-carne-gatos-adultos-castrados',
+        'golden-gatos-castrados-sabor-peixe',
+        'golden-gatos-castrados-frango',
+      ],
+      sections: [
+        {
+          id: 'supermercado-vs-premium-especial-o-que-separa-as-notas',
+          heading: '1. Pacote de supermercado contra Premium Especial: Por que a distância passa de 40 pontos?',
+          paragraphs: [
+            'Quem entra no supermercado ou pesquisa preços online para gatos castrados quase sempre compara duas marcas muito conhecidas: Whiskas (fabricada pela Mars Brasil) e GoldeN Gatos (linha Premium Especial da Grandfood / PremieRpet). Como a diferença de preço por quilo às vezes parece pequena em promoções, surge a dúvida se o conteúdo do pacote também é parecido.',
+            'Quando colocamos as fichas oficiais lado a lado na avaliação técnica do PetRankings, o resultado mostra dois patamares nutricionais bem distantes. A GoldeN Gatos Castrados (tanto em Sabor Peixe quanto em Frango) alcança 90 pontos (Nível Ouro), enquanto a Whiskas Gatos Adultos Castrados registra 47 pontos na versão Peixe e 40 pontos na versão Carne (faixa Sob Observação).',
+            'O primeiro ponto em comum entre as duas marcas está nos transgênicos: ambas utilizam milho e derivados de soja geneticamente modificados e carregam o triângulo amarelo com a letra "T" previsto no Decreto Federal nº 4.680/2003. Fora isso, quase todos os indicadores críticos para a saúde urinária e renal do gato castrado pendem com folga para a GoldeN.',
+            'Essa vantagem de 43 a 50 pontos nasce de quatro fatores objetivos do rótulo: relação cálcio:fósforo equilibrada, cinzas minerais mais baixas na Matéria Seca, maior aporte proteico e ausência de conservante sintético BHT na composição oficial.',
+          ],
+          callout: {
+            type: 'atencao',
+            title: 'O ponto mais sensível da Whiskas Castrados: relação cálcio:fósforo invertida no piso',
+            text: 'As fichas oficiais de Whiskas Peixe e Whiskas Carne para gatos castrados declaram cálcio mínimo de 0,60% e fósforo mínimo de 0,80%. No piso declarado, há menos cálcio do que fósforo (relação de 0,75:1), abaixo do mínimo seguro de 1,0:1 da ABINPET e da FEDIAF, o que zera a pontuação da marca no pilar de balanço mineral (0 de 20 pontos).',
+          },
+        },
+        {
+          id: 'confronto-materia-seca-umidade-cinzas-e-sodio',
+          heading: '2. O efeito dos 12% de umidade na Matéria Seca (MS): Proteína, gordura, cinzas e sódio',
+          paragraphs: [
+            'Para comparar as duas marcas sem distorção, precisamos retirar a água declarada no rótulo e converter os valores para Matéria Seca (MS). A Whiskas Gatos Castrados trabalha com até 12,0% de umidade máxima (sobrando 88,0% de base seca útil em cada grão), enquanto a GoldeN Gatos Castrados declara 10,0% de umidade máxima (90,0% de base seca).',
+            'Na Proteína Bruta (nutriente que preserva a musculatura magra do gato castrado, que é um carnívoro estrito), a GoldeN entrega 40,56% MS (36,5% no rótulo), mais de quatro pontos percentuais acima dos 36,36% MS (32,0% no rótulo) da Whiskas. Ambas ficam acima do piso mínimo de 26,0% MS da 11ª Edição do Manual ABINPET, mas a GoldeN opera no patamar alto da categoria.',
+            'Na gordura (Extrato Etéreo, que fornece energia e ácidos graxos essenciais), a Whiskas declara 8,0% no rótulo (9,09% MS), encostada no piso geral de manutenção felina (9,0% MS). A GoldeN trabalha em 10,5% no rótulo (11,67% MS), corte ainda moderado para ajudar no controle de peso após a castração, mas com folga segura para pele e pelagem.',
+            'O alerta principal para gatos castrados aparece na Matéria Mineral (cinzas, que soma todos os minerais e resíduos ósseos presentes no grão) e no sódio. Como a Whiskas declara 8,5% de cinzas em 12,0% de umidade, o valor real na Matéria Seca sobe para 9,66% MS, ultrapassando o teto enxuto de 9,5% MS para felinos, somado a 0,34% MS de sódio. A GoldeN fica em 8,89% MS de cinzas (8,0% no rótulo) e 0,28% MS de sódio, oferecendo um perfil mineral mais leve para a bexiga e os rins.',
+          ],
+          table: {
+            caption:
+              'Confronto bromatológico em Matéria Seca (MS): Whiskas vs GoldeN Gatos Castrados',
+            headers: [
+              'Parâmetro Analisado',
+              'Whiskas Castrados (Peixe / Carne)',
+              'GoldeN Gatos Castrados (Peixe / Frango)',
+              'Referência ABINPET (Gato Adulto)',
+            ],
+            rows: [
+              [
+                'Umidade Máxima / Base Seca',
+                '12,0% (88,0% MS)',
+                '10,0% (90,0% MS)',
+                'Até 12,0% (alimento seco)',
+              ],
+              [
+                'Proteína Bruta (Mín. MS)',
+                '36,36% MS (32,0% MN)',
+                '40,56% MS (36,5% MN)',
+                'Mínimo 26,00% MS',
+              ],
+              [
+                'Extrato Etéreo / Gordura (Mín. MS)',
+                '9,09% MS (8,0% MN)',
+                '11,67% MS (10,5% MN)',
+                'Mínimo 9,00% MS',
+              ],
+              [
+                'Matéria Fibrosa (Máx. MS)',
+                '5,11% MS (4,5% MN)',
+                '5,00% MS (4,5% MN)',
+                'Controle de peso e bolas de pelo',
+              ],
+              [
+                'Matéria Mineral / Cinzas (Máx. MS)',
+                '9,66% MS (8,5% MN)',
+                '8,89% MS (8,0% MN)',
+                'Teto enxuto recomendado: 9,5% MS',
+              ],
+              [
+                'Fósforo (Mín. MS)',
+                '0,91% MS (0,80% MN)',
+                '0,93% MS (0,84% MN)',
+                'Mínimo 0,50% MS',
+              ],
+              [
+                'Cálcio (Faixa MN) e Relação Ca:P',
+                '0,60% a 1,50% (0,75:1 a 1,88:1)',
+                '1,00% a 1,50% (1,19:1 a 1,79:1)',
+                'Ideal: 1,1:1 a 1,6:1 (piso >= 1,0:1)',
+              ],
+              [
+                'Sódio (Mín. MS)',
+                '0,34% MS (0,30% MN)',
+                '0,28% MS (0,25% MN)',
+                'Mínimo 0,20% MS',
+              ],
+              [
+                'Ômega-3 (Mín. MS)',
+                'Não declarado no rótulo',
+                '0,22% MS (0,20% MN)',
+                'Fonte funcional anti-inflamatória',
+              ],
+              [
+                'Conservante declarado na ficha',
+                'BHT (antioxidante sintético)',
+                '100% Naturais (tocoferóis e alecrim)',
+                'IN MAPA nº 110/2020',
+              ],
+              [
+                'Nota Técnica PetRankings',
+                '47 pts (Peixe) / 40 pts (Carne)',
+                '90 pontos (Nível Ouro)',
+                'Escala de 0 a 100 pontos',
+              ],
+            ],
+          },
+        },
+        {
+          id: 'raio-x-ingredientes-farinhas-ossos-e-bht',
+          heading: '3. Raio-X dos ingredientes: Farinha com ossos e BHT contra proteínas purificadas e tocoferóis',
+          paragraphs: [
+            'Pela Instrução Normativa MAPA nº 22/2009, os ingredientes precisam aparecer em ordem decrescente de peso antes do cozimento. Ler o topo e o rodapé da Composição Básica mostra com clareza o porquê da diferença de qualidade entre as duas marcas.',
+            'A GoldeN Gatos Castrados gabarita o pilar de ingredientes principais (25 de 25 pontos): abre com farinha de vísceras de frango em 1º lugar e traz em 2º lugar farinha de tilápia (na versão Peixe) ou farinha de torresmo (proteína suína purificada de alta absorção, na versão Frango). Logo depois entram proteínas e grãos vegetais (glúten de milho, glúten de trigo, proteína concentrada de soja, grão de milho e quirera de arroz).',
+            'Na Whiskas Gatos Castrados, a qualidade varia conforme o sabor, mas ambas carregam maior fração óssea e fracionamento de milho no topo. A versão Peixe (47 pontos) abre com farinha de vísceras e ossos de aves, óleo de peixe e farinha de carne e ossos de bovinos; já a versão Carne (40 pontos) coloca farinha de carne e ossos de bovinos logo em 1º lugar, ingrediente mais barato e rico em resíduos ósseos que explica as cinzas elevadas (9,66% MS). Ambas ainda usam gordura de ruminantes (sebo bovino) e farelo de soja.',
+            'A diferença final aparece no rodapé da lista, na parte de conservação. As fichas oficiais da Whiskas Peixe e Carne para castrados encerram com "B.H.T. (Hidróxido de Tolueno Butilado)", um antioxidante sintético derivado de petróleo. Já a geração atual da GoldeN Gatos Castrados conserva a gordura exclusivamente com antioxidantes naturais (concentrado de tocoferóis, extrato de alecrim, chá verde, menta e hortelã, no mínimo 0,05%), sem BHA nem BHT.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'Atenção à escolha do sabor dentro da própria Whiskas',
+            text: 'Entre as duas versões clássicas avaliadas da Whiskas para gatos castrados, a de Peixe (47 pontos) fica 7 pontos acima da de Carne (40 pontos) porque traz farinha de vísceras de aves e óleo de peixe antes da farinha de carne e ossos bovina. Ainda assim, ambas mantêm cinzas em 9,66% MS, relação Ca:P de 0,75:1 no piso e conservante BHT.',
+          },
+        },
+        {
+          id: 'trato-urinario-peso-dentes-e-aditivos-funcionais',
+          heading: '4. Trato urinário, controle de peso, dentes e cheiro da caixa de areia',
+          paragraphs: [
+            'Depois da castração, o gato gasta menos calorias e tende a urinar menos vezes ao dia, exigindo apoio funcional na ração. É justamente nesse pacote de aditivos que a GoldeN Gatos Castrados entrega muito mais recursos na rotina doméstica.',
+            'Para o controle do pH urinário e saúde da bexiga, a GoldeN combina DL-metionina, cloreto de amônio e sulfato de amônio (acidificantes que ajudam a manter a urina em faixa menos favorável à formação de cristais de estruvita), além do equilíbrio estável entre cálcio e fósforo (1,19:1 a 1,79:1). A Whiskas declara taurina e metionina, mas sem o mesmo pacote completo de controle mineral.',
+            'No controle de peso e bem-estar dentro de casa, a GoldeN inclui L-carnitina (nutriente que auxilia o organismo a usar gordura como fonte de energia), hexametafosfato de sódio (sal mineral que captura o cálcio da saliva para reduzir o tártaro nos dentes), extrato de yucca (0,05%, que ameniza o odor das fezes na caixa de areia), biomassa de microalgas Schizochytrium sp. (fonte marinha pura de ômega-3 DHA), parede celular de levedura (prebiótico) e minerais quelatados (ferro, manganês e zinco ligados a aminoácidos para melhor absorção).',
+            'A Whiskas Peixe e Carne Castrados declara prebiótico mananoligossacarídeo (MOS, mínimo de 0,05%), mas não declara L-carnitina, hexametafosfato de sódio, extrato de yucca nem minerais quelatados (utiliza sais minerais inorgânicos tradicionais como óxido de zinco e selenito de sódio).',
+          ],
+        },
+        {
+          id: 'veredito-pratico-qual-compensa-no-dia-a-dia',
+          heading: '5. Veredito prático: Qual compensa mais no bolso e na saúde do seu gato castrado?',
+          paragraphs: [
+            'Do ponto de vista nutricional e preventivo, a GoldeN Gatos Castrados (90 pontos, Nível Ouro, em Peixe ou Frango) vence o confronto em praticamente todos os critérios relevantes: entrega mais proteína real (40,56% MS), cinzas mais baixas (8,89% MS), relação cálcio:fósforo ideal (1,19:1), menos sódio, conservação 100% natural sem BHT, além de L-carnitina, hexametafosfato de sódio, extrato de yucca, microalgas ricas em DHA e minerais quelatados.',
+            'No bolso, a diferença real costuma ser ainda menor do que parece no supermercado. A Whiskas geralmente é vendida em embalagens pequenas (900 g ou 2,7 kg) cujo preço por quilo muitas vezes encosta ou até supera o preço por quilo da GoldeN em pacotes de 3 kg ou 10,1 kg, especialmente quando se considera a maior densidade proteica da GoldeN.',
+            'A Whiskas Gatos Castrados (40 a 47 pontos, Sob Observação) só costuma ser considerada em situações emergenciais de acesso imediato no mercado de bairro. Sempre que houver escolha disponível no orçamento, migrar para a GoldeN Gatos Castrados representa um salto expressivo de segurança mineral e qualidade de ingredientes.',
+            'Caso decida trocar da Whiskas para a GoldeN, faça a transição de forma gradual ao longo de 7 a 10 dias, misturando quantidades crescentes da ração nova, e associe fontes de água fresca e alimentos úmidos completos para proteger os rins do seu gato.',
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: 'Por que a Whiskas Gatos Castrados tira entre 40 e 47 pontos enquanto a GoldeN tira 90?',
+          a: 'A diferença vem de quatro fatores medidos diretamente nos rótulos oficiais: a Whiskas declara cálcio mínimo menor que o fósforo mínimo (relação de 0,75:1 no piso, zerando o pilar Ca:P), atinge 9,66% de cinzas na Matéria Seca (acima do teto enxuto de 9,5% MS para felinos), usa farinha de carne e ossos e traz BHT na composição. Já a GoldeN mantém relação Ca:P ideal (1,19:1), cinzas em 8,89% MS, duas proteínas animais nobres no topo e conservação 100% natural.',
+        },
+        {
+          q: 'A Whiskas Gatos Castrados dá problema renal ou pedras nos rins?',
+          a: 'Nenhuma ração completa sozinha garante que o gato terá ou não doença renal, pois a hidratação diária e a genética pesam muito. Porém, fórmulas com cinzas acima de 9,5% MS, sódio mais alto e relação cálcio:fósforo desbalanceada no piso oferecem margem de segurança mineral bem menor do que alimentos mais equilibrados como a GoldeN Gatos Castrados.',
+        },
+        {
+          q: 'A Whiskas Gatos Castrados ainda usa corantes artificiais e BHT?',
+          a: 'As fichas oficiais avaliadas de Whiskas Peixe e Carne Gatos Adultos Castrados não listam corantes artificiais na Composição Básica, mas ambas ainda declaram o conservante sintético "B.H.T. (Hidróxido de Tolueno Butilado)" no fim da lista de ingredientes. A GoldeN Gatos Castrados usa apenas antioxidantes naturais (tocoferóis, alecrim, chá verde, menta e hortelã).',
+        },
+        {
+          q: 'Entre os sabores da GoldeN Gatos Castrados, Peixe e Frango têm a mesma nota?',
+          a: 'Sim. Tanto a GoldeN Gatos Castrados Sabor Peixe (que combina farinha de vísceras de frango e farinha de tilápia) quanto a versão Frango (farinha de vísceras de frango e farinha de torresmo) alcançam 90 pontos (Nível Ouro), compartilhando os mesmos níveis de garantia, antioxidantes naturais e pacote completo de aditivos funcionais.',
+        },
+      ],
+      conclusion:
+        'Embora Whiskas e GoldeN disputem a atenção do mesmo tutor que busca bom preço para gatos castrados, os números da Matéria Seca e a lista de ingredientes colocam as duas marcas em categorias muito diferentes. A GoldeN Gatos Castrados (90 pontos, Nível Ouro) vence com folga em proteína, cinzas mais baixas, equilíbrio de cálcio e fósforo, conservação 100% natural sem BHT e pacote completo de aditivos urinários, dentais e de controle de peso, muitas vezes por um custo por quilo próximo ou até menor em embalagens maiores.',
+      references: [
+        {
+          title:
+            'Ficha Técnica Oficial: Whiskas Gatos Adultos Castrados (Sabor Peixe e Sabor Carne)',
+          institution: 'Mars Brasil Alimentos Ltda',
+          type: 'rotulagem',
+          url: 'https://www.whiskas.com.br/products/seca/racao-whiskas-peixe-gatos-adultos-castrados',
+          details:
+            'Níveis de garantia em 12,0% de umidade máxima (32,0% PB, 8,0% EE, 4,5% FB, 8,5% MM, Ca 0,60% a 1,50%, P 0,80%, Na 0,30%) e composição básica com B.H.T., farinha de carne e ossos e MOS (0,05%) custodiados no PetRankings',
+        },
+        {
+          title:
+            'Ficha Técnica Oficial: GoldeN Gatos Castrados (Sabor Peixe e Sabor Frango)',
+          institution: 'Grandfood Indústria e Comércio Ltda. (PremieRpet)',
+          type: 'rotulagem',
+          url: 'https://premierpet.com.br/produto/golden-gatos-castrados-sabor-peixe/',
+          details:
+            'Níveis de garantia em 10,0% de umidade máxima (36,5% PB, 10,5% EE, 4,5% FB, 8,0% MM, Ca 1,00% a 1,50%, P 0,84%, Na 0,25%, Ômega-3 0,20%) e composição com antioxidantes naturais, L-carnitina, hexametafosfato de sódio, yucca e microalgas custodiados no PetRankings',
+        },
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution:
+            'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details:
+            'Conversão para Matéria Seca (MS), exigências nutricionais mínimas para gatos adultos, relação cálcio:fósforo e tetos seguros de matéria mineral',
+        },
+        {
+          title: 'Instrução Normativa MAPA nº 22, de 2 de junho de 2009',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal',
+          details:
+            'Regulamento técnico de rotulagem de alimentos para animais de companhia e obrigatoriedade de listagem dos ingredientes em ordem decrescente de peso',
+        },
+        {
+          title: 'Decreto Federal nº 4.680, de 24 de abril de 2003',
+          institution: 'Presidência da República (Brasil)',
+          type: 'regulamento',
+          url: 'https://www.planalto.gov.br/ccivil_03/decreto/2003/d4680.htm',
+          details:
+            'Regulamentação do direito à informação e obrigatoriedade do símbolo triangular amarelo "T" para alimentos com mais de 1% de organismos geneticamente modificados (OGM)',
+        },
+      ],
+      callToAction: {
+        title: 'Compare Whiskas, GoldeN e dezenas de marcas no Ranking de Gatos',
+        text: 'Veja a ficha técnica completa em Matéria Seca (MS), o extrato pilar a pilar e a custódia oficial de centenas de rações para gatos castrados no Brasil.',
+        buttonText: 'Ver Ranking de Rações para Gatos',
+        buttonUrl: '/indice/gatos',
       },
     },
   ];
