@@ -4086,8 +4086,7 @@ export function parseProductFromHtml(
   }
 
 
-  const hasBhaBht = /\bBHA\b|\bBHT\b|\bB\.H\.T\.\b/i.test(compText);
-  const antioxidantType: 'NATURAL' | 'SINTETICO' = hasBhaBht ? 'SINTETICO' : 'NATURAL';
+  const antioxidantType: 'NATURAL' | 'SINTETICO' = detectAntioxidantType(compText);
 
 
   return {
@@ -4119,4 +4118,22 @@ export function parseProductFromHtml(
     gmoIngredients,
     antioxidantType,
   };
+}
+
+export const SYNTHETIC_ANTIOXIDANT_REGEX =
+  /(?<![a-zA-Z0-9])B\.?\s*H\.?\s*[AT](?![a-zA-Z0-9])|butil[-\s]*hidroxi?[-\s]*(?:tolueno|anisol)|hidr[oó]xido\s+de\s+tolueno\s+butilado|propil\s*galato|galato\s+de\s+propila|etoxiquin|ethoxyquin|(?<![a-zA-Z0-9])T\.?\s*B\.?\s*H\.?\s*Q(?![a-zA-Z0-9])|terc[-\s]*butil[-\s]*hidroquinona|\bINS\s*32[014]\b/i;
+
+export function hasSyntheticAntioxidant(text: string): boolean {
+  if (!text) return false;
+  // Remove expressões negativas ("sem BHA/BHT", "livre de BHT e BHA", "não contém BHT")
+  // para evitar falsos positivos em textos promocionais que eventualmente vazem para o bloco.
+  const sanitized = text.replace(
+    /\b(?:sem|livre\s+de|isent[oa]s?\s+de|zero|n[aã]o\s+cont[eé]m)\s+[^.;\n]{0,80}/gi,
+    ' '
+  );
+  return SYNTHETIC_ANTIOXIDANT_REGEX.test(sanitized);
+}
+
+export function detectAntioxidantType(compText: string): 'NATURAL' | 'SINTETICO' {
+  return hasSyntheticAntioxidant(compText) ? 'SINTETICO' : 'NATURAL';
 }

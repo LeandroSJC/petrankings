@@ -1,7 +1,7 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import prisma from '../src/lib/prisma';
-import { parseProductFromHtml } from '../src/lib/html-product-parser';
+import { parseProductFromHtml, hasSyntheticAntioxidant } from '../src/lib/html-product-parser';
 import { calcularScoreAnaliseRotulo } from '../src/lib/audit-engine';
 import { FaseVida } from '../src/lib/audit-engine/types';
 
@@ -60,8 +60,6 @@ async function main() {
     const sodio = parsed ? parsed.sodioMinPct : p.sodiumMinPct;
     const omega = parsed ? parsed.omega3MinPct : p.omega3MinPct;
     const gmo = parsed ? parsed.containsGmo : p.containsGmo;
-    const antioxidant = parsed ? parsed.antioxidantType : p.antioxidantType;
-
     let ingredients: string[] = [];
     if (parsed && Array.isArray(parsed.topIngredients) && parsed.topIngredients.length > 0) {
       ingredients = parsed.topIngredients;
@@ -78,6 +76,12 @@ async function main() {
           : [];
       }
     }
+
+    const antioxidant = parsed
+      ? parsed.antioxidantType
+      : p.antioxidantType === 'NATURAL' && hasSyntheticAntioxidant(ingredients.join(' '))
+        ? 'SINTETICO'
+        : p.antioxidantType;
 
     const isFilhote = p.lifeStage === 'CRESCIMENTO_INICIAL' || p.lifeStage === 'CRESCIMENTO_FINAL' || p.lifeStage === 'FILHOTE';
     const auditFase: FaseVida = (isFilhote ? 'CRESCIMENTO_INICIAL' : p.lifeStage) as FaseVida;

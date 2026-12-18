@@ -13914,7 +13914,7 @@ export const GUIDES: GuideItem[] = [
       coverImageUrl: '/uploads/guias/whiskas-vs-golden-gatos-castrados.webp',
       isFeatured: true,
       summary:
-        'No supermercado ou no pet shop, o pacote roxo da Whiskas e o pacote preto da GoldeN disputam o carrinho de quem tem gato castrado. Colocamos as fichas oficiais das duas marcas lado a lado na Matéria Seca (MS) para explicar o abismo técnico entre a GoldeN Gatos Castrados (90 pontos, Nível Ouro) e a Whiskas Gatos Castrados (40 a 47 pontos, Sob Observação).',
+        'No supermercado ou no pet shop, o pacote roxo da Whiskas e o pacote preto da GoldeN disputam o carrinho de quem tem gato castrado. Colocamos as fichas oficiais das duas marcas lado a lado na Matéria Seca (MS) para explicar o abismo técnico entre a GoldeN Gatos Castrados (90 pontos, Nível Ouro) e a Whiskas Gatos Castrados (35 a 42 pontos, Sob Observação).',
       relatedProductSlugs: [
         'racao-whiskas-peixe-gatos-adultos-castrados',
         'racao-whiskas-carne-gatos-adultos-castrados',
@@ -13927,9 +13927,9 @@ export const GUIDES: GuideItem[] = [
           heading: '1. Pacote de supermercado contra Premium Especial: Por que a distância passa de 40 pontos?',
           paragraphs: [
             'Quem entra no supermercado ou pesquisa preços online para gatos castrados quase sempre compara duas marcas muito conhecidas: Whiskas (fabricada pela Mars Brasil) e GoldeN Gatos (linha Premium Especial da Grandfood / PremieRpet). Como a diferença de preço por quilo às vezes parece pequena em promoções, surge a dúvida se o conteúdo do pacote também é parecido.',
-            'Quando colocamos as fichas oficiais lado a lado na avaliação técnica do PetRankings, o resultado mostra dois patamares nutricionais bem distantes. A GoldeN Gatos Castrados (tanto em Sabor Peixe quanto em Frango) alcança 90 pontos (Nível Ouro), enquanto a Whiskas Gatos Adultos Castrados registra 47 pontos na versão Peixe e 40 pontos na versão Carne (faixa Sob Observação).',
+            'Quando colocamos as fichas oficiais lado a lado na avaliação técnica do PetRankings, o resultado mostra dois patamares nutricionais bem distantes. A GoldeN Gatos Castrados (tanto em Sabor Peixe quanto em Frango) alcança 90 pontos (Nível Ouro), enquanto a Whiskas Gatos Adultos Castrados registra 42 pontos na versão Peixe e 35 pontos na versão Carne (faixa Sob Observação).',
             'O primeiro ponto em comum entre as duas marcas está nos transgênicos: ambas utilizam milho e derivados de soja geneticamente modificados e carregam o triângulo amarelo com a letra "T" previsto no Decreto Federal nº 4.680/2003. Fora isso, quase todos os indicadores críticos para a saúde urinária e renal do gato castrado pendem com folga para a GoldeN.',
-            'Essa vantagem de 43 a 50 pontos nasce de quatro fatores objetivos do rótulo: relação cálcio:fósforo equilibrada, cinzas minerais mais baixas na Matéria Seca, maior aporte proteico e ausência de conservante sintético BHT na composição oficial.',
+            'Essa vantagem de 48 a 55 pontos nasce de quatro fatores objetivos do rótulo: relação cálcio:fósforo equilibrada, cinzas minerais mais baixas na Matéria Seca, maior aporte proteico e ausência de conservante sintético BHT na composição oficial.',
           ],
           callout: {
             type: 'atencao',
@@ -14018,7 +14018,7 @@ export const GUIDES: GuideItem[] = [
               ],
               [
                 'Nota Técnica PetRankings',
-                '47 pts (Peixe) / 40 pts (Carne)',
+                '42 pts (Peixe) / 35 pts (Carne)',
                 '90 pontos (Nível Ouro)',
                 'Escala de 0 a 100 pontos',
               ],
@@ -14031,13 +14031,13 @@ export const GUIDES: GuideItem[] = [
           paragraphs: [
             'Pela Instrução Normativa MAPA nº 22/2009, os ingredientes precisam aparecer em ordem decrescente de peso antes do cozimento. Ler o topo e o rodapé da Composição Básica mostra com clareza o porquê da diferença de qualidade entre as duas marcas.',
             'A GoldeN Gatos Castrados gabarita o pilar de ingredientes principais (25 de 25 pontos): abre com farinha de vísceras de frango em 1º lugar e traz em 2º lugar farinha de tilápia (na versão Peixe) ou farinha de torresmo (proteína suína purificada de alta absorção, na versão Frango). Logo depois entram proteínas e grãos vegetais (glúten de milho, glúten de trigo, proteína concentrada de soja, grão de milho e quirera de arroz).',
-            'Na Whiskas Gatos Castrados, a qualidade varia conforme o sabor, mas ambas carregam maior fração óssea e fracionamento de milho no topo. A versão Peixe (47 pontos) abre com farinha de vísceras e ossos de aves, óleo de peixe e farinha de carne e ossos de bovinos; já a versão Carne (40 pontos) coloca farinha de carne e ossos de bovinos logo em 1º lugar, ingrediente mais barato e rico em resíduos ósseos que explica as cinzas elevadas (9,66% MS). Ambas ainda usam gordura de ruminantes (sebo bovino) e farelo de soja.',
+            'Na Whiskas Gatos Castrados, a qualidade varia conforme o sabor, mas ambas carregam maior fração óssea e fracionamento de milho no topo. A versão Peixe (42 pontos) abre com farinha de vísceras e ossos de aves, óleo de peixe e farinha de carne e ossos de bovinos; já a versão Carne (35 pontos) coloca farinha de carne e ossos de bovinos logo em 1º lugar, ingrediente mais barato e rico em resíduos ósseos que explica as cinzas elevadas (9,66% MS). Ambas ainda usam gordura de ruminantes (sebo bovino) e farelo de soja.',
             'A diferença final aparece no rodapé da lista, na parte de conservação. As fichas oficiais da Whiskas Peixe e Carne para castrados encerram com "B.H.T. (Hidróxido de Tolueno Butilado)", um antioxidante sintético derivado de petróleo. Já a geração atual da GoldeN Gatos Castrados conserva a gordura exclusivamente com antioxidantes naturais (concentrado de tocoferóis, extrato de alecrim, chá verde, menta e hortelã, no mínimo 0,05%), sem BHA nem BHT.',
           ],
           callout: {
             type: 'norma',
             title: 'Atenção à escolha do sabor dentro da própria Whiskas',
-            text: 'Entre as duas versões clássicas avaliadas da Whiskas para gatos castrados, a de Peixe (47 pontos) fica 7 pontos acima da de Carne (40 pontos) porque traz farinha de vísceras de aves e óleo de peixe antes da farinha de carne e ossos bovina. Ainda assim, ambas mantêm cinzas em 9,66% MS, relação Ca:P de 0,75:1 no piso e conservante BHT.',
+            text: 'Entre as duas versões clássicas avaliadas da Whiskas para gatos castrados, a de Peixe (42 pontos) fica 7 pontos acima da de Carne (35 pontos) porque traz farinha de vísceras de aves e óleo de peixe antes da farinha de carne e ossos bovina. Ainda assim, ambas mantêm cinzas em 9,66% MS, relação Ca:P de 0,75:1 no piso e conservante BHT.',
           },
         },
         {
@@ -14056,14 +14056,14 @@ export const GUIDES: GuideItem[] = [
           paragraphs: [
             'Do ponto de vista nutricional e preventivo, a GoldeN Gatos Castrados (90 pontos, Nível Ouro, em Peixe ou Frango) vence o confronto em praticamente todos os critérios relevantes: entrega mais proteína real (40,56% MS), cinzas mais baixas (8,89% MS), relação cálcio:fósforo ideal (1,19:1), menos sódio, conservação 100% natural sem BHT, além de L-carnitina, hexametafosfato de sódio, extrato de yucca, microalgas ricas em DHA e minerais quelatados.',
             'No bolso, a diferença real costuma ser ainda menor do que parece no supermercado. A Whiskas geralmente é vendida em embalagens pequenas (900 g ou 2,7 kg) cujo preço por quilo muitas vezes encosta ou até supera o preço por quilo da GoldeN em pacotes de 3 kg ou 10,1 kg, especialmente quando se considera a maior densidade proteica da GoldeN.',
-            'A Whiskas Gatos Castrados (40 a 47 pontos, Sob Observação) só costuma ser considerada em situações emergenciais de acesso imediato no mercado de bairro. Sempre que houver escolha disponível no orçamento, migrar para a GoldeN Gatos Castrados representa um salto expressivo de segurança mineral e qualidade de ingredientes.',
+            'A Whiskas Gatos Castrados (35 a 42 pontos, Sob Observação) só costuma ser considerada em situações emergenciais de acesso imediato no mercado de bairro. Sempre que houver escolha disponível no orçamento, migrar para a GoldeN Gatos Castrados representa um salto expressivo de segurança mineral e qualidade de ingredientes.',
             'Caso decida trocar da Whiskas para a GoldeN, faça a transição de forma gradual ao longo de 7 a 10 dias, misturando quantidades crescentes da ração nova, e associe fontes de água fresca e alimentos úmidos completos para proteger os rins do seu gato.',
           ],
         },
       ],
       faq: [
         {
-          q: 'Por que a Whiskas Gatos Castrados tira entre 40 e 47 pontos enquanto a GoldeN tira 90?',
+          q: 'Por que a Whiskas Gatos Castrados tira entre 35 e 42 pontos enquanto a GoldeN tira 90?',
           a: 'A diferença vem de quatro fatores medidos diretamente nos rótulos oficiais: a Whiskas declara cálcio mínimo menor que o fósforo mínimo (relação de 0,75:1 no piso, zerando o pilar Ca:P), atinge 9,66% de cinzas na Matéria Seca (acima do teto enxuto de 9,5% MS para felinos), usa farinha de carne e ossos e traz BHT na composição. Já a GoldeN mantém relação Ca:P ideal (1,19:1), cinzas em 8,89% MS, duas proteínas animais nobres no topo e conservação 100% natural.',
         },
         {
