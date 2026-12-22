@@ -1503,15 +1503,15 @@ export const GUIDES: GuideItem[] = [
       },
       {
         id: 'confronto-bromatologico-materia-seca',
-        heading: '2. Comparativo em Matéria Seca (MS) e pontuação no Motor V5',
+        heading: '2. Comparativo em Matéria Seca (MS) e pontuação no PetRankings',
         paragraphs: [
           'Para comparar duas rações secas de forma justa, retiramos a umidade declarada na embalagem e levamos todos os nutrientes para a Matéria Seca (MS), usando a conta do Manual ABINPET: Nutriente na MS (%) = [ Nutriente no rótulo (%) / (100 - Umidade máxima %) ] x 100. A PremieR Formula declara até 10% de umidade (90% de MS), enquanto a Royal Canin Castrados declara até 8% (92% de MS).',
           'Na proteína, as duas entregam níveis altos e muito próximos: 38,04% MS na Royal Canin e 37,22% MS na PremieR Formula, bem acima do piso de 26,0% MS recomendado pela ABINPET para gatos adultos. Isso ajuda a manter a musculatura firme mesmo quando a ração tem menos gordura para controlar o peso.',
           'As diferenças mais claras aparecem nas cinzas (Matéria Mineral), no sódio, no ômega-3 e nos conservantes. A PremieR Formula limita as cinzas a 8,89% MS (8,0% MN), enquanto a Royal Canin chega a 10,00% MS (9,2% MN). Cinzas representam o total de minerais da fórmula; quando ficam muito elevadas em gatos, sinalizam maior carga mineral vinda de ossos moídos ou sais adicionados.',
-          'No Motor Determinístico V5 do PetRankings, a PremieR Formula soma 77 pontos (Nível Prata) contra 70 pontos (Nível Bronze) da Royal Canin Castrados. A PremieR ganha 5 pontos na Matéria Seca (35/40 contra 30/40 pelas cinzas menores) e mais 5 pontos em Transparência e Aditivos (10/15 contra 5/15 por usar antioxidantes naturais). Em compensação, a Royal Canin abre 3 pontos de vantagem no pilar de Ingredientes (15/25 contra 12/25), pois não repete derivados de milho entre os cinco primeiros itens do rótulo. No equilíbrio entre cálcio e fósforo, ambas gabaritam (20/20).',
+          'Na avaliação do PetRankings, a PremieR Formula soma 77 pontos (Nível Prata) contra 70 pontos (Nível Bronze) da Royal Canin Castrados. A PremieR ganha 5 pontos na Matéria Seca (35/40 contra 30/40 pelas cinzas menores) e mais 5 pontos em Transparência e Aditivos (10/15 contra 5/15 por usar antioxidantes naturais). Em compensação, a Royal Canin abre 3 pontos de vantagem no pilar de Ingredientes (15/25 contra 12/25), pois não repete derivados de milho entre os cinco primeiros itens do rótulo. No equilíbrio entre cálcio e fósforo, ambas gabaritam (20/20).',
         ],
         table: {
-          caption: 'Confronto oficial em Matéria Seca (MS) e pontuação no Motor V5 | PetRankings',
+          caption: 'Confronto oficial em Matéria Seca (MS) e pontuação | PetRankings',
           headers: [
             'Nutriente / Parâmetro',
             'PremieR Formula Castrados',
@@ -1519,7 +1519,7 @@ export const GUIDES: GuideItem[] = [
             'Referência ABINPET (Gatos Adultos)',
           ],
           rows: [
-            ['Pontuação Motor V5 (0 a 100)', '77 pontos (Nível Prata)', '70 pontos (Nível Bronze)', 'Avaliação determinística em 4 pilares'],
+            ['Nota PetRankings (0 a 100)', '77 pontos (Nível Prata)', '70 pontos (Nível Bronze)', 'Avaliação técnica em 4 pilares'],
             ['Proteína Bruta (Mínima)', '37,22% MS (33,5% MN)', '38,04% MS (35,0% MN)', 'Mínimo de 26,00% MS'],
             ['Extrato Etéreo / Gorduras (Mínimo)', '12,22% MS (11,0% MN)', '10,87% MS (10,0% MN)', 'Mínimo de 9,00% MS'],
             ['Matéria Fibrosa (Máxima)', '5,00% MS (4,5% MN)', '7,61% MS (7,0% MN)', 'Sem mínimo fixo (controle de saciedade)'],
@@ -1553,7 +1553,7 @@ export const GUIDES: GuideItem[] = [
         id: 'antioxidantes-aditivos-e-trato-urinario',
         heading: '4. Antioxidantes, aditivos funcionais e saúde urinária na prática',
         paragraphs: [
-          'No sistema de conservação das gorduras, a diferença é direta. A PremieR Formula usa antioxidantes 100% naturais (concentrado de tocoferóis, extrato de alecrim, chá verde, menta e hortelã, com mínimo de 0,05%). Já a Royal Canin Castrados usa o antioxidante sintético BHA (butilhidroxianisol), aditivo permitido pela IN MAPA nº 110/2020 dentro dos limites legais, mas que não recebe bônus no Motor V5 do PetRankings.',
+          'No sistema de conservação das gorduras, a diferença é direta. A PremieR Formula usa antioxidantes 100% naturais (concentrado de tocoferóis, extrato de alecrim, chá verde, menta e hortelã, com mínimo de 0,05%). Já a Royal Canin Castrados usa o antioxidante sintético BHA (butilhidroxianisol), aditivo permitido pela IN MAPA nº 110/2020 dentro dos limites legais, mas que não recebe bônus na pontuação do PetRankings.',
           'Outro contraste relevante nos níveis de garantia está no sódio: a Royal Canin declara 0,52% MS (0,48% MN), quase o dobro dos 0,28% MS (0,25% MN) da PremieR Formula. Em nutrição felina, teores moderadamente elevados de sódio costumam ser usados para estimular o gato a beber mais água e diluir a urina, mas pedem conversa prévia com o veterinário em gatos idosos, cardiopatas ou com restrição de sódio orientada em consulta.',
           'Para ajudar no controle do pH urinário, as duas marcas mantêm o fósforo abaixo de 1,0% na Matéria Seca (0,87% MS na Royal Canin e 0,93% MS na PremieR) e combinam acidificantes específicos. A PremieR usa cloreto de amônio, sulfato de amônio e DL-metionina; a Royal Canin usa sulfato de cálcio, bissulfato de sódio e DL-metionina.',
           'Nos aditivos extras da rotina, a PremieR Formula inclui hexametafosfato de sódio (0,10%, que ajuda a reduzir o acúmulo de tártaro nos dentes), extrato de yucca (0,05%, para diminuir o odor das fezes), três fontes de prebióticos (FOS, GOS e parede celular de levedura) e garantia mínima de 0,28% MS de ômega-3 vindo de biomassa de microalgas (Schizochytrium sp.). A Royal Canin traz frutooligossacarídeos (FOS), zeolita (mineral que firma as fezes e reduz odores) e óleo refinado de peixe na lista de ingredientes, mas sem nível mínimo garantido de ômega-3, sem hexametafosfato e sem yucca. As duas oferecem minerais quelatados, mais fáceis de absorver.',
@@ -1578,7 +1578,7 @@ export const GUIDES: GuideItem[] = [
     faq: [
       {
         q: 'Por que a PremieR Formula tira 77 pontos (Nível Prata) e a Royal Canin tira 70 pontos (Nível Bronze)?',
-        a: 'No Motor V5 do PetRankings, a PremieR Formula ganha 5 pontos por manter as cinzas abaixo de 9,5% MS (8,89% MS contra 10,00% MS da Royal Canin) e mais 5 pontos por usar antioxidantes naturais em vez de BHA sintético. A Royal Canin recupera 3 pontos no pilar de Ingredientes por não repetir derivados de milho entre os cinco primeiros itens, fechando a diferença em 7 pontos.',
+        a: 'Na avaliação do PetRankings, a PremieR Formula ganha 5 pontos por manter as cinzas abaixo de 9,5% MS (8,89% MS contra 10,00% MS da Royal Canin) e mais 5 pontos por usar antioxidantes naturais em vez de BHA sintético. A Royal Canin recupera 3 pontos no pilar de Ingredientes por não repetir derivados de milho entre os cinco primeiros itens, fechando a diferença em 7 pontos.',
       },
       {
         q: 'Qual das duas ajuda mais gatos que pedem comida o dia todo ou soltam bolas de pelo?',
@@ -1643,7 +1643,7 @@ export const GUIDES: GuideItem[] = [
     ],
     callToAction: {
       title: 'Compare PremieR Formula, Royal Canin e outras rações no Ranking de Gatos',
-      text: 'Veja a ficha completa em Matéria Seca (MS), o extrato dos 4 pilares do Motor V5 e os filtros por antioxidantes naturais, cinzas e ausência de transgênicos.',
+      text: 'Veja a ficha completa em Matéria Seca (MS), o extrato dos 4 pilares de avaliação e os filtros por antioxidantes naturais, cinzas e ausência de transgênicos.',
       buttonText: 'Ver Ranking de Rações para Gatos',
       buttonUrl: '/indice/gatos',
     },
@@ -1698,7 +1698,7 @@ export const GUIDES: GuideItem[] = [
         heading: '3. O que definem a ABINPET (11ª Edição), a FEDIAF e o NRC em Matéria Seca',
         paragraphs: [
           'Para proteger o esqueleto em formação, o Manual Pet Food Brasil (11ª Edição) da Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET), em linha com a FEDIAF e o NRC, define mínimos obrigatórios e tetos de segurança em Matéria Seca (MS), ou seja, com a umidade da ração descontada da conta.',
-          'Enquanto cães adultos toleram cálcio até 2,50% MS, os filhotes têm teto bem mais apertado: no Motor V5 do PetRankings, o limite seguro geral para cães em crescimento é de 1,80% MS. Para raças grandes e gigantes (peso adulto estimado acima de 25 kg), a literatura veterinária internacional recomenda trabalhar ainda mais baixo, por volta de 1,60% MS.',
+          'Enquanto cães adultos toleram cálcio até 2,50% MS, os filhotes têm teto bem mais apertado: na metodologia do PetRankings, o limite seguro geral para cães em crescimento é de 1,80% MS. Para raças grandes e gigantes (peso adulto estimado acima de 25 kg), a literatura veterinária internacional recomenda trabalhar ainda mais baixo, por volta de 1,60% MS.',
           'Outro ponto decisivo é a proporção entre cálcio e fósforo (relação Ca:P). Para filhotes, a faixa ideal fica entre 1,1:1 e 1,5:1 na Matéria Seca, com tolerância máxima de 2,0:1 na avaliação geral e controle mais rígido (até 1,6:1) em raças grandes. Quando o cálcio dispara em relação ao fósforo, essa balança se quebra e o excesso atrapalha inclusive a absorção de fósforo, zinco e magnésio.',
         ],
         table: {
@@ -1706,7 +1706,7 @@ export const GUIDES: GuideItem[] = [
           headers: [
             'Parâmetro mineral',
             'Mínimo ABINPET (crescimento)',
-            'Faixa ideal (Motor V5)',
+            'Faixa ideal (PetRankings)',
             'Teto seguro geral (filhotes)',
             'Recomendação para raças grandes',
           ],
@@ -1722,19 +1722,19 @@ export const GUIDES: GuideItem[] = [
         heading: '4. Como o mercado formula na prática: Dados do catálogo e 4 rótulos em MS',
         paragraphs: [
           'No catálogo do PetRankings, entre as 247 rações secas completas para cães filhotes cadastradas, 223 declaram cálcio máximo no rótulo. Desse total, 128 produtos (57,4%) ultrapassam o teto de 1,80% MS (e 87 passam de 2,00% MS), enquanto apenas 95 (42,6%) mantêm o teto em até 1,80% MS. Esse dado mostra por que olhar apenas o cálcio mínimo da embalagem não basta.',
-          'Na Purina Pro Plan Desenvolvimento Excepcional Filhote Porte Grande (12% de umidade), o cálcio vai de 1,0% mínimo (1,14% MS) a 1,5% máximo (1,70% MS), com fósforo mínimo de 0,9% (1,02% MS). A relação Ca:P vai de 1,11:1 no piso a 1,67:1 no teto, mantendo o produto em 85 pontos (Nível Prata) no Motor V5.',
+          'Na Purina Pro Plan Desenvolvimento Excepcional Filhote Porte Grande (12% de umidade), o cálcio vai de 1,0% mínimo (1,14% MS) a 1,5% máximo (1,70% MS), com fósforo mínimo de 0,9% (1,02% MS). A relação Ca:P vai de 1,11:1 no piso a 1,67:1 no teto, mantendo o produto em 85 pontos (Nível Prata) no PetRankings.',
           'Na PremieR Raças Específicas Golden Retriever Filhotes Porte Grande Sabor Frango (10% de umidade), o cálcio varia de 1,0% mínimo (1,11% MS) a 1,5% máximo (1,67% MS), com fósforo mínimo de 0,9% (1,00% MS). A relação Ca:P também fica entre 1,11:1 e 1,67:1, e o produto alcança 85 pontos (Nível Prata).',
-          'Na Royal Canin Puppy - Maxi (11,5% de umidade), o piso começa bem equilibrado (1,07% MN ou 1,21% MS de cálcio, com fósforo de 0,9% MN e Ca:P de 1,19:1), mas o teto declarado chega a 2,002% MN (2,26% MS), podendo elevar a relação Ca:P até 2,22:1. Por ultrapassar o teto de segurança da ABINPET na Matéria Seca, o produto fica em 30 pontos (Sob Observação) no Motor V5.',
-          'Algo parecido ocorre na Vitta Natural Cães Filhotes Frango e Arroz (10% de umidade), fabricada pela Grandfood (PremieRpet): o cálcio vai de 1,0% MN (1,11% MS) até 1,85% MN (2,06% MS), com fósforo de 0,9% MN (1,00% MS), permitindo relação Ca:P de até 2,06:1. No Motor V5, essa combinação de teto de cálcio acima de 1,80% MS, conservante sintético e transgênicos leva a fórmula a 22 pontos (Sob Observação).',
+          'Na Royal Canin Puppy - Maxi (11,5% de umidade), o piso começa bem equilibrado (1,07% MN ou 1,21% MS de cálcio, com fósforo de 0,9% MN e Ca:P de 1,19:1), mas o teto declarado chega a 2,002% MN (2,26% MS), podendo elevar a relação Ca:P até 2,22:1. Por ultrapassar o teto de segurança da ABINPET na Matéria Seca, o produto fica em 30 pontos (Sob Observação) na avaliação do PetRankings.',
+          'Algo parecido ocorre na Vitta Natural Cães Filhotes Frango e Arroz (10% de umidade), fabricada pela Grandfood (PremieRpet): o cálcio vai de 1,0% MN (1,11% MS) até 1,85% MN (2,06% MS), com fósforo de 0,9% MN (1,00% MS), permitindo relação Ca:P de até 2,06:1. Na nossa avaliação, essa combinação de teto de cálcio acima de 1,80% MS, conservante sintético e transgênicos leva a fórmula a 22 pontos (Sob Observação).',
         ],
         table: {
-          caption: 'Confronto oficial de cálcio, fósforo e pontuação no Motor V5 em Matéria Seca (MS) | PetRankings',
+          caption: 'Confronto oficial de cálcio, fósforo e pontuação em Matéria Seca (MS) | PetRankings',
           headers: [
             'Produto analisado',
             'Cálcio mín. a máx. (MS)',
             'Fósforo mín. (MS)',
             'Relação Ca:P (piso a teto)',
-            'Nota Motor V5',
+            'Nota PetRankings',
           ],
           rows: [
             ['Purina Pro Plan Filhote Porte Grande', '1,14% a 1,70% MS', '1,02% MS', '1,11:1 a 1,67:1', '85 pontos (Nível Prata)'],
@@ -1846,7 +1846,7 @@ export const GUIDES: GuideItem[] = [
     ],
     callToAction: {
       title: 'Compare níveis de cálcio e fósforo no Ranking de Cães Filhotes',
-      text: 'Veja as fichas completas em Matéria Seca (MS), a relação Ca:P e a nota no Motor V5 das rações para filhotes analisadas no Brasil.',
+      text: 'Veja as fichas completas em Matéria Seca (MS), a relação Ca:P e a nota das rações para filhotes analisadas no Brasil.',
       buttonText: 'Ver Ranking de Rações para Cães Filhotes',
       buttonUrl: '/indice/caes-filhotes',
     },
@@ -1888,15 +1888,15 @@ export const GUIDES: GuideItem[] = [
       },
       {
         id: 'confronto-bromatologico-materia-seca',
-        heading: '2. Matéria Seca (MS) e notas no Motor V5: O retrato completo das 4 fórmulas',
+        heading: '2. Matéria Seca (MS) e notas no PetRankings: O retrato completo das 4 fórmulas',
         paragraphs: [
           'Como a Royal Canin declara umidade máxima de 8% (92% de Matéria Seca) e a Purina Pro Plan declara até 12% (88% de Matéria Seca), precisamos retirar a água da conta para comparar os nutrientes em pé de igualdade.',
           'Na proteína bruta em Matéria Seca, a vantagem da Pro Plan é nítida: a Pro Plan Adulto Frango entrega 40,91% MS contra 32,61% MS da Royal Canin FIT Feline (FIT 32). Entre as versões para castrados, a Pro Plan Castrado com Salmão chega a 43,18% MS contra 38,04% MS da Royal Canin Castrados. Todas superam o piso de 26,0% MS da ABINPET, mas teores acima de 38% a 40% ajudam ainda mais a preservar a musculatura do gato.',
-          'Nas cinzas (Matéria Mineral), o quadro pede atenção: a Royal Canin FIT Feline tem as menores cinzas do grupo (8,59% MS). Já as duas versões da Pro Plan ficam em 9,66% MS e a Royal Canin Castrados chega a 10,00% MS, todas acima do teto de 9,5% MS usado pelo Motor V5 para gatos, o que tira 10 pontos das três no primeiro pilar.',
-          'No placar geral do Motor Determinístico V5 do PetRankings, a Purina Pro Plan Castrado com Salmão lidera com 90 pontos (Nível Ouro), seguida pela Pro Plan Adulto Frango com 75 pontos (Nível Prata). Do lado da Royal Canin, a Castrados soma 70 pontos (Nível Bronze) e a FIT Feline marca 65 pontos (Nível Bronze).',
+          'Nas cinzas (Matéria Mineral), o quadro pede atenção: a Royal Canin FIT Feline tem as menores cinzas do grupo (8,59% MS). Já as duas versões da Pro Plan ficam em 9,66% MS e a Royal Canin Castrados chega a 10,00% MS, todas acima do teto de 9,5% MS usado na nossa avaliação para gatos, o que tira 10 pontos das três no primeiro pilar.',
+          'No placar geral do PetRankings, a Purina Pro Plan Castrado com Salmão lidera com 90 pontos (Nível Ouro), seguida pela Pro Plan Adulto Frango com 75 pontos (Nível Prata). Do lado da Royal Canin, a Castrados soma 70 pontos (Nível Bronze) e a FIT Feline marca 65 pontos (Nível Bronze).',
         ],
         table: {
-          caption: 'Confronto oficial em Matéria Seca (MS) e notas no Motor V5 | PetRankings',
+          caption: 'Confronto oficial em Matéria Seca (MS) e notas | PetRankings',
           headers: [
             'Parâmetro nutricional',
             'Pro Plan Adulto Frango',
@@ -1905,7 +1905,7 @@ export const GUIDES: GuideItem[] = [
             'Royal Canin Castrados',
           ],
           rows: [
-            ['Pontuação Motor V5 (0 a 100)', '75 pontos (Nível Prata)', '65 pontos (Nível Bronze)', '90 pontos (Nível Ouro)', '70 pontos (Nível Bronze)'],
+            ['Nota PetRankings (0 a 100)', '75 pontos (Nível Prata)', '65 pontos (Nível Bronze)', '90 pontos (Nível Ouro)', '70 pontos (Nível Bronze)'],
             ['Proteína Bruta (Mín.)', '40,91% MS (36% MN)', '32,61% MS (30% MN)', '43,18% MS (38% MN)', '38,04% MS (35% MN)'],
             ['Extrato Etéreo / Gordura (Mín.)', '18,18% MS (16% MN)', '14,13% MS (13% MN)', '13,64% MS (12% MN)', '10,87% MS (10% MN)'],
             ['Matéria Fibrosa (Máx.)', '2,84% MS (2,5% MN)', '5,43% MS (5,0% MN)', '6,25% MS (5,5% MN)', '7,61% MS (7,0% MN)'],
@@ -1939,7 +1939,7 @@ export const GUIDES: GuideItem[] = [
         paragraphs: [
           'No pilar de Transparência e Atributos (15 pontos), a diferença entre as duas marcas chega a 10 pontos completos. As duas receitas da Purina Pro Plan somam 15/15 por combinar conservação 100% natural (concentrado de tocoferóis e extrato de alecrim), ausência de transgênicos e prebióticos funcionais (e, na Castrado Salmão, garantia mínima de 0,11% MS de ômega-3).',
           'As duas versões da Royal Canin somam 5/15 nesse pilar: elas incluem prebióticos (mananoligossacarídeos na FIT Feline e frutooligossacarídeos na Castrados), mas mantêm o conservante sintético BHA (butilhidroxianisol) e ingredientes transgênicos.',
-          'Embora o BHA seja autorizado no Brasil pela IN MAPA nº 110/2020 dentro do teto legal, muitos tutores de gatos preferem evitar antioxidantes sintéticos em alimentos de consumo diário por vários anos, motivo pelo qual o Motor V5 concede bônus às fórmulas com antioxidantes naturais.',
+          'Embora o BHA seja autorizado no Brasil pela IN MAPA nº 110/2020 dentro do teto legal, muitos tutores de gatos preferem evitar antioxidantes sintéticos em alimentos de consumo diário por vários anos, motivo pelo qual a pontuação do PetRankings concede bônus às fórmulas com antioxidantes naturais.',
         ],
         callout: {
           type: 'dica',
@@ -1965,11 +1965,11 @@ export const GUIDES: GuideItem[] = [
       },
       {
         q: 'Por que a Purina Pro Plan Castrado Salmão tira 90 pontos e a Royal Canin Castrados tira 70?',
-        a: 'Os 20 pontos de diferença no Motor V5 vêm de dois pilares: em Ingredientes, a Pro Plan soma 25/25 (pedaços de salmão e farinha de torresmo no topo) contra 15/25 da Royal Canin (milho moído em 2º lugar); em Transparência e Atributos, a Pro Plan soma 15/15 (antioxidantes naturais, sem transgênicos e ômega-3/prebióticos) contra 5/15 da Royal Canin (BHA sintético e transgênicos).',
+        a: 'Os 20 pontos de diferença na avaliação do PetRankings vêm de dois pilares: em Ingredientes, a Pro Plan soma 25/25 (pedaços de salmão e farinha de torresmo no topo) contra 15/25 da Royal Canin (milho moído em 2º lugar); em Transparência e Atributos, a Pro Plan soma 15/15 (antioxidantes naturais, sem transgênicos e ômega-3/prebióticos) contra 5/15 da Royal Canin (BHA sintético e transgênicos).',
       },
       {
         q: 'A Royal Canin FIT Feline (65 pontos) é uma ração ruim?',
-        a: 'Não. A FIT Feline atende a todos os mínimos da ABINPET, tem as menores cinzas das quatro fórmulas (8,59% MS), traz casca de psyllium para bolas de pelo e gabarita o pilar de Ingredientes (25/25). Ela perde pontos no Motor V5 por ter proteína em 32,61% MS, relação Ca:P de 1,06:1 no piso, BHA sintético e ingredientes transgênicos.',
+        a: 'Não. A FIT Feline atende a todos os mínimos da ABINPET, tem as menores cinzas das quatro fórmulas (8,59% MS), traz casca de psyllium para bolas de pelo e gabarita o pilar de Ingredientes (25/25). Ela perde pontos na nossa avaliação por ter proteína em 32,61% MS, relação Ca:P de 1,06:1 no piso, BHA sintético e ingredientes transgênicos.',
       },
       {
         q: 'Posso misturar Royal Canin e Purina Pro Plan no mesmo comedouro?',
@@ -2042,7 +2042,7 @@ export const GUIDES: GuideItem[] = [
     ],
     callToAction: {
       title: 'Compare Royal Canin, Purina Pro Plan e outras marcas no Ranking de Gatos',
-      text: 'Consulte a análise em Matéria Seca (MS), o extrato dos 4 pilares do Motor V5 e os filtros por conservação natural, cinzas e ausência de transgênicos no catálogo oficial.',
+      text: 'Consulte a análise em Matéria Seca (MS), o extrato dos 4 pilares de avaliação e os filtros por conservação natural, cinzas e ausência de transgênicos no catálogo oficial.',
       buttonText: 'Ver Ranking de Rações para Gatos',
       buttonUrl: '/indice/gatos',
     },
@@ -14348,17 +14348,17 @@ export const GUIDES: GuideItem[] = [
           paragraphs: [
             'Muita gente não percebe na prateleira do pet shop, mas a Fórmula Natural Pro e a Origens Natural saem da mesma fabricante brasileira: a Adimax. As duas prometem uma proposta muito parecida na frente da embalagem, com antioxidantes 100% naturais e zero ingredientes transgênicos, mas ocupam degraus diferentes de categoria e preço.',
             'A Fórmula Natural Super Premium Pro Cães Adultos Portes Médio e Grande Sabor Frango e Batata-doce atua na faixa Super Premium Natural. Já a Origens Premium Especial Natural Cães Adultos Portes Médio e Grande Sabor Frango e Arroz foi pensada para entregar um rótulo limpo na faixa intermediária (Premium Especial).',
-            'Ambas são registradas no Ministério da Agricultura e Pecuária (MAPA) como "Alimento Completo para Cães", seguindo a IN MAPA nº 30/2009 e a ordem decrescente de ingredientes exigida pela IN MAPA nº 22/2009. Quando colocamos as duas fichas oficiais lado a lado no Motor V5 do PetRankings, a diferença final é de apenas 7 pontos: 85 contra 78, ambas em Nível Prata.',
+            'Ambas são registradas no Ministério da Agricultura e Pecuária (MAPA) como "Alimento Completo para Cães", seguindo a IN MAPA nº 30/2009 e a ordem decrescente de ingredientes exigida pela IN MAPA nº 22/2009. Quando colocamos as duas fichas oficiais lado a lado na avaliação do PetRankings, a diferença final é de apenas 7 pontos: 85 contra 78, ambas em Nível Prata.',
           ],
           callout: {
             type: 'norma',
             title: 'Mesmo patamar de transparência nas duas embalagens',
-            text: 'Tanto a Fórmula Natural Pro quanto a Origens Natural somam 15 de 15 pontos no pilar de Transparência e Atributos do Motor V5: usam antioxidantes naturais (tocoferóis, alecrim, chá verde e hortelã), não têm transgênicos (sem símbolo "T") e declaram ômega-3 e prebióticos.',
+            text: 'Tanto a Fórmula Natural Pro quanto a Origens Natural somam 15 de 15 pontos no pilar de Transparência e Atributos da nossa avaliação: usam antioxidantes naturais (tocoferóis, alecrim, chá verde e hortelã), não têm transgênicos (sem símbolo "T") e declaram ômega-3 e prebióticos.',
           },
         },
         {
           id: 'confronto-materia-seca-motor-v5',
-          heading: '2. Níveis de garantia em Matéria Seca (MS) e extrato no Motor V5',
+          heading: '2. Níveis de garantia em Matéria Seca (MS) e pontuação no PetRankings',
           paragraphs: [
             'Como as duas rações declaram umidade máxima de 10% (o que deixa 90% de Matéria Seca útil), a conversão para MS é direta e permite comparar o que realmente nutre o cão.',
             'Os números básicos ficam surpreendentemente próximos: a Fórmula Natural Pro entrega 27,78% MS de proteína e 13,33% MS de gordura, contra 26,67% MS de proteína e 12,22% MS de gordura na Origens Natural. Ambas superam com folga os mínimos de 18,0% MS de proteína e 5,5% MS de gordura definidos pela 11ª Edição do Manual ABINPET para cães adultos.',
@@ -14366,7 +14366,7 @@ export const GUIDES: GuideItem[] = [
             'No equilíbrio entre cálcio e fósforo, outro empate técnico: as duas declaram piso de 0,80% MN de cálcio para 0,80% MN de fósforo (relação Ca:P de 1,00:1 no mínimo, chegando a 2,25:1 na Fórmula Natural Pro e 2,38:1 na Origens Natural no teto), somando 10/20 nesse pilar. Toda a diferença de 7 pontos no placar final (85 contra 78) nasce na lista de ingredientes.',
           ],
           table: {
-            caption: 'Confronto oficial em Matéria Seca (MS) e pontuação no Motor V5 | PetRankings',
+            caption: 'Confronto oficial em Matéria Seca (MS) e pontuação | PetRankings',
             headers: [
               'Nutriente / Parâmetro',
               'Fórmula Natural Pro',
@@ -14374,7 +14374,7 @@ export const GUIDES: GuideItem[] = [
               'Referência ABINPET (Cães Adultos)',
             ],
             rows: [
-              ['Pontuação Motor V5 (0 a 100)', '85 pontos (Nível Prata)', '78 pontos (Nível Prata)', 'Avaliação determinística em 4 pilares'],
+              ['Nota PetRankings (0 a 100)', '85 pontos (Nível Prata)', '78 pontos (Nível Prata)', 'Avaliação técnica em 4 pilares'],
               ['Proteína Bruta (Mínima)', '27,78% MS (25,0% MN)', '26,67% MS (24,0% MN)', 'Mínimo de 18,00% MS'],
               ['Extrato Etéreo / Gorduras (Mínimo)', '13,33% MS (12,0% MN)', '12,22% MS (11,0% MN)', 'Mínimo de 5,50% MS'],
               ['Matéria Fibrosa (Máxima)', '4,44% MS (4,0% MN)', '5,00% MS (4,5% MN)', 'Sem mínimo fixo (saúde intestinal)'],
@@ -14399,7 +14399,7 @@ export const GUIDES: GuideItem[] = [
           heading: '3. O segredo do primeiro ingrediente: Vísceras de aves contra carne e ossos bovina',
           paragraphs: [
             'Quem olha o nome "Origens Natural Sabor Frango e Arroz" na frente da embalagem tende a achar que o ingrediente principal é frango. Pela lista oficial no verso, o primeiro item em maior peso é farinha de carne e ossos de bovino, seguida por farinha de vísceras de aves em segundo lugar, óleo de aves em terceiro e quirera de arroz em quarto.',
-            'A farinha de carne e ossos bovina é uma fonte proteica animal legal e nutritiva, mas carrega mais osso moído do que a farinha de vísceras de aves, o que explica por que as cinzas da Origens Natural sobem para 10,00% MS e o teto de cálcio chega a 2,11% MS. No Motor V5, ela pontua 8 pontos como primeiro ingrediente, contra 15 pontos da farinha de vísceras de aves.',
+            'A farinha de carne e ossos bovina é uma fonte proteica animal legal e nutritiva, mas carrega mais osso moído do que a farinha de vísceras de aves, o que explica por que as cinzas da Origens Natural sobem para 10,00% MS e o teto de cálcio chega a 2,11% MS. Na pontuação do PetRankings, ela recebe 8 pontos como primeiro ingrediente, contra 15 pontos da farinha de vísceras de aves.',
             'Na Fórmula Natural Pro, o primeiro ingrediente é farinha de vísceras de aves e o segundo é farinha de batata-doce, seguidos por grão de sorgo, farelo de trigo e quirera de arroz. Essa combinação garante 25/25 no pilar de Ingredientes e cinzas um pouco mais contidas (9,44% MS). Vale notar que nenhuma das duas é Grain-Free: ambas utilizam sorgo, farelo de trigo e quirera de arroz como fontes de carboidrato.',
           ],
         },
@@ -14488,7 +14488,7 @@ export const GUIDES: GuideItem[] = [
       ],
       callToAction: {
         title: 'Compare Fórmula Natural Pro, Origens Natural e outras marcas no Ranking de Cães',
-        text: 'Consulte a ficha completa em Matéria Seca (MS), o extrato dos 4 pilares do Motor V5 e os filtros por antioxidantes naturais e ausência de transgênicos.',
+        text: 'Consulte a ficha completa em Matéria Seca (MS), o extrato dos 4 pilares de avaliação e os filtros por antioxidantes naturais e ausência de transgênicos.',
         buttonText: 'Ver Ranking de Rações para Cães',
         buttonUrl: '/indice/caes',
       },
