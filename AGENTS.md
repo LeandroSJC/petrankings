@@ -64,3 +64,26 @@
 | **Rich Snippets & JSON-LD** | `schema-org-structured-data-expert` | `Product`, `ItemList`, `Article`/`TechArticle`, `FAQPage`, `BreadcrumbList` e `Organization`. |
 | **Diagnóstico de Bugs** | `scientific-bug-diagnostics` | Isolamento em `scratch/`, reprodução mínima (Vermelho → Verde) e redaction de segredos. |
 | **Indexação & Search Console** | `search-console-indexing-watchdog` | Cobertura GSC, canônicas, crawl budget e solicitação de indexação. |
+
+---
+
+## 4. Crescimento, Monetização e Ciclo de Dados
+
+> Cadência operacional e critérios de aceite que conectam as skills da Matriz aos indicadores do portal. Em qualquer conflito, prevalecem as Invariantes da Seção 2.
+
+1. **Monetização sem Violar a Muralha (`affiliate-store-engine` & `adsense-monetization-architect`):**
+   - **Cobertura de 100% nas fichas publicadas:** lojas vinculadas no admin (`AffiliateLink`) coexistem com o botão automático `"Buscar na Amazon"` (`src/lib/affiliates.ts`, tag centralizada `AMAZON_AFFILIATE_TAG`); o botão automático só é omitido quando já existe loja manual da Amazon no produto.
+   - **Transparência & Conformidade:** link de busca sempre rotulado como busca (nunca como oferta direta do SKU), atributos `target="_blank"` e `rel="sponsored nofollow noopener noreferrer"`, declaração institucional visível junto aos botões (incluindo a frase exigida pelo Programa de Associados da Amazon) e proibição estrita de preço fixo em botões, fichas ou guias.
+   - **Mensuração & Saúde:** cliques comerciais rastreados via Umami (`data-umami-event="clique-afiliado"`, `data-umami-event-loja`) sem dados pessoais; verificação periódica de links quebrados com `check-links.ts` (remover ou substituir links 404).
+2. **Ciclo Mensal de Dados (`search-console-indexing-watchdog` & `nextjs-performance-seo`):**
+   - Exportar mensalmente Consultas e Páginas do Search Console separando ruído fora do nicho pet food das buscas reais.
+   - Priorizar páginas entre posição média **4 e 15** com impressões relevantes para otimização de `<title>`, `meta description` e links internos, sem nunca prometer dado inexistente no banco (preço, custo/dia, nota fora de `0–100` ou nota em coadjuvante).
+   - Consultas recorrentes de tutores alimentam pautas inéditas em `pet-editorial-copywriter` (mantendo paridade Cães vs. Gatos); otimizações sem efeito medido após dois ciclos são revertidas ou ajustadas.
+3. **Distribuição & Audiência Própria:**
+   - Quando a captura de newsletter estiver implementada, usar consentimento explícito e a proteção tripla da Invariante 5 (honeypot, trava temporal e rate limit em banco), sem promessas clínicas ou quebra da autoria institucional.
+4. **Orçamentos de Performance (CWV):**
+   - Metas mensuráveis em mobile: `LCP <= 2,5s`, `CLS <= 0,1` e `INP <= 200ms`, mantendo imagens em WebP com dimensões declaradas e slots de anúncio anti-CLS.
+5. **Credibilidade & Sincronismo Documental (`schema-org-structured-data-expert`):**
+   - Fichas e guias exibem autoria institucional, data de atualização e caminho para `/sobre`; dados estruturados refletem apenas o conteúdo visível (nunca fabricar `AggregateRating`).
+   - Regras novas de negócio ou protocolo de custódia devem permanecer sincronizadas entre `AGENTS.md`, DRS e `.agents/adr/`.
+6. **Indicadores Acompanhados:** tráfego e origem (Umami), cliques/impressões/CTR/posição útil (Search Console), cliques por varejista e cobertura de compra nas fichas (meta 100%). Nenhum indicador autoriza flexibilizar invariantes editoriais, regulatórias ou de segurança.

@@ -531,6 +531,12 @@ export default async function ProductDetailPage({
       safeTargetUrl: getSafeUrl(link.affiliateUrl || link.productUrl),
     }))
     .filter((link): link is typeof link & { safeTargetUrl: string } => Boolean(link.safeTargetUrl));
+  const hasManualAmazonLink = validAffiliateLinks.some(
+    (link) =>
+      link.store.toLowerCase().includes('amazon') ||
+      link.safeTargetUrl.toLowerCase().includes('amazon.')
+  );
+  const showAmazonFallback = !hasManualAmazonLink;
   const amazonFallbackUrl = buildAmazonSearchUrl(product.commercialName, product.brand);
   const studiesSectionNumber = 6;
 
@@ -1327,33 +1333,32 @@ export default async function ProductDetailPage({
             </p>
 
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
-              {validAffiliateLinks.length > 0 ? (
-                validAffiliateLinks.map((link) => (
-                  <a
-                    key={link.id}
-                    href={link.safeTargetUrl}
-                    target="_blank"
-                    rel="sponsored nofollow noopener noreferrer"
-                    data-umami-event="clique-afiliado"
-                    data-umami-event-loja={link.store}
-                    style={{
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: '8px',
-                      padding: '10px 18px',
-                      borderRadius: 'var(--radius-sm)',
-                      backgroundColor: 'var(--brand-forest-900)',
-                      color: '#ffffff',
-                      fontSize: '0.88rem',
-                      fontWeight: 700,
-                      textDecoration: 'none',
-                    }}
-                  >
-                    <span>Ver na {link.store}</span>
-                    <ExternalLink size={14} />
-                  </a>
-                ))
-              ) : (
+              {validAffiliateLinks.map((link) => (
+                <a
+                  key={link.id}
+                  href={link.safeTargetUrl}
+                  target="_blank"
+                  rel="sponsored nofollow noopener noreferrer"
+                  data-umami-event="clique-afiliado"
+                  data-umami-event-loja={link.store}
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '8px',
+                    padding: '10px 18px',
+                    borderRadius: 'var(--radius-sm)',
+                    backgroundColor: 'var(--brand-forest-900)',
+                    color: '#ffffff',
+                    fontSize: '0.88rem',
+                    fontWeight: 700,
+                    textDecoration: 'none',
+                  }}
+                >
+                  <span>Ver na {link.store}</span>
+                  <ExternalLink size={14} />
+                </a>
+              ))}
+              {showAmazonFallback && (
                 <a
                   href={amazonFallbackUrl}
                   target="_blank"
@@ -1366,8 +1371,14 @@ export default async function ProductDetailPage({
                     gap: '8px',
                     padding: '10px 18px',
                     borderRadius: 'var(--radius-sm)',
-                    backgroundColor: 'var(--brand-forest-900)',
-                    color: '#ffffff',
+                    backgroundColor:
+                      validAffiliateLinks.length > 0 ? '#ffffff' : 'var(--brand-forest-900)',
+                    color:
+                      validAffiliateLinks.length > 0 ? 'var(--brand-forest-900)' : '#ffffff',
+                    border:
+                      validAffiliateLinks.length > 0
+                        ? '1px solid var(--brand-forest-700)'
+                        : 'none',
                     fontSize: '0.88rem',
                     fontWeight: 700,
                     textDecoration: 'none',

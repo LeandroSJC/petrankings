@@ -10,7 +10,7 @@ export const AMAZON_AFFILIATE_TAG = (
 ).trim();
 
 export const AFFILIATE_DISCLOSURE_TEXT =
-  'Ao comprar por estes links, o PetRankings pode receber uma comissão, sem custo extra para você. Isso não altera nossas notas.';
+  'Como Associado da Amazon, o PetRankings ganha com compras qualificadas. Ao comprar por estes links, podemos receber uma comissão, sem custo extra para você. Isso não altera nossas notas.';
 
 /**
  * Monta URL de busca na Amazon Brasil a partir do nome comercial e marca,
