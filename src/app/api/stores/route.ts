@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import prisma from '@/lib/prisma';
+import { DEFAULT_AFFILIATE_STORE_SUGGESTIONS } from '@/lib/affiliates';
 
 export async function GET() {
   try {
@@ -9,17 +10,26 @@ export async function GET() {
       distinct: ['store'],
     });
 
-    const stores = Array.from(
-      new Set(
-        existing
-          .map((e) => e.store?.trim())
-          .filter((s): s is string => Boolean(s))
-      )
-    ).sort((a, b) => a.localeCompare(b, 'pt-BR'));
+    const dedupMap = new Map<string, string>();
+    for (const defaultStore of DEFAULT_AFFILIATE_STORE_SUGGESTIONS) {
+      dedupMap.set(defaultStore.toLowerCase(), defaultStore);
+    }
+    for (const item of existing) {
+      const clean = item.store?.trim();
+      if (!clean) continue;
+      const key = clean.toLowerCase();
+      if (!dedupMap.has(key)) {
+        dedupMap.set(key, clean);
+      }
+    }
+
+    const stores = Array.from(dedupMap.values()).sort((a, b) =>
+      a.localeCompare(b, 'pt-BR')
+    );
 
     return NextResponse.json({ stores });
   } catch (error) {
     console.error('Erro ao buscar sugestões de lojas cadastradas:', error);
-    return NextResponse.json({ stores: [] });
+    return NextResponse.json({ stores: [...DEFAULT_AFFILIATE_STORE_SUGGESTIONS] });
   }
 }

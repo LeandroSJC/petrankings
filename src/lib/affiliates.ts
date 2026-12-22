@@ -12,6 +12,16 @@ export const AMAZON_AFFILIATE_TAG = (
 export const AFFILIATE_DISCLOSURE_TEXT =
   'Como Associado da Amazon, o PetRankings ganha com compras qualificadas. Ao comprar por estes links, podemos receber uma comissão, sem custo extra para você. Isso não altera nossas notas.';
 
+export const DEFAULT_AFFILIATE_STORE_SUGGESTIONS = [
+  'Amazon',
+  'Mercado Livre',
+  'Shopee',
+  'Petz',
+  'Cobasi',
+  'Petlove',
+  'Magalu',
+] as const;
+
 /**
  * Monta URL de busca na Amazon Brasil a partir do nome comercial e marca,
  * evitando repetição desnecessária da marca quando já consta no nome comercial.

@@ -21,6 +21,7 @@ import {
   Trash2,
 } from 'lucide-react';
 import { useToast } from '@/components/Toast';
+import { DEFAULT_AFFILIATE_STORE_SUGGESTIONS } from '@/lib/affiliates';
 import { calcularScoreAnaliseRotulo } from '@/lib/audit-engine';
 import { stripWeightFromTitle, normalizeIngredientsText } from '@/lib/utils';
 
@@ -57,21 +58,33 @@ export default function ProductForm({ initialProduct, isEdit }: ProductFormProps
     return [];
   });
 
-  const [storeSuggestions, setStoreSuggestions] = useState<string[]>([]);
+  const [storeSuggestions, setStoreSuggestions] = useState<string[]>([
+    ...DEFAULT_AFFILIATE_STORE_SUGGESTIONS,
+  ]);
 
   useEffect(() => {
     fetch('/api/stores')
       .then((res) => res.json())
       .then((data) => {
-        if (data.stores && Array.isArray(data.stores)) {
+        if (data.stores && Array.isArray(data.stores) && data.stores.length > 0) {
           setStoreSuggestions(data.stores);
         }
       })
       .catch(() => {});
   }, []);
 
-  const handleAddStore = () => {
-    setAffiliateLinks((prev) => [...prev, { store: '', productUrl: '' }]);
+  const handleAddStore = (presetStore = '') => {
+    setAffiliateLinks((prev) => {
+      if (presetStore) {
+        const emptyIdx = prev.findIndex((item) => !item.store.trim());
+        if (emptyIdx !== -1) {
+          return prev.map((item, i) =>
+            i === emptyIdx ? { ...item, store: presetStore } : item
+          );
+        }
+      }
+      return [...prev, { store: presetStore, productUrl: '' }];
+    });
     setHasUnsavedChanges(true);
   };
 
@@ -1427,6 +1440,42 @@ export default function ProductForm({ initialProduct, isEdit }: ProductFormProps
               ))}
             </datalist>
 
+            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '8px', marginBottom: '14px' }}>
+              <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--text-muted)' }}>
+                Sugestões rápidas:
+              </span>
+              {DEFAULT_AFFILIATE_STORE_SUGGESTIONS.map((storeName) => {
+                const alreadyAdded = affiliateLinks.some(
+                  (item) => item.store.trim().toLowerCase() === storeName.toLowerCase()
+                );
+                return (
+                  <button
+                    key={storeName}
+                    type="button"
+                    onClick={() => handleAddStore(storeName)}
+                    disabled={alreadyAdded}
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '4px',
+                      padding: '4px 10px',
+                      borderRadius: 'var(--radius-full)',
+                      fontSize: '0.76rem',
+                      fontWeight: 600,
+                      border: '1px solid var(--border-cream)',
+                      backgroundColor: alreadyAdded ? 'var(--bg-subtle)' : '#ffffff',
+                      color: alreadyAdded ? 'var(--text-subtle)' : 'var(--brand-forest-900)',
+                      cursor: alreadyAdded ? 'default' : 'pointer',
+                      opacity: alreadyAdded ? 0.65 : 1,
+                    }}
+                  >
+                    <Plus size={12} />
+                    <span>{storeName}</span>
+                  </button>
+                );
+              })}
+            </div>
+
             {affiliateLinks.length === 0 ? (
               <div
                 style={{
@@ -1442,7 +1491,7 @@ export default function ProductForm({ initialProduct, isEdit }: ProductFormProps
                 </p>
                 <button
                   type="button"
-                  onClick={handleAddStore}
+                  onClick={() => handleAddStore()}
                   style={{
                     display: 'inline-flex',
                     alignItems: 'center',
@@ -1484,7 +1533,7 @@ export default function ProductForm({ initialProduct, isEdit }: ProductFormProps
                       <input
                         type="text"
                         list="store-suggestions-list"
-                        placeholder="Ex: Nome do varejista ou loja..."
+                        placeholder="Ex: Amazon, Mercado Livre, Shopee, Petz..."
                         value={linkItem.store}
                         onChange={(e) => handleStoreChange(idx, 'store', e.target.value)}
                         style={{
@@ -1544,7 +1593,7 @@ export default function ProductForm({ initialProduct, isEdit }: ProductFormProps
                 <div style={{ marginTop: '6px' }}>
                   <button
                     type="button"
-                    onClick={handleAddStore}
+                    onClick={() => handleAddStore()}
                     style={{
                       display: 'inline-flex',
                       alignItems: 'center',
