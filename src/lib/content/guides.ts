@@ -305,13 +305,18 @@ export const GUIDES: GuideItem[] = [
     speciesTarget: 'Cães e Gatos',
     readingTimeMinutes: 8,
     publishedAt: '2026-09-18',
-    updatedAt: '2026-12-14',
+    updatedAt: '2026-12-22',
     author: DEFAULT_GUIDE_AUTHOR,
     coverImageUrl: '/uploads/guias/antioxidantes-bht-bha-vs-naturais-na-racao.webp',
     isFeatured: false,
     summary:
       'Ao virar o pacote de ração, muita gente trava nas siglas BHT e BHA no fim da lista de ingredientes. Explicamos por que toda ração seca precisa de antioxidantes, o que dizem o MAPA e a autoridade europeia (EFSA) para cães e gatos, quantas fórmulas no Brasil já usam tocoferóis e alecrim e como conservar pacotes naturais em casa.',
-    relatedProductSlugs: [],
+    relatedProductSlugs: [
+      'premier-formula-racas-medias-caes-adultos-sabor-frango',
+      'golden-formula-caes-adultos-frango-arroz',
+      'gato-adulto-castrado-cordeiro-e-aveia',
+      'premier-formula-gatos-castrados-frango',
+    ],
     sections: [
       {
         id: 'por-que-adicionar-antioxidantes',
@@ -383,9 +388,9 @@ export const GUIDES: GuideItem[] = [
         paragraphs: [
           'Os dados consolidados das 2.242 fichas oficiais publicadas no catálogo do PetRankings mostram que a migração para antioxidantes naturais avançou bastante nos últimos anos, mas ainda divide o mercado ao meio nas rações secas e caminha em ritmos diferentes para cães e gatos.',
           'Entre as rações secas para cães, as fórmulas com conservação 100% natural já são leve maioria: 51,7% (660 fichas naturais contra 616 sintéticas). Entre as rações secas para gatos, porém, os conservantes sintéticos ainda predominam: 57,7% usam BHT, BHA ou propilgalato (289 sintéticas contra 212 naturais).',
-          'No segmento Super Premium Natural e Grain-Free, a transição está praticamente concluída. Linhas como Biofresh, Guabi Natural, Fórmula Natural, Farmina N&D, PremieR Nattu e Quatree Supreme operam com 100% de suas fórmulas secas avaliadas estabilizadas com antioxidantes naturais.',
-          'Na prateleira Super Premium Convencional, o tutor precisa checar marca por marca, porque o preço alto não garante conservação natural. Hill\'s Science Diet, Purina Pro Plan, Equilíbrio Black e a grande maioria da linha PremieR já migraram para tocoferóis e alecrim; já marcas de grande giro como Royal Canin (80 de 80 fichas secas avaliadas no Brasil) e Farmina Cibau e Matisse mantêm antioxidantes sintéticos em suas receitas secas.',
-          'A maior surpresa recente está na categoria Premium Especial: linhas líderes de venda como GoldeN (62 de 64 fichas secas avaliadas já com antioxidantes naturais), Quatree Life e boa parte da linha Origens avançaram para conservação natural, enquanto outras opções populares intermediárias como GranPlus Menu e Monello (além de quase toda a faixa econômica) continuam usando BHT e BHA.',
+          'No segmento Super Premium Natural e Grain-Free, a transição está praticamente concluída. Linhas como Biofresh, Guabi Natural (como a Guabi Natural Gato Adulto Castrado Cordeiro e Aveia), Fórmula Natural, Farmina N&D, PremieR Nattu e Quatree Supreme operam com 100% de suas fórmulas secas avaliadas estabilizadas com antioxidantes naturais.',
+          'Na prateleira Super Premium Convencional, o tutor precisa checar marca por marca, porque o preço alto não garante conservação natural. Hill\'s Science Diet, Purina Pro Plan, Equilíbrio Black e a grande maioria da linha PremieR (incluindo a PremieR Formula Cães Adultos Porte Médio Frango e a PremieR Formula Gatos Castrados Frango) já migraram para tocoferóis e alecrim; já marcas de grande giro como Royal Canin (80 de 80 fichas secas avaliadas no Brasil) e Farmina Cibau e Matisse mantêm antioxidantes sintéticos em suas receitas secas.',
+          'A maior surpresa recente está na categoria Premium Especial: linhas líderes de venda como GoldeN (62 de 64 fichas secas avaliadas já com antioxidantes naturais, caso da GoldeN Formula Cães Adultos Frango & Arroz), Quatree Life e boa parte da linha Origens avançaram para conservação natural, enquanto outras opções populares intermediárias como GranPlus Menu e Monello (além de quase toda a faixa econômica) continuam usando BHT e BHA.',
         ],
         callout: {
           type: 'dica',

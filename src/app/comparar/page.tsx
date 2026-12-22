@@ -28,7 +28,7 @@ export async function generateMetadata({
       const name1 = ordered[0]?.commercialName;
       const name2 = ordered[1]?.commercialName;
       return {
-        title: `${name1} vs ${name2} — Comparativo Nutricional e Ingredientes | PetRankings`,
+        title: `${name1} vs ${name2} — Comparativo Nutricional e Ingredientes`,
         description: `Confronto bromatológico em Matéria Seca (MS), teores de proteína, gordura, cinzas minerais, antioxidantes e ingredientes entre ${name1} e ${name2}.`,
         alternates: {
           canonical: `${SITE_URL}/comparar?p1=${slugs[0]}&p2=${slugs[1]}`,
@@ -42,8 +42,8 @@ export async function generateMetadata({
     });
     return {
       title: product
-        ? `Comparar ${product.commercialName} com Outras Rações | PetRankings`
-        : 'Comparador de Rações: Confronto Nutricional em Matéria Seca | PetRankings',
+        ? `Comparar ${product.commercialName} com Outras Rações`
+        : 'Comparador de Rações: Confronto Nutricional em Matéria Seca',
       description: product
         ? `Selecione outro alimento para confrontar níveis de garantia em Matéria Seca, aditivos e composição de ${product.commercialName}.`
         : 'Compare até três rações para cães e gatos lado a lado.',
@@ -58,7 +58,7 @@ export async function generateMetadata({
   }
 
   return {
-    title: 'Comparador de Rações: Confronto Nutricional em Matéria Seca | PetRankings',
+    title: 'Comparador de Rações: Confronto Nutricional em Matéria Seca',
     description:
       'Compare até três rações para cães e gatos lado a lado. Análise bromatológica independente em Matéria Seca (MS), antioxidantes naturais, transgênicos e ordem dos ingredientes.',
     alternates: {

@@ -4,7 +4,7 @@ import FabricanteClient from './FabricanteClient';
 import { SITE_URL } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'Portal do Fabricante — Solicitação de Atualização Oficial | PetRankings',
+  title: 'Portal do Fabricante — Solicitação de Atualização Oficial',
   description:
     'Canal direto e transparente para fabricantes e responsáveis técnicos solicitarem atualização de páginas oficiais, novos lotes ou retificação de dados nutricionais.',
   alternates: {

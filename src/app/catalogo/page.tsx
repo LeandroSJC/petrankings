@@ -7,7 +7,7 @@ import { Database, ChevronRight } from 'lucide-react';
 import { SITE_URL } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'Catálogo Geral de Rações Analisadas — PetRankings',
+  title: 'Catálogo Geral de Rações Analisadas',
   description:
     'Consulte a análise nutricional em Matéria Seca (MS), ingredientes oficiais e índice de conformidade ABINPET do catálogo oficial de alimentos para cães e gatos.',
   alternates: {

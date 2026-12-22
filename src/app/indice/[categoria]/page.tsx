@@ -66,13 +66,13 @@ export async function generateMetadata({
   const config = CATEGORIAS_CONFIG[categoria];
 
   if (!config) {
-    return { title: 'Categoria Não Encontrada — PetRankings' };
+    return { title: 'Categoria Não Encontrada' };
   }
 
   const canonicalUrl = `${SITE_URL}/indice/${categoria}`;
 
   return {
-    title: `${config.title} — PetRankings`,
+    title: config.title,
     description: config.description,
     alternates: {
       canonical: canonicalUrl,

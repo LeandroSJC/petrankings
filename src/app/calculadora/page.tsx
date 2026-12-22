@@ -166,11 +166,28 @@ export default function CalculatorPage() {
                   fontSize: '0.92rem',
                   color: 'var(--text-body)',
                   lineHeight: 1.55,
-                  margin: 0,
+                  margin: '0 0 12px 0',
                 }}
               >
                 Estime a necessidade calórica diária em kcal, a porção em gramas por refeição, o tempo de rendimento do pacote e o custo diário real de alimentação com base no peso metabólico, escore corporal (WSAVA) e padrões da FEDIAF e NRC.
               </p>
+
+              <Link
+                href="/guias/quantidade-de-racao-para-caes-calcular-dose-diaria-evitar-sobrepeso"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  fontSize: '0.84rem',
+                  fontWeight: 700,
+                  color: 'var(--brand-forest-700)',
+                  textDecoration: 'none',
+                }}
+              >
+                <BookOpen size={15} aria-hidden="true" />
+                <span>Ver guia completo: tabela por peso e como calcular a dose diária para cães</span>
+                <ChevronRight size={14} aria-hidden="true" />
+              </Link>
             </div>
           </div>
         </section>

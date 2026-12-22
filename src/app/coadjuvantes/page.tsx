@@ -7,7 +7,7 @@ import ProductCard from '@/components/ProductCard';
 import { SITE_URL } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'Catálogo de Alimentos Coadjuvantes — PetRankings',
+  title: 'Catálogo de Alimentos Coadjuvantes',
   description:
     'Catálogo exclusivo de rações e alimentos com indicação veterinária específica (Renal, Urinário, Obesidade, Hepático). Sem nota comparativa de ranking geral.',
   alternates: {

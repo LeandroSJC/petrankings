@@ -32,14 +32,14 @@ export async function generateMetadata({ params }: GuidePageProps): Promise<Meta
 
   if (!guide) {
     return {
-      title: 'Estudo Não Encontrado — PetRankings',
+      title: 'Estudo Não Encontrado',
     };
   }
 
   const canonicalUrl = `${SITE_URL}/guias/${guide.slug}`;
 
   return {
-    title: `${guide.title} — PetRankings`,
+    title: guide.title,
     description: guide.summary,
     alternates: {
       canonical: canonicalUrl,

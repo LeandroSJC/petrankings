@@ -5,7 +5,7 @@ import { Shield, Cookie, ChevronRight } from 'lucide-react';
 import { SITE_URL } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'Política de Privacidade e Cookies | PetRankings',
+  title: 'Política de Privacidade e Cookies',
   description: 'Conheça nossa política de privacidade, uso de cookies e conformidade com a LGPD e GDPR no portal PetRankings.',
   alternates: {
     canonical: `${SITE_URL}/politica-de-privacidade`,

@@ -42,6 +42,7 @@ import { getFaixaVisual, formatarTermo } from '@/lib/formatters';
 import { normalizeIngredientsList, SITE_URL } from '@/lib/utils';
 import { findProductRedirect } from '@/lib/redirects';
 import { getGuidesForProduct } from '@/lib/content/guides';
+import { buildAmazonSearchUrl, AFFILIATE_DISCLOSURE_TEXT } from '@/lib/affiliates';
 
 function getSafeUrl(url?: string | null): string | null {
   if (!url) return null;
@@ -148,6 +149,11 @@ export async function generateMetadata({
       brand: true,
       editorialOpinion: true,
       frontLabelImageUrl: true,
+      legalCategory: true,
+      scoreTotal: true,
+      moistureMaxPct: true,
+      crudeProteinMinPct: true,
+      antioxidantType: true,
     },
   });
 
@@ -156,14 +162,34 @@ export async function generateMetadata({
     if (redirectSlug) {
       permanentRedirect(`/produto/${redirectSlug}`);
     }
-    return { title: 'Produto Não Encontrado — PetRankings' };
+    return { title: 'Produto Não Encontrado' };
   }
 
   const canonicalUrl = `${SITE_URL}/produto/${slug}`;
-  const title = `Avaliação Nutricional: ${product.commercialName} — PetRankings`;
-  const description =
-    product.editorialOpinion ||
-    `Avaliação técnica documental de ${product.commercialName}. Avaliação nutricional em Matéria Seca conforme parâmetros da ABINPET e MAPA.`;
+  const isCoadjuvante = product.legalCategory === 'ALIMENTO_COADJUVANTE';
+  const hasScore = !isCoadjuvante && typeof product.scoreTotal === 'number';
+  const proteinMS =
+    product.moistureMaxPct === 0
+      ? product.crudeProteinMinPct
+      : Number(
+          ((product.crudeProteinMinPct / Math.max(1, 100 - product.moistureMaxPct)) * 100).toFixed(1)
+        );
+  const proteinLabel = proteinMS.toFixed(1).replace('.', ',');
+  const antioxidantLabel =
+    product.antioxidantType === 'NATURAL'
+      ? 'antioxidantes naturais'
+      : product.antioxidantType === 'MISTO'
+        ? 'antioxidantes mistos'
+        : 'antioxidantes sintéticos';
+
+  const title = hasScore
+    ? `${product.commercialName} é boa? Nota ${product.scoreTotal}/100 e análise em Matéria Seca`
+    : `${product.commercialName}: ficha técnica e análise nutricional em Matéria Seca`;
+
+  const description = hasScore
+    ? `Nota ${product.scoreTotal}/100 para ${product.commercialName}: ${proteinLabel}% de proteína em Matéria Seca (MS), ${antioxidantLabel} e análise completa dos ingredientes oficiais.`
+    : product.editorialOpinion ||
+      `Ficha técnica de ${product.commercialName} (alimento coadjuvante): ${proteinLabel}% de proteína em Matéria Seca (MS), ${antioxidantLabel} e composição oficial completa.`;
 
   const ogImages = product.frontLabelImageUrl
     ? [
@@ -185,7 +211,7 @@ export async function generateMetadata({
     openGraph: {
       url: canonicalUrl,
       type: 'website',
-      title,
+      title: `${title} | PetRankings`,
       description,
       images: ogImages,
     },
@@ -499,8 +525,14 @@ export default async function ProductDetailPage({
   };
 
   const productGuides = getGuidesForProduct(product.slug, product.species, 2);
-  const hasAffiliateLinks = Boolean(product.affiliateLinks && product.affiliateLinks.length > 0);
-  const studiesSectionNumber = hasAffiliateLinks ? 6 : 5;
+  const validAffiliateLinks = (product.affiliateLinks || [])
+    .map((link) => ({
+      ...link,
+      safeTargetUrl: getSafeUrl(link.affiliateUrl || link.productUrl),
+    }))
+    .filter((link): link is typeof link & { safeTargetUrl: string } => Boolean(link.safeTargetUrl));
+  const amazonFallbackUrl = buildAmazonSearchUrl(product.commercialName, product.brand);
+  const studiesSectionNumber = 6;
 
   return (
     <>
@@ -1277,53 +1309,80 @@ export default async function ProductDetailPage({
           </section>
 
           {/* ONDE ENCONTRAR / AFILIADOS (SE DISPONÍVEL) */}
-          {product.affiliateLinks && product.affiliateLinks.length > 0 && (
-            <section
-              id="onde-comprar"
-              className="dossier-card"
-              style={{ scrollMarginTop: 'calc(var(--header-height) + 16px)' }}
-            >
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
-                <Store size={20} color="var(--brand-forest-700)" />
-                <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.15rem', fontWeight: 800, color: 'var(--brand-forest-900)', margin: 0 }}>
-                  5. Onde encontrar este produto
-                </h2>
-              </div>
-              <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '16px' }}>
-                Consulte disponibilidade e ofertas nos grandes varejistas e lojas parceiras:
-              </p>
+          <section
+            id="onde-comprar"
+            className="dossier-card"
+            style={{ scrollMarginTop: 'calc(var(--header-height) + 16px)' }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
+              <Store size={20} color="var(--brand-forest-700)" />
+              <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.15rem', fontWeight: 800, color: 'var(--brand-forest-900)', margin: 0 }}>
+                5. Onde encontrar este produto
+              </h2>
+            </div>
+            <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '16px' }}>
+              {validAffiliateLinks.length > 0
+                ? 'Consulte disponibilidade e ofertas nos grandes varejistas e lojas parceiras:'
+                : 'Pesquise disponibilidade e ofertas atualizadas deste produto na Amazon Brasil:'}
+            </p>
 
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
-                {product.affiliateLinks.map((link) => {
-                  const safeTargetUrl = getSafeUrl(link.affiliateUrl || link.productUrl);
-                  if (!safeTargetUrl) return null;
-                  return (
-                    <a
-                      key={link.id}
-                      href={safeTargetUrl}
-                      target="_blank"
-                      rel="nofollow noopener sponsored"
-                      style={{
-                        display: 'inline-flex',
-                        alignItems: 'center',
-                        gap: '8px',
-                        padding: '10px 18px',
-                        borderRadius: 'var(--radius-sm)',
-                        backgroundColor: 'var(--brand-forest-900)',
-                        color: '#ffffff',
-                        fontSize: '0.88rem',
-                        fontWeight: 700,
-                        textDecoration: 'none',
-                      }}
-                    >
-                      <span>Ver na {link.store}</span>
-                      <ExternalLink size={14} />
-                    </a>
-                  );
-                })}
-              </div>
-            </section>
-          )}
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
+              {validAffiliateLinks.length > 0 ? (
+                validAffiliateLinks.map((link) => (
+                  <a
+                    key={link.id}
+                    href={link.safeTargetUrl}
+                    target="_blank"
+                    rel="sponsored nofollow noopener noreferrer"
+                    data-umami-event="clique-afiliado"
+                    data-umami-event-loja={link.store}
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '8px',
+                      padding: '10px 18px',
+                      borderRadius: 'var(--radius-sm)',
+                      backgroundColor: 'var(--brand-forest-900)',
+                      color: '#ffffff',
+                      fontSize: '0.88rem',
+                      fontWeight: 700,
+                      textDecoration: 'none',
+                    }}
+                  >
+                    <span>Ver na {link.store}</span>
+                    <ExternalLink size={14} />
+                  </a>
+                ))
+              ) : (
+                <a
+                  href={amazonFallbackUrl}
+                  target="_blank"
+                  rel="sponsored nofollow noopener noreferrer"
+                  data-umami-event="clique-afiliado"
+                  data-umami-event-loja="amazon-auto"
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '8px',
+                    padding: '10px 18px',
+                    borderRadius: 'var(--radius-sm)',
+                    backgroundColor: 'var(--brand-forest-900)',
+                    color: '#ffffff',
+                    fontSize: '0.88rem',
+                    fontWeight: 700,
+                    textDecoration: 'none',
+                  }}
+                >
+                  <span>Buscar na Amazon</span>
+                  <ExternalLink size={14} />
+                </a>
+              )}
+            </div>
+
+            <p style={{ fontSize: '0.76rem', color: 'var(--text-subtle)', marginTop: '14px', marginBottom: 0, lineHeight: 1.45 }}>
+              {AFFILIATE_DISCLOSURE_TEXT}
+            </p>
+          </section>
 
           {/* ESTUDOS E CONFRONTOS TÉCNICOS RELACIONADOS */}
           {productGuides.allGuides.length > 0 && (

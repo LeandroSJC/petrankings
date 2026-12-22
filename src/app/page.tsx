@@ -20,7 +20,9 @@ import FaqAccordion from '@/components/FaqAccordion';
 import { SITE_URL } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'PetRankings — Observatório Independente de Nutrição Pet no Brasil',
+  title: {
+    absolute: 'PetRankings — Observatório Independente de Nutrição Pet no Brasil',
+  },
   description:
     'Estudos técnicos comparativos, duelos de marcas, análises bromatológicas em Matéria Seca (MS) e catálogo de fichas técnicas oficiais de alimentos para cães e gatos.',
   alternates: {
@@ -208,6 +210,13 @@ export default async function HomePage() {
               <Link href="/calculadora" className="home-hero-quick-pill">
                 <Calculator size={14} color="var(--brand-forest-700)" aria-hidden="true" />
                 <span>Calculadora de Porção</span>
+              </Link>
+              <Link
+                href="/guias/quantidade-de-racao-para-caes-calcular-dose-diaria-evitar-sobrepeso"
+                className="home-hero-quick-pill"
+              >
+                <TrendingUp size={14} color="var(--brand-forest-700)" aria-hidden="true" />
+                <span>Guia de Quantidade Diária</span>
               </Link>
             </div>
           </div>
