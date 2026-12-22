@@ -575,7 +575,7 @@ export default async function HomePage() {
               Os 4 pilares da avaliação nutricional PetRankings
             </h2>
             <p style={{ fontSize: '0.94rem', color: 'var(--text-body)', lineHeight: 1.55, margin: 0 }}>
-              Nosso motor determinístico analisa cada produto sob quatro critérios objetivos, sem opiniões subjetivas ou influência comercial.
+              Nosso sistema de avaliação analisa cada produto sob quatro critérios objetivos, sem opiniões subjetivas ou influência comercial.
             </p>
           </div>
 
