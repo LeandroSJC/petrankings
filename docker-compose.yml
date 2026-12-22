@@ -103,6 +103,7 @@ services:
       - ADMIN_GATE_KEY=${ADMIN_GATE_KEY}
       - RESEND_API_KEY=${RESEND_API_KEY:-}
       - EMAIL_FROM=${EMAIL_FROM:-PetRankings <onboarding@resend.dev>}
+      - AMAZON_AFFILIATE_TAG=${AMAZON_AFFILIATE_TAG:-petrankings-20}
     depends_on:
       postgres:
         condition: service_healthy

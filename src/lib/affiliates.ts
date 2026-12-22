@@ -6,7 +6,7 @@
 export const AMAZON_AFFILIATE_TAG = (
   process.env.AMAZON_AFFILIATE_TAG ||
   process.env.NEXT_PUBLIC_AMAZON_AFFILIATE_TAG ||
-  ''
+  'petrankings-20'
 ).trim();
 
 export const AFFILIATE_DISCLOSURE_TEXT =
