@@ -10,11 +10,23 @@ import { SITE_URL } from '@/lib/utils';
 interface CategoriaConfig {
   title: string;
   species: 'CAO' | 'GATO';
-  lifeStages: string[];
+  lifeStages?: string[];
   description: string;
 }
 
 const CATEGORIAS_CONFIG: Record<string, CategoriaConfig> = {
+  'caes': {
+    title: 'Guia Nutricional: Cães — Alimentos Completos',
+    species: 'CAO',
+    description:
+      'Classificação técnica e determinística de alimentos completos para cães baseada na avaliação nutricional em Matéria Seca (MS) e parâmetros do Manual ABINPET (11ª Edição).',
+  },
+  'gatos': {
+    title: 'Guia Nutricional: Gatos — Alimentos Completos',
+    species: 'GATO',
+    description:
+      'Classificação técnica e determinística de alimentos completos para gatos baseada na avaliação nutricional em Matéria Seca (MS), moderação mineral e parâmetros do Manual ABINPET (11ª Edição).',
+  },
   'caes-adultos': {
     title: 'Guia Nutricional: Cães Adultos — Alimentos Secos',
     species: 'CAO',
@@ -92,7 +104,7 @@ export default async function CategoriaPage({
         isPublished: true,
         legalCategory: 'ALIMENTO_COMPLETO',
         species: config.species,
-        lifeStage: { in: config.lifeStages },
+        ...(config.lifeStages ? { lifeStage: { in: config.lifeStages } } : {}),
       },
       include: {
         affiliateLinks: {
