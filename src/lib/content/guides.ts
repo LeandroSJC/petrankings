@@ -14101,7 +14101,7 @@ export const GUIDES: GuideItem[] = [
       updatedAt: '2026-12-17',
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl: '/uploads/guias/whiskas-vs-golden-gatos-castrados.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'No supermercado ou no pet shop, o pacote roxo da Whiskas e o pacote preto da GoldeN disputam o carrinho de quem tem gato castrado. Colocamos as fichas oficiais das duas marcas lado a lado na Matéria Seca (MS) para explicar o abismo técnico entre a GoldeN Gatos Castrados (90 pontos, Nível Ouro) e a Whiskas Gatos Castrados (35 a 42 pontos, Sob Observação).',
       relatedProductSlugs: [
@@ -14320,6 +14320,177 @@ export const GUIDES: GuideItem[] = [
         text: 'Veja a ficha técnica completa em Matéria Seca (MS), o extrato pilar a pilar e a custódia oficial de centenas de rações para gatos castrados no Brasil.',
         buttonText: 'Ver Ranking de Rações para Gatos',
         buttonUrl: '/indice/gatos',
+      },
+    },
+    {
+      slug: 'formula-natural-pro-vs-origens-natural-caes-adultos',
+      title: 'Fórmula Natural Pro vs Origens Natural para cães: Vale pagar mais caro?',
+      subtitle:
+        'Confronto em Matéria Seca (MS) entre as duas linhas naturais e sem transgênicos da Adimax para cães adultos de portes médio e grande.',
+      cluster: 'Duelo de Marcas',
+      speciesTarget: 'Cães',
+      readingTimeMinutes: 8,
+      publishedAt: '2026-12-22',
+      updatedAt: '2026-12-22',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl: '/uploads/guias/formula-natural-pro-vs-origens-natural-caes-adultos.webp',
+      isFeatured: true,
+      summary:
+        'Comparamos os rótulos oficiais da Fórmula Natural Pro (85 pontos, Nível Prata) e da Origens Natural (78 pontos, Nível Prata) para cães adultos de porte médio e grande: onde estão os 7 pontos de diferença, por que uma usa farinha de carne e ossos bovina, a diferença no ômega-3 e o suporte articular.',
+      relatedProductSlugs: [
+        'formula-natural-pro-caes-adultos-portes-medio-e-grande',
+        'origens-premium-especial-natural-caes-adultos-portes-medio-e-grande-sabor-frango-e-arroz',
+      ],
+      sections: [
+        {
+          id: 'duelo-dentro-da-mesma-fabrica',
+          heading: '1. Duas linhas naturais da mesma fábrica: Onde cada uma se encaixa',
+          paragraphs: [
+            'Muita gente não percebe na prateleira do pet shop, mas a Fórmula Natural Pro e a Origens Natural saem da mesma fabricante brasileira: a Adimax. As duas prometem uma proposta muito parecida na frente da embalagem, com antioxidantes 100% naturais e zero ingredientes transgênicos, mas ocupam degraus diferentes de categoria e preço.',
+            'A Fórmula Natural Super Premium Pro Cães Adultos Portes Médio e Grande Sabor Frango e Batata-doce atua na faixa Super Premium Natural. Já a Origens Premium Especial Natural Cães Adultos Portes Médio e Grande Sabor Frango e Arroz foi pensada para entregar um rótulo limpo na faixa intermediária (Premium Especial).',
+            'Ambas são registradas no Ministério da Agricultura e Pecuária (MAPA) como "Alimento Completo para Cães", seguindo a IN MAPA nº 30/2009 e a ordem decrescente de ingredientes exigida pela IN MAPA nº 22/2009. Quando colocamos as duas fichas oficiais lado a lado no Motor V5 do PetRankings, a diferença final é de apenas 7 pontos: 85 contra 78, ambas em Nível Prata.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'Mesmo patamar de transparência nas duas embalagens',
+            text: 'Tanto a Fórmula Natural Pro quanto a Origens Natural somam 15 de 15 pontos no pilar de Transparência e Atributos do Motor V5: usam antioxidantes naturais (tocoferóis, alecrim, chá verde e hortelã), não têm transgênicos (sem símbolo "T") e declaram ômega-3 e prebióticos.',
+          },
+        },
+        {
+          id: 'confronto-materia-seca-motor-v5',
+          heading: '2. Níveis de garantia em Matéria Seca (MS) e extrato no Motor V5',
+          paragraphs: [
+            'Como as duas rações declaram umidade máxima de 10% (o que deixa 90% de Matéria Seca útil), a conversão para MS é direta e permite comparar o que realmente nutre o cão.',
+            'Os números básicos ficam surpreendentemente próximos: a Fórmula Natural Pro entrega 27,78% MS de proteína e 13,33% MS de gordura, contra 26,67% MS de proteína e 12,22% MS de gordura na Origens Natural. Ambas superam com folga os mínimos de 18,0% MS de proteína e 5,5% MS de gordura definidos pela 11ª Edição do Manual ABINPET para cães adultos.',
+            'Nas cinzas (Matéria Mineral), a Fórmula Natural Pro fica em 9,44% MS (8,5% MN), enquanto a Origens Natural encosta no teto de 10,00% MS (9,0% MN). Como ambas ficam acima do patamar Low Ash (8,5% MS) para cães, as duas perdem 5 pontos no primeiro pilar e empatam em 35/40.',
+            'No equilíbrio entre cálcio e fósforo, outro empate técnico: as duas declaram piso de 0,80% MN de cálcio para 0,80% MN de fósforo (relação Ca:P de 1,00:1 no mínimo, chegando a 2,25:1 na Fórmula Natural Pro e 2,38:1 na Origens Natural no teto), somando 10/20 nesse pilar. Toda a diferença de 7 pontos no placar final (85 contra 78) nasce na lista de ingredientes.',
+          ],
+          table: {
+            caption: 'Confronto oficial em Matéria Seca (MS) e pontuação no Motor V5 | PetRankings',
+            headers: [
+              'Nutriente / Parâmetro',
+              'Fórmula Natural Pro',
+              'Origens Natural',
+              'Referência ABINPET (Cães Adultos)',
+            ],
+            rows: [
+              ['Pontuação Motor V5 (0 a 100)', '85 pontos (Nível Prata)', '78 pontos (Nível Prata)', 'Avaliação determinística em 4 pilares'],
+              ['Proteína Bruta (Mínima)', '27,78% MS (25,0% MN)', '26,67% MS (24,0% MN)', 'Mínimo de 18,00% MS'],
+              ['Extrato Etéreo / Gorduras (Mínimo)', '13,33% MS (12,0% MN)', '12,22% MS (11,0% MN)', 'Mínimo de 5,50% MS'],
+              ['Matéria Fibrosa (Máxima)', '4,44% MS (4,0% MN)', '5,00% MS (4,5% MN)', 'Sem mínimo fixo (saúde intestinal)'],
+              ['Matéria Mineral / Cinzas (Máxima)', '9,44% MS (8,5% MN)', '10,00% MS (9,0% MN)', 'Quanto menor, menor a fração óssea'],
+              ['Cálcio Declarado (Mín. a Máx.)', '0,89% a 2,00% MS', '0,89% a 2,11% MS', 'Mínimo de 0,50% MS'],
+              ['Fósforo Declarado (Mínimo)', '0,89% MS (0,80% MN)', '0,89% MS (0,80% MN)', 'Mínimo de 0,40% MS'],
+              ['Relação Cálcio:Fósforo (Ca:P)', '1,00:1 a 2,25:1', '1,00:1 a 2,38:1', 'Faixa de tolerância (1,0:1 a 2,0:1)'],
+              ['Sódio Declarado (Mínimo)', '0,24% MS (0,22% MN)', '0,22% MS (0,20% MN)', 'Mínimo de 0,08% MS'],
+              ['Ômega-3 Garantido (Mínimo)', '0,22% MS (0,20% MN)', '0,22% MS (0,20% MN)', 'Qualidade varia pela fonte (peixe vs linhaça)'],
+              ['Sistema de Conservação', '100% Natural (tocoferóis/alecrim)', '100% Natural (tocoferóis/alecrim)', 'Estabilidade das gorduras'],
+              ['Presença de Transgênicos (OGM)', 'Não (sem símbolo T)', 'Não (sem símbolo T)', 'Livre de OGM acima de 1%'],
+            ],
+          },
+          callout: {
+            type: 'atencao',
+            title: 'Onde estão exatamente os 7 pontos de vantagem da Fórmula Natural Pro?',
+            text: 'As duas empatam em Matéria Seca (35/40), Ca:P (10/20) e Transparência (15/15). A Fórmula Natural Pro abre os 7 pontos no pilar de Ingredientes (25/25 contra 18/25) porque abre com farinha de vísceras de aves e batata-doce, enquanto a Origens Natural abre com farinha de carne e ossos bovina.',
+          },
+        },
+        {
+          id: 'ordem-ingredientes-carne-ossos-vs-visceras',
+          heading: '3. O segredo do primeiro ingrediente: Vísceras de aves contra carne e ossos bovina',
+          paragraphs: [
+            'Quem olha o nome "Origens Natural Sabor Frango e Arroz" na frente da embalagem tende a achar que o ingrediente principal é frango. Pela lista oficial no verso, o primeiro item em maior peso é farinha de carne e ossos de bovino, seguida por farinha de vísceras de aves em segundo lugar, óleo de aves em terceiro e quirera de arroz em quarto.',
+            'A farinha de carne e ossos bovina é uma fonte proteica animal legal e nutritiva, mas carrega mais osso moído do que a farinha de vísceras de aves, o que explica por que as cinzas da Origens Natural sobem para 10,00% MS e o teto de cálcio chega a 2,11% MS. No Motor V5, ela pontua 8 pontos como primeiro ingrediente, contra 15 pontos da farinha de vísceras de aves.',
+            'Na Fórmula Natural Pro, o primeiro ingrediente é farinha de vísceras de aves e o segundo é farinha de batata-doce, seguidos por grão de sorgo, farelo de trigo e quirera de arroz. Essa combinação garante 25/25 no pilar de Ingredientes e cinzas um pouco mais contidas (9,44% MS). Vale notar que nenhuma das duas é Grain-Free: ambas utilizam sorgo, farelo de trigo e quirera de arroz como fontes de carboidrato.',
+          ],
+        },
+        {
+          id: 'omega-3-articulacoes-e-aditivos-funcionais',
+          heading: '4. Ômega-3, articulações, dentes e intestino: O que justifica a diferença de preço',
+          paragraphs: [
+            'Nos níveis de garantia, as duas rações declaram exatamente o mesmo 0,22% MS (0,20% MN) de ômega-3, mas a origem desse nutriente muda muito na prática. A Fórmula Natural Pro inclui óleo refinado de peixe (além de grão de linhaça), entregando EPA e DHA prontos para pele, pelagem e ação anti-inflamatória. A Origens Natural usa apenas grão de linhaça, uma fonte vegetal (ALA) que o organismo do cão converte em EPA e DHA com baixa eficiência.',
+            'O segundo diferencial real para cães de portes médio e grande está nas articulações: a Fórmula Natural Pro declara sulfato de glicosamina (0,03%) e colágeno hidrolisado (0,05%), ingredientes que auxiliam na manutenção das cartilagens de cães mais pesados. A Origens Natural não traz glicosamina nem colágeno na composição.',
+            'No cuidado bucal e digestivo, a Origens Natural surpreende positivamente: ela traz os mesmos 0,10% de hexametafosfato de sódio (contra tártaro) e 0,04% de extrato de yucca (para reduzir o cheiro das fezes) encontrados na Fórmula Natural Pro, somados a minerais orgânicos (zinco, selênio e manganês), parede celular de levedura, FOS, GOS e vegetais desidratados (maçã, cenoura e espinafre). Já a Fórmula Natural Pro trabalha com inulina, parede celular de levedura e levedura de cana-de-açúcar autolisada.',
+          ],
+          callout: {
+            type: 'dica',
+            title: 'Atenção para cães sensíveis à proteína bovina',
+            text: 'Se o seu cão tem histórico de coceira ou sensibilidade alimentar à carne bovina, confira sempre o primeiro ingrediente: mesmo sendo vendida como "Sabor Frango e Arroz", a Origens Natural tem farinha de carne e ossos de bovino como base principal.',
+          },
+        },
+        {
+          id: 'veredito-pratico-qual-escolher',
+          heading: '5. Veredito prático: Quando vale pagar mais pela Fórmula Natural Pro?',
+          paragraphs: [
+            'Pagar a diferença pela Fórmula Natural Pro (85 pontos, Nível Prata) faz sentido claro em três situações: se você tem um cão de porte médio ou grande que se beneficia de glicosamina e colágeno hidrolisado para as articulações, se busca ômega-3 de origem marinha (óleo refinado de peixe) para pele e pelagem, ou se prefere evitar farinha de carne e ossos bovina no topo da fórmula.',
+            'Por outro lado, a Origens Natural (78 pontos, Nível Prata) entrega um dos conjuntos mais competitivos da faixa Premium Especial no Brasil. Para cães adultos saudáveis sem restrição à proteína bovina, ela mantém conservação 100% natural, ausência total de transgênicos, proteína alta (26,67% MS), hexametafosfato de sódio contra tártaro, extrato de yucca, prebióticos (FOS e GOS) e minerais orgânicos por um valor geralmente menor no pacote.',
+            'Antes de decidir apenas pelo preço do saco, vale calcular quanto cada opção custa por dia de acordo com o peso real do seu cão na calculadora do site. Se for trocar de uma linha para a outra, faça a transição gradual em 7 a 10 dias misturando porções crescentes da ração nova para evitar fezes moles.',
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: 'Por que a Fórmula Natural Pro tira 85 pontos e a Origens Natural tira 78 no PetRankings?',
+          a: 'As duas empatam em Matéria Seca (35/40), relação cálcio:fósforo (10/20) e Transparência (15/15). A diferença de 7 pontos vem exclusivamente do pilar de Ingredientes: a Fórmula Natural Pro soma 25/25 com farinha de vísceras de aves e farinha de batata-doce no topo, enquanto a Origens Natural soma 18/25 por abrir com farinha de carne e ossos de bovino.',
+        },
+        {
+          q: 'A Origens Natural Frango e Arroz tem carne bovina na composição?',
+          a: 'Sim. Apesar do sabor destacado na embalagem ser Frango e Arroz, o primeiro ingrediente declarado no rótulo oficial é farinha de carne e ossos de bovino, seguida por farinha de vísceras de aves em segundo lugar. Isso não a torna insegura para cães saudáveis, mas é um ponto importante para pets com alergia à proteína bovina.',
+        },
+        {
+          q: 'Qual das duas é melhor para pele, pelagem e articulações de cães grandes?',
+          a: 'A Fórmula Natural Pro leva vantagem direta nesses dois pontos: inclui óleo refinado de peixe (fonte direta de EPA e DHA para pele e pelo, enquanto a Origens Natural usa apenas linhaça) e declara sulfato de glicosamina (0,03%) e colágeno hidrolisado (0,05%) para suporte articular.',
+        },
+        {
+          q: 'Alguma das duas rações é livre de grãos (Grain-Free)?',
+          a: 'Não. Embora sejam livres de transgênicos e de conservantes artificiais, as duas fórmulas utilizam cereais em sua composição, como grão de sorgo, farelo de trigo e quirera de arroz.',
+        },
+      ],
+      conclusion:
+        'No confronto entre as duas linhas naturais da Adimax para cães adultos de portes médio e grande, a Fórmula Natural Pro (85 pontos, Nível Prata) justifica o investimento extra pela base sem farinha de ossos bovina, presença de óleo refinado de peixe (EPA/DHA) e inclusão de glicosamina e colágeno hidrolisado para as articulações. A Origens Natural (78 pontos, Nível Prata) continua sendo uma escolha forte para quem quer economizar sem abrir mão de antioxidantes naturais, zero transgênicos, hexametafosfato de sódio, yucca e minerais orgânicos.',
+      references: [
+        {
+          title: 'Ficha Técnica Oficial: Fórmula Natural Super Premium Pro Cães Adultos Portes Médio e Grande Sabor Frango e Batata-doce',
+          institution: 'Adimax Indústria e Comércio de Alimentos Ltda.',
+          type: 'rotulagem',
+          url: 'https://adimax.com.br/produto/formula-natural-pro-caes-adultos-portes-medio-e-grande/',
+          details:
+            'Níveis de garantia em 10,0% de umidade máxima (25% PB, 12% EE, 4% FB, 8,5% MM, Ca 0,8% a 1,8%, P 0,8%, Na 0,22%, Ômega-3 0,20%), óleo refinado de peixe, glicosamina (0,03%), colágeno hidrolisado (0,05%), antioxidantes naturais e ausência de transgênicos custodiados no PetRankings',
+        },
+        {
+          title: 'Ficha Técnica Oficial: Origens Premium Especial Natural Cães Adultos Portes Médio e Grande Sabor Frango e Arroz',
+          institution: 'Adimax Indústria e Comércio de Alimentos Ltda.',
+          type: 'rotulagem',
+          url: 'https://adimax.com.br/produto/origens-premium-especial-natural-caes-adultos-portes-medio-e-grande-sabor-frango-e-arroz/',
+          details:
+            'Níveis de garantia em 10,0% de umidade máxima (24% PB, 11% EE, 4,5% FB, 9% MM, Ca 0,8% a 1,9%, P 0,8%, Na 0,20%, Ômega-3 0,20%), farinha de carne e ossos bovina, hexametafosfato de sódio (0,10%), antioxidantes naturais e ausência de transgênicos custodiados no PetRankings',
+        },
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details: 'Conversão para Matéria Seca (MS), mínimos nutricionais para cães adultos, relação cálcio:fósforo e tetos seguros de cinzas',
+        },
+        {
+          title: 'Instruções Normativas MAPA nº 22/2009 e nº 30/2009',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal',
+          details: 'Ordem decrescente de ingredientes na rotulagem e padrões oficiais de alimentos completos para cães adultos',
+        },
+        {
+          title: 'Decreto Federal nº 4.680, de 24 de abril de 2003',
+          institution: 'Presidência da República (Brasil)',
+          type: 'regulamento',
+          url: 'https://www.planalto.gov.br/ccivil_03/decreto/2003/d4680.htm',
+          details: 'Direito à informação e dispensa do símbolo "T" em alimentos livres de organismos geneticamente modificados (OGM) acima de 1%',
+        },
+      ],
+      callToAction: {
+        title: 'Compare Fórmula Natural Pro, Origens Natural e outras marcas no Ranking de Cães',
+        text: 'Consulte a ficha completa em Matéria Seca (MS), o extrato dos 4 pilares do Motor V5 e os filtros por antioxidantes naturais e ausência de transgênicos.',
+        buttonText: 'Ver Ranking de Rações para Cães',
+        buttonUrl: '/indice/caes',
       },
     },
   ];
