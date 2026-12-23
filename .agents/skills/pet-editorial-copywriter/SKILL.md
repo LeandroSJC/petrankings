@@ -64,9 +64,9 @@ Ao redigir ou revisar artigos, guias, pareceres editoriais e análises comparati
 8. **Proliferação Artificial de Travessões (`—` / em-dashes):**
    - ❌ *"O fósforo — mineral essencial para a estrutura óssea — precisa estar rigorosamente dosado."*
    - ✅ Use vírgulas, parênteses ou orações curtas: *"O fósforo, mineral essencial para a estrutura óssea, precisa estar controlado."*
-9. **Jargões Agroindustriais Incompatíveis com o Tutor:**
-   - ❌ *"sacaria"*, *"desensacamento"*, *"palatabilizante peletizado"*.
-   - ✅ *"embalagem/pacote/saco"*, *"hidrolisado de fígado para aroma natural"*.
+9. **Jargões Agroindustriais e Termos Internos de Engenharia Incompatíveis com o Tutor:**
+   - ❌ *"sacaria"*, *"desensacamento"*, *"palatabilizante peletizado"*, *"Motor V5"*, *"Motor Determinístico"*, *"Motor Determinístico V5"*, *"V5"*.
+   - ✅ *"embalagem/pacote/saco"*, *"hidrolisado de fígado para aroma natural"*, *"avaliação do PetRankings"*, *"pontuação do PetRankings"*, *"Nota PetRankings"*, *"sistema de avaliação"*.
 10. **Preservação Estrita dos Fatos (Tolerância Zero a Invenção):**
     - A humanização atua estritamente na forma, ritmo e clareza da linguagem. **Nunca** adicione dados, percentuais, números, nomes de conservantes ou ingredientes que não constem na ficha técnica oficial do fabricante ou nas normas da ABINPET/MAPA.
 
@@ -240,7 +240,7 @@ export interface GuideReference {
 Before proposing or publishing any study/guide in `src/lib/content/guides.ts`, verify all 8 gates:
 1. **Ineditismo:** Checked against all existing entries in `src/lib/content/guides.ts` (zero topic/nutrient repetition).
 2. **Capa:** `scripts/gerar-capas-duelo.js` for duels; zero text in photos; 5-post breed rotation respected.
-3. **Anti-Slop & Humanizer:** Zero *not X but Y*, zero one-line closers, zero em-dashes (`—`), zero staged run-ups, zero industrial jargon (*"sacaria"*).
+3. **Anti-Slop & Humanizer:** Zero *not X but Y*, zero one-line closers, zero em-dashes (`—`), zero staged run-ups, zero industrial jargon (*"sacaria"*) and zero internal engineering jargon (*"Motor V5"*, *"Motor Determinístico"*).
 4. **Humanização:** Opens from a real tutor dilemma; paragraphs max 2–4 lines.
 5. **Tradução Prática Imediata:** Every technical term translated into daily pet impact.
 6. **Fidelidade de Citações (`relatedProductSlugs`):** Only products explicitly analyzed in the text; if `[]`, zero `rotulagem` entries in `references`.
