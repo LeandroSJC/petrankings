@@ -6,6 +6,8 @@ import prisma from '@/lib/prisma';
 import ProductCard from '@/components/ProductCard';
 import { SITE_URL } from '@/lib/utils';
 
+export const revalidate = 60;
+
 export const metadata: Metadata = {
   title: 'Catálogo de Alimentos Coadjuvantes',
   description:
