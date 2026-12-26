@@ -107,4 +107,5 @@ services:
 - [ ] Uploaded filename generated with `crypto.randomUUID()` to prevent path traversal.
 - [ ] Product images rendered with responsive width/height and `loading="lazy"` (except above-the-fold hero images with `priority`).
 - [ ] Uploads stored persistently under `/public/uploads/` with Docker volume backup.
+- [ ] Product packshots MUST show a **clean single-unit front packaging** (1 bag, 1 can, or 1 individual pouch) — never multi-pack/kit bundles (*"2 pacotes"*, *"Kit com X"*, *"Leve Mais, Pague Menos"*), back labels, or promotional/lifestyle banners. Visually verify batch downloads (e.g. via contact sheet) before pushing to production.
 - [ ] Broken images audited routinely via `npm run auditar:imagens` (`scripts/auditar-e-reparar-imagens.ts`).

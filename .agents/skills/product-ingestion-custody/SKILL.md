@@ -28,7 +28,9 @@ This skill documents the end-to-end ingestion and evidence custody workflow of *
 3. **HTML Custody & SHA-256 Hash:** Saves the raw HTML snapshot under `public/uploads/` (never indexed thanks to `X-Robots-Tag: noindex, nofollow` in `next.config.mjs`) and records `sourceDocumentUrl`, `labelCollectionDate`, and optional `sourceArchiveUrl` (Wayback Machine).
 4. **Deterministic Parsing (`src/lib/html-product-parser`):** Extracts guaranteed analysis levels (MN), top ingredients in descending order, GMO declarations, and antioxidant type directly from the official HTML.
    - **Zero Fabrication Rule:** Any nutrient not explicitly declared by the manufacturer MUST remain `null` (never estimated or defaulted).
-5. **Packshot Processing (`sharp`):** Downloads the official product packaging image, strips EXIF, trims borders, and saves optimized WebP under `public/uploads/` (`frontLabelImageUrl`). Prefix a URL with `*` in `urls_cadastro.txt` to prefer the 2nd image, or pass `--skip-images` to skip download.
+5. **Packshot Processing (`sharp`) — Regra Obrigatória de Embalagem Unitária Limpa:** Downloads the official product packaging image, strips EXIF, trims borders, and saves optimized WebP under `public/uploads/` (`frontLabelImageUrl`). Prefix a URL with `*` in `urls_cadastro.txt` to prefer the 2nd image, or pass `--skip-images` to skip download.
+   - **Proibição de Imagens de Lote/Kit/Banner:** Sempre selecionar a foto **frontal de embalagem unitária limpa** (1 saco, 1 lata ou 1 sachê/pacote individual). É proibido usar fotos de lote/combo (*"2 pacotes"*, *"Kit com X"*, *"Leve Mais, Pague Menos"*, múltiplas latas/sacos empilhados), verso de embalagem ou banners promocionais/lifestyle com frases de marketing.
+   - **Inspeção Visual Obrigatória em Lotes:** Ao cadastrar lotes de produtos (especialmente a partir de e-commerces com múltiplas variações de peso/kit na galeria), gerar uma grade visual (*contact sheet*) e inspecionar todos os packshots WebP antes de dar `git push` / sincronizar com a VPS, substituindo imediatamente qualquer imagem de lote ou banner por sua versão unitária limpa.
 6. **Motor V5 Scoring (`src/lib/audit-engine`):** Computes `scoreTotal` (0–100), `classificationTier`, `scoreBreakdown`, and editorial opinion — keeping `ALIMENTO_COADJUVANTE` products without a competitive score (`scoreTotal: null`).
 
 ## 3. Data Integrity & Naming Rules
@@ -42,5 +44,5 @@ This skill documents the end-to-end ingestion and evidence custody workflow of *
 - [ ] `sourceUrl` points to the exact official manufacturer page (or verified retail ficha when applicable).
 - [ ] HTML snapshot saved under `public/uploads/` and excluded from Google indexing.
 - [ ] Undeclared nutritional fields remain `null` (zero invention).
-- [ ] Packshot image loads cleanly and passes `npm run auditar:imagens`.
+- [ ] Packshot image is a **clean single-unit front packaging photo** (no multi-pack/kit bundles, no *"Leve Mais, Pague Menos"*, no promo banners, no back-of-pack), visually verified before syncing to VPS, and passes `npm run auditar:imagens`.
 - [ ] `ALIMENTO_COADJUVANTE` products have `scoreTotal: null`.
