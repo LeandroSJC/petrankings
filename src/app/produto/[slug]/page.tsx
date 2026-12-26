@@ -167,7 +167,9 @@ export async function generateMetadata({
 
   const canonicalUrl = `${SITE_URL}/produto/${slug}`;
   const isCoadjuvante = product.legalCategory === 'ALIMENTO_COADJUVANTE';
-  const hasScore = !isCoadjuvante && typeof product.scoreTotal === 'number';
+  const isComplementarMeta = product.legalCategory === 'ALIMENTO_COMPLEMENTAR';
+  const semNiveisMeta = isComplementarMeta && product.crudeProteinMinPct <= 0;
+  const hasScore = !isCoadjuvante && !isComplementarMeta && typeof product.scoreTotal === 'number';
   const proteinMS =
     product.moistureMaxPct === 0
       ? product.crudeProteinMinPct
@@ -184,12 +186,16 @@ export async function generateMetadata({
 
   const title = hasScore
     ? `${product.commercialName} é boa? Nota ${product.scoreTotal}/100 e análise em Matéria Seca`
-    : `${product.commercialName}: ficha técnica e análise nutricional em Matéria Seca`;
+    : semNiveisMeta
+      ? `${product.commercialName}: ficha técnica, composição e análise de rótulo`
+      : `${product.commercialName}: ficha técnica e análise nutricional em Matéria Seca`;
 
   const description = hasScore
     ? `Nota ${product.scoreTotal}/100 para ${product.commercialName}: ${proteinLabel}% de proteína em Matéria Seca (MS), ${antioxidantLabel} e análise completa dos ingredientes oficiais.`
     : product.editorialOpinion ||
-      `Ficha técnica de ${product.commercialName} (alimento coadjuvante): ${proteinLabel}% de proteína em Matéria Seca (MS), ${antioxidantLabel} e composição oficial completa.`;
+      (semNiveisMeta
+        ? `Ficha técnica de ${product.commercialName}: composição oficial declarada, enquadramento regulatório MAPA e análise de rótulo.`
+        : `Ficha técnica de ${product.commercialName} (${isCoadjuvante ? 'alimento coadjuvante' : 'alimento complementar'}): ${proteinLabel}% de proteína em Matéria Seca (MS), ${antioxidantLabel} e composição oficial completa.`);
 
   const ogImages = product.frontLabelImageUrl
     ? [
@@ -239,8 +245,15 @@ export default async function ProductDetailPage({
     notFound();
   }
 
+  const isCoadjuvante = product.legalCategory === 'ALIMENTO_COADJUVANTE';
+  const isComplementar = product.legalCategory === 'ALIMENTO_COMPLEMENTAR';
+  const semNiveisGarantia =
+    isComplementar &&
+    product.crudeProteinMinPct <= 0 &&
+    product.etherExtractMinPct <= 0;
+
   // Conversão para Matéria Seca
-  const isNativamenteMS = product.moistureMaxPct === 0;
+  const isNativamenteMS = product.moistureMaxPct === 0 && !semNiveisGarantia;
   const ms = calcularNutrientesMS({
     umidadeMaxPct: product.moistureMaxPct,
     proteinaBrutaMinPct: product.crudeProteinMinPct,
@@ -281,9 +294,12 @@ export default async function ProductDetailPage({
     }
   }
 
-  const isCoadjuvante = product.legalCategory === 'ALIMENTO_COADJUVANTE';
-  const isComplementar = product.legalCategory === 'ALIMENTO_COMPLEMENTAR';
-  const isSnack = /cookie|biscuit|biscoito|snack|petisco|bites/i.test(product.commercialName) || /cookie|biscuit|biscoito|snack|petisco|bites/i.test(product.slug);
+  const isMastigavel =
+    isComplementar &&
+    /mastig|osso|vergalho|es[oô]fago|tend[aã]o|pele\s+de|orelha|traqueia|casco|bochecha|f[eê]mur|col[aá]geno|chews|palito|couro/i.test(
+      `${product.commercialName} ${parsedIngredients.join(' ')}`
+    );
+  const isSnack = /cookie|biscuit|biscoito|snack|petisco|bites|chews|mastig/i.test(product.commercialName) || /cookie|biscuit|biscoito|snack|petisco|bites|chews|mastig/i.test(product.slug);
   const isWet = product.foodType === 'UMIDO';
 
   const initialTier = getFaixaVisual(product.classificationTier, isCoadjuvante, isComplementar);
@@ -957,6 +973,36 @@ export default async function ProductDetailPage({
                 3. Níveis de garantia: Matéria Natural (MN) vs. Matéria Seca (MS)
               </h2>
             </div>
+            {semNiveisGarantia ? (
+              <div
+                style={{
+                  padding: '18px 20px',
+                  borderRadius: 'var(--radius-sm)',
+                  backgroundColor: 'var(--brand-forest-50)',
+                  border: '1px solid var(--border-cream)',
+                  fontSize: '0.88rem',
+                  lineHeight: 1.65,
+                  color: 'var(--brand-forest-900)',
+                }}
+              >
+                {isMastigavel ? (
+                  <>
+                    <strong>Produto Mastigável — Dispensa Legal de Níveis de Garantia (IN MAPA nº 30/2009 e Portaria SDA/MAPA nº 871/2023):</strong>
+                    <span style={{ display: 'block', marginTop: '6px', color: 'var(--text-body)' }}>
+                      Conforme a Instrução Normativa MAPA nº 30/2009, produtos mastigáveis de origem animal destinam-se exclusivamente à diversão, ao enriquecimento ambiental e ao agrado, possuindo valor nutricional desprezível — razão pela qual a legislação brasileira dispensa a tabela de níveis de garantia na rotulagem. O controle sanitário e a rastreabilidade de subprodutos animais seguem a Portaria SDA/MAPA nº 871/2023. Este produto não substitui o alimento completo e deve ser oferecido sempre sob supervisão.
+                    </span>
+                  </>
+                ) : (
+                  <>
+                    <strong>Alimento Específico / Complementar — Níveis de Garantia Não Publicados na Página Oficial:</strong>
+                    <span style={{ display: 'block', marginTop: '6px', color: 'var(--text-body)' }}>
+                      A página oficial deste alimento específico/complementar não divulga a tabela numérica de níveis de garantia. Em respeito ao princípio de fidelidade documental do PetRankings, nenhum valor nutricional é estimado ou preenchido artificialmente. Consulte o verso da embalagem física e ofereça sempre com moderação, sem substituir a alimentação completa diária.
+                    </span>
+                  </>
+                )}
+              </div>
+            ) : (
+              <>
             {isNativamenteMS ? (
               <div
                 style={{
@@ -1241,6 +1287,8 @@ export default async function ProductDetailPage({
                 </span>
               </div>
             </div>
+              </>
+            )}
           </section>
 
           {/* INGREDIENTES DECLARADOS E ADITIVOS */}
