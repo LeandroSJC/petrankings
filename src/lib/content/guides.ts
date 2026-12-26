@@ -14416,7 +14416,7 @@ export const GUIDES: GuideItem[] = [
       updatedAt: '2026-12-22',
       author: DEFAULT_GUIDE_AUTHOR,
       coverImageUrl: '/uploads/guias/formula-natural-pro-vs-origens-natural-caes-adultos.webp',
-      isFeatured: true,
+      isFeatured: false,
       summary:
         'Comparamos os rótulos oficiais da Fórmula Natural Pro (85 pontos, Nível Prata) e da Origens Natural (78 pontos, Nível Prata) para cães adultos de porte médio e grande: onde estão os 7 pontos de diferença, por que uma usa farinha de carne e ossos bovina, a diferença no ômega-3 e o suporte articular.',
       relatedProductSlugs: [
@@ -14573,6 +14573,173 @@ export const GUIDES: GuideItem[] = [
         text: 'Consulte a ficha completa em Matéria Seca (MS), o extrato dos 4 pilares de avaliação e os filtros por antioxidantes naturais e ausência de transgênicos.',
         buttonText: 'Ver Ranking de Rações para Cães',
         buttonUrl: '/indice/caes',
+      },
+    },
+    {
+      slug: 'nd-prime-vs-formula-natural-fresh-meat-gatos-castrados',
+      title: 'N&D Prime vs Fórmula Natural Fresh Meat para gatos castrados: Qual vale mais?',
+      subtitle:
+        'Confronto em Matéria Seca (MS) entre duas das principais rações Grain-Free do Brasil: empate em 80 pontos, mas com escolhas bem diferentes em proteína, cinzas, sódio e aditivos.',
+      cluster: 'Duelo de Marcas',
+      speciesTarget: 'Gatos',
+      readingTimeMinutes: 8,
+      publishedAt: '2026-12-26',
+      updatedAt: '2026-12-26',
+      author: DEFAULT_GUIDE_AUTHOR,
+      coverImageUrl: '/uploads/guias/nd-prime-vs-formula-natural-fresh-meat-gatos-castrados.webp',
+      isFeatured: true,
+      summary:
+        'Comparamos os rótulos oficiais da N&D Prime Frango & Romã Castrados (80 pontos, Nível Prata) e da Fórmula Natural Fresh Meat Gatos Castrados Salmão (80 pontos, Nível Prata): proteína recorde de 50% MS contra cinzas mais baixas, sódio, fibras para bolas de pelo e suporte articular.',
+      relatedProductSlugs: [
+        'ned-prime-feline-frango-e-roma-castrados',
+        'formula-natural-fresh-meat-gatos-castrados-sabor-salmao',
+      ],
+      sections: [
+        {
+          id: 'empate-tecnico-na-prateleira-grain-free',
+          heading: '1. Empate em 80 pontos no topo Grain-Free: O que une e separa as duas fórmulas',
+          paragraphs: [
+            'Quem busca uma ração Super Premium Natural sem grãos (Grain-Free) para gatos castrados quase sempre fica entre duas finalistas de peso: a N&D Prime Feline Frango & Romã Castrados (fabricada pela Farmina) e a Fórmula Natural Fresh Meat Gatos Castrados Salmão, Abóbora e Cúrcuma (fabricada pela Adimax).',
+            'Ambas são registradas no Ministério da Agricultura e Pecuária (MAPA) como "Alimento Completo para Gatos" (IN MAPA nº 30/2009), dispensam totalmente cereais como milho, trigo e arroz, usam conservação 100% natural e são livres de ingredientes transgênicos (sem o símbolo "T").',
+            'Na avaliação do PetRankings, as duas terminam empatadas em 80 pontos (Nível Prata), mas chegam a esse placar por caminhos opostos. A N&D Prime vence em ingredientes e proteína bruta, enquanto a Fórmula Natural Fresh Meat abre vantagem nas cinzas minerais mais enxutas.',
+          ],
+          callout: {
+            type: 'norma',
+            title: 'Gabarito de transparência nas duas embalagens (15/15)',
+            text: 'Tanto a N&D Prime quanto a Fórmula Natural Fresh Meat conquistam a pontuação máxima no pilar de Transparência e Atributos: antioxidantes 100% naturais sem BHA/BHT, ausência de transgênicos e garantia mínima de ômega-3 e prebióticos no rótulo.',
+          },
+        },
+        {
+          id: 'confronto-materia-seca-e-pilares',
+          heading: '2. Comparativo oficial em Matéria Seca (MS) e como cada pilar pontua',
+          paragraphs: [
+            'A N&D Prime declara até 8% de umidade (92% de Matéria Seca), enquanto a Fórmula Natural Fresh Meat declara até 9% (91% de Matéria Seca). Retirando a água da conta, os números reais ficam muito claros.',
+            'O primeiro grande destaque é a proteína: a N&D Prime entrega 50,00% MS (46,0% MN), um dos teores mais altos do catálogo brasileiro, contra 43,96% MS (40,0% MN) da Fórmula Natural Fresh Meat. As duas superam com folga o mínimo de 26,0% MS da 11ª Edição do Manual ABINPET para gatos adultos.',
+            'Nas cinzas (Matéria Mineral), o jogo vira a favor da Fórmula Natural Fresh Meat: ela limita as cinzas a 8,79% MS (8,0% MN), quase um ponto percentual abaixo dos 9,67% MS (8,9% MN) da N&D Prime. Como 9,67% MS passa do teto de 9,5% MS adotado para gatos na nossa avaliação, a N&D Prime perde 10 pontos nesse pilar (30/40 contra 35/40 da Fórmula Natural).',
+            'Em compensação, a N&D Prime recupera exatamente esses 5 pontos no pilar de Ingredientes (25/25 contra 20/25), fechando o empate em 80 a 80. No equilíbrio cálcio:fósforo, ambas somam 10/20 por ficarem na faixa de tolerância no piso (1,00:1 na N&D Prime e 1,07:1 na Fórmula Natural).',
+          ],
+          table: {
+            caption: 'Confronto oficial em Matéria Seca (MS) e pontuação | PetRankings',
+            headers: [
+              'Nutriente / Parâmetro',
+              'N&D Prime Frango & Romã',
+              'Fórmula Natural Fresh Meat Salmão',
+              'Referência ABINPET (Gatos Adultos)',
+            ],
+            rows: [
+              ['Nota PetRankings (0 a 100)', '80 pontos (Nível Prata)', '80 pontos (Nível Prata)', 'Avaliação técnica em 4 pilares'],
+              ['Proteína Bruta (Mínima)', '50,00% MS (46,0% MN)', '43,96% MS (40,0% MN)', 'Mínimo de 26,00% MS'],
+              ['Extrato Etéreo / Gorduras (Mínimo)', '11,96% MS (11,0% MN)', '13,19% MS (12,0% MN)', 'Mínimo de 9,00% MS'],
+              ['Matéria Fibrosa (Máxima)', '5,54% MS (5,1% MN)', '4,95% MS (4,5% MN)', 'Controle de saciedade e pelos'],
+              ['Matéria Mineral / Cinzas (Máxima)', '9,67% MS (8,9% MN)', '8,79% MS (8,0% MN)', 'Quanto menor, menor a carga mineral'],
+              ['Cálcio Declarado (Mín. a Máx.)', '0,87% a 1,74% MS', '1,04% a 1,81% MS', 'Mínimo de 0,60% MS'],
+              ['Fósforo Declarado (Mínimo)', '0,87% MS (0,80% MN)', '0,98% MS (0,89% MN)', 'Mínimo de 0,50% MS'],
+              ['Relação Cálcio:Fósforo (Ca:P)', '1,00:1 a 2,00:1', '1,07:1 a 1,85:1', 'Faixa de tolerância (1,0:1 a 2,0:1)'],
+              ['Sódio Declarado (Mínimo)', '0,22% MS (0,20% MN)', '0,38% MS (0,35% MN)', 'Mínimo de 0,20% MS'],
+              ['Ômega-3 Garantido (Mínimo)', '0,30% MS (0,28% MN)', '0,33% MS (0,30% MN)', 'Pele, pelagem e ação anti-inflamatória'],
+              ['Conservação e Transgênicos', '100% Natural / Sem OGM', '100% Natural / Sem OGM', 'Sem BHA/BHT e sem símbolo T'],
+            ],
+          },
+        },
+        {
+          id: 'ingredientes-e-fontes-animais',
+          heading: '3. Topo da composição: Cinco fontes animais na N&D contra três na Fórmula Natural',
+          paragraphs: [
+            'Pela IN MAPA nº 22/2009, os ingredientes são listados em ordem decrescente de peso antes do processamento. Nas duas fórmulas, a proposta Grain-Free substitui milho e arroz por amido/fécula de batata e mandioca (com farinha de ervilha na Fórmula Natural).',
+            'Na N&D Prime Frango & Romã Castrados, os cinco primeiros itens são todos de origem animal: carne de frango (mecanicamente separada), farinha de vísceras de aves (mínimo de 10%), ovo desidratado, farinha de peixe e farinha de torresmo. Essa concentração explica a proteína de 50,00% MS.',
+            'Na Fórmula Natural Fresh Meat Gatos Castrados Salmão, os três primeiros itens são carnes e miúdos selecionados (carne mecanicamente separada de salmão 10%, carne mecanicamente separada de frango e fígado de frango), farinha de torresmo e farinha de vísceras de aves, seguidos por óleo de aves e óleo refinado de peixe.',
+          ],
+          callout: {
+            type: 'atencao',
+            title: 'Atenção: Ambas usam frango na base da fórmula',
+            text: 'Mesmo vendida no sabor Salmão, Abóbora e Cúrcuma, a Fórmula Natural Fresh Meat combina salmão com carne mecanicamente separada de frango, fígado de frango e farinha de vísceras de aves. Se o seu gato tem alergia confirmada a aves, nenhuma das duas é monoproteica.',
+          },
+        },
+        {
+          id: 'saude-urinaria-sodio-pelos-e-articulacoes',
+          heading: '4. Trato urinário, sódio, bolas de pelo e aditivos extras na rotina',
+          paragraphs: [
+            'No cuidado urinário, as duas mantêm o fósforo abaixo de 1,0% na Matéria Seca (0,87% MS na N&D Prime e 0,98% MS na Fórmula Natural) e incluem acidificantes para ajudar a manter a urina em pH seguro: a N&D Prime usa DL-metionina e ácido fosfórico, enquanto a Fórmula Natural combina cloreto de amônio, sulfato de amônio, metionina e ácido fosfórico.',
+            'Há diferença clara no sódio: a N&D Prime mantém o sódio bem contido em 0,22% MS (0,20% MN), enquanto a Fórmula Natural Fresh Meat declara 0,38% MS (0,35% MN). Ambos os valores são seguros para gatos adultos saudáveis, mas o teor menor da N&D Prime chama atenção para tutores que buscam menor carga de sódio.',
+            'Nos extras funcionais, a N&D Prime oferece três diferenciais ausentes na Fórmula Natural Fresh Meat: semente de psyllium (fibra muito eficaz contra bolas de pelo, somada a casca de ervilha e lignocelulose), sulfato de condroitina e sulfato de glicosamina (suporte articular útil para gatos grandes ou acima do peso).',
+            'A Fórmula Natural Fresh Meat responde com cinzas mais baixas (8,79% MS), ômega-3 ligeiramente superior (0,33% MS reforçado com biomassa de microalgas Schizochytrium sp. e óleo refinado de peixe) e combinação tripla de prebióticos (inulina, FOS e parede celular de levedura). Ambas trazem L-carnitina para controle de peso, extrato de yucca e zeolita para reduzir o cheiro da caixa de areia, e minerais quelatados/orgânicos.',
+          ],
+        },
+        {
+          id: 'veredito-pratico-qual-escolher',
+          heading: '5. Veredito prático: Qual das duas faz mais sentido para o seu gato?',
+          paragraphs: [
+            'Como as duas empatam em 80 pontos (Nível Prata), a escolha depende do perfil do seu gato e da diferença de preço no momento da compra.',
+            'A N&D Prime Frango & Romã Castrados faz mais sentido se você quer máxima proteína (50,00% MS) com menos gordura (11,96% MS), sódio bem baixo (0,22% MS), psyllium para controlar bolas de pelo e condroitina com glicosamina para proteger as articulações de gatos mais pesados ou de raças grandes.',
+            'A Fórmula Natural Fresh Meat Gatos Castrados Salmão faz mais sentido se você prioriza cinzas minerais mais baixas (8,79% MS contra 9,67% MS da N&D Prime), ômega-3 reforçado com microalgas e óleo de peixe (0,33% MS) e costuma encontrar o pacote por um valor mais acessível mantendo o mesmo padrão Grain-Free sem transgênicos e com antioxidantes naturais.',
+            'Seja qual for a escolha, lembre-se de que ração seca de alta proteína pede hidratação reforçada: mantenha fontes ou potes largos de água fresca pela casa e inclua sachês úmidos completos na semana. Ao trocar de marca, faça a transição gradual em 7 a 10 dias.',
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: 'Por que N&D Prime e Fórmula Natural Fresh Meat empatam em 80 pontos no PetRankings?',
+          a: 'Elas empatam em relação cálcio:fósforo (10/20) e em Transparência e Atributos (15/15). A N&D Prime ganha 5 pontos em Ingredientes (25/25 contra 20/25), mas perde 5 pontos frente à Fórmula Natural em Matéria Seca (30/40 contra 35/40) porque suas cinzas chegam a 9,67% MS contra 8,79% MS da Fórmula Natural.',
+        },
+        {
+          q: 'A proteína de 50% MS da N&D Prime faz mal para os rins de um gato saudável?',
+          a: 'Em gatos adultos saudáveis, proteína alta não causa doença renal, pois felinos são carnívoros estritos adaptados a dietas ricas em proteína. O cuidado principal para os rins em gatos saudáveis está em garantir boa ingestão diária de água (com fontes e sachês úmidos) e acompanhar exames preventivos com o médico-veterinário.',
+        },
+        {
+          q: 'Qual das duas ajuda mais no controle de peso e bolas de pelo?',
+          a: 'A N&D Prime leva leve vantagem nesses dois pontos: tem menos gordura (11,96% MS contra 13,19% MS), mais fibra (5,54% MS contra 4,95% MS) e inclui semente de psyllium, muito usada no controle de bolas de pelo. As duas trazem L-carnitina para apoiar o manejo de peso.',
+        },
+        {
+          q: 'Qual delas tem menor teor de cinzas minerais?',
+          a: 'A Fórmula Natural Fresh Meat Gatos Castrados Salmão entrega cinzas mais baixas (8,79% MS contra 9,67% MS da N&D Prime), mantendo menor carga mineral total na porção diária.',
+        },
+      ],
+      conclusion:
+        'No empate de 80 pontos (Nível Prata) entre duas referências Grain-Free para gatos castrados, a N&D Prime Frango & Romã se destaca pela proteína de 50,00% MS, gordura mais baixa (11,96% MS), sódio reduzido (0,22% MS), psyllium contra bolas de pelo e condroitina com glicosamina. A Fórmula Natural Fresh Meat Salmão se destaca pelas cinzas mais enxutas (8,79% MS), ômega-3 com microalgas e óleo de peixe (0,33% MS) e excelente equilíbrio geral dentro da proposta natural sem transgênicos.',
+      references: [
+        {
+          title: 'Ficha Técnica Oficial: N&D Prime Feline Frango & Romã Castrados',
+          institution: 'Farmina Pet Foods Brasil Ltda.',
+          type: 'rotulagem',
+          url: 'https://www.farmina.com/br/eshop/alimentos-para-gatos/n&d-prime-feline/409-frango-&-rom%C3%A3-castrados.html',
+          details:
+            'Níveis de garantia em 8,0% de umidade máxima (46% PB, 11% EE, 5,1% FB, 8,9% MM, Ca 0,8% a 1,6%, P 0,8%, Na 0,2%, Ômega-3 0,28%), psyllium, condroitina, glicosamina, antioxidantes naturais e ausência de transgênicos custodiados no PetRankings',
+        },
+        {
+          title: 'Ficha Técnica Oficial: Fórmula Natural Fresh Meat Gatos Castrados Salmão, Abóbora e Cúrcuma',
+          institution: 'Adimax Indústria e Comércio de Alimentos Ltda.',
+          type: 'rotulagem',
+          url: 'https://adimax.com.br/produto/formula-natural-fresh-meat-gatos-castrados-sabor-salmao/',
+          details:
+            'Níveis de garantia em 9,0% de umidade máxima (40% PB, 12% EE, 4,5% FB, 8,0% MM, Ca 0,95% a 1,65%, P 0,89%, Na 0,35%, Ômega-3 0,30%), óleo refinado de peixe, microalgas, inulina, antioxidantes naturais e ausência de transgênicos custodiados no PetRankings',
+        },
+        {
+          title: 'Manual Pet Food Brasil (11ª Edição)',
+          institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+          type: 'literatura',
+          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          details: 'Conversão para Matéria Seca (MS), mínimos nutricionais para gatos adultos, relação cálcio:fósforo e limites de cinzas',
+        },
+        {
+          title: 'Instruções Normativas MAPA nº 22/2009 e nº 30/2009',
+          institution: 'Ministério da Agricultura e Pecuária (MAPA)',
+          type: 'regulamento',
+          url: 'https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal',
+          details: 'Ordem decrescente de ingredientes na rotulagem e padrões oficiais de alimentos completos para gatos adultos',
+        },
+        {
+          title: 'Decreto Federal nº 4.680, de 24 de abril de 2003',
+          institution: 'Presidência da República (Brasil)',
+          type: 'regulamento',
+          url: 'https://www.planalto.gov.br/ccivil_03/decreto/2003/d4680.htm',
+          details: 'Regulamentação do símbolo "T" e transparência sobre organismos geneticamente modificados (OGM)',
+        },
+      ],
+      callToAction: {
+        title: 'Compare N&D Prime, Fórmula Natural Fresh Meat e outras marcas no Ranking de Gatos',
+        text: 'Veja a ficha completa em Matéria Seca (MS), o extrato dos 4 pilares de avaliação e os filtros por antioxidantes naturais e ausência de transgênicos.',
+        buttonText: 'Ver Ranking de Rações para Gatos',
+        buttonUrl: '/indice/gatos',
       },
     },
   ];
