@@ -1108,7 +1108,9 @@ export default async function ProductDetailPage({
                       </span>
                     </td>
                     <td>
-                      {isNativamenteMS ? (
+                      {product.calciumMinPct <= 0 ? (
+                        'Não informado pelo fabricante'
+                      ) : isNativamenteMS ? (
                         '— (Declarado em MS)'
                       ) : (
                         <>
@@ -1118,13 +1120,17 @@ export default async function ProductDetailPage({
                       )}
                     </td>
                     <td>
-                      <div style={{ display: 'inline-flex', alignItems: 'center', flexWrap: 'wrap', gap: '4px' }}>
-                        <strong style={{ color: badgeCalcio.color }}>
-                          {ms.calcioMinPct.toFixed(2)}%
-                          {ms.calcioMaxPct ? ` a ${ms.calcioMaxPct.toFixed(2)}%` : ''}
-                        </strong>
-                        <NutrientStatusChip badge={badgeCalcio} />
-                      </div>
+                      {product.calciumMinPct <= 0 ? (
+                        <span style={{ color: 'var(--text-subtle)' }}>—</span>
+                      ) : (
+                        <div style={{ display: 'inline-flex', alignItems: 'center', flexWrap: 'wrap', gap: '4px' }}>
+                          <strong style={{ color: badgeCalcio.color }}>
+                            {ms.calcioMinPct.toFixed(2)}%
+                            {ms.calcioMaxPct ? ` a ${ms.calcioMaxPct.toFixed(2)}%` : ''}
+                          </strong>
+                          <NutrientStatusChip badge={badgeCalcio} />
+                        </div>
+                      )}
                     </td>
                     <td>
                       {product.foodType === 'UMIDO'
@@ -1139,12 +1145,22 @@ export default async function ProductDetailPage({
                         <strong>Fósforo (Mín.)</strong>
                       </span>
                     </td>
-                    <td>{isNativamenteMS ? '— (Declarado em MS)' : `${product.phosphorusMinPct.toFixed(2)}%`}</td>
                     <td>
-                      <div style={{ display: 'inline-flex', alignItems: 'center', flexWrap: 'wrap', gap: '4px' }}>
-                        <strong style={{ color: badgeFosforo.color }}>{ms.fosforoMinPct.toFixed(2)}%</strong>
-                        <NutrientStatusChip badge={badgeFosforo} />
-                      </div>
+                      {product.phosphorusMinPct <= 0
+                        ? 'Não informado pelo fabricante'
+                        : isNativamenteMS
+                        ? '— (Declarado em MS)'
+                        : `${product.phosphorusMinPct.toFixed(2)}%`}
+                    </td>
+                    <td>
+                      {product.phosphorusMinPct <= 0 ? (
+                        <span style={{ color: 'var(--text-subtle)' }}>—</span>
+                      ) : (
+                        <div style={{ display: 'inline-flex', alignItems: 'center', flexWrap: 'wrap', gap: '4px' }}>
+                          <strong style={{ color: badgeFosforo.color }}>{ms.fosforoMinPct.toFixed(2)}%</strong>
+                          <NutrientStatusChip badge={badgeFosforo} />
+                        </div>
+                      )}
                     </td>
                     <td>Piso seguro: {abinpetPadrao.fosforoMinMS.toFixed(2)}% MS</td>
                   </tr>
@@ -1156,12 +1172,16 @@ export default async function ProductDetailPage({
                       </span>
                     </td>
                     <td colSpan={2}>
-                      <div style={{ display: 'inline-flex', alignItems: 'center', flexWrap: 'wrap', gap: '6px' }}>
-                        <strong style={{ fontSize: '0.98rem', color: badgeCaP.color }}>
-                          {relacaoCaP}:1
-                        </strong>
-                        <NutrientStatusChip badge={badgeCaP} />
-                      </div>
+                      {product.calciumMinPct <= 0 || product.phosphorusMinPct <= 0 ? (
+                        <span style={{ color: 'var(--text-subtle)' }}>Não aplicável (Cálcio/Fósforo não informados)</span>
+                      ) : (
+                        <div style={{ display: 'inline-flex', alignItems: 'center', flexWrap: 'wrap', gap: '6px' }}>
+                          <strong style={{ fontSize: '0.98rem', color: badgeCaP.color }}>
+                            {relacaoCaP}:1
+                          </strong>
+                          <NutrientStatusChip badge={badgeCaP} />
+                        </div>
+                      )}
                     </td>
                     <td>Faixa Ideal: {abinpetPadrao.relacaoCaPIdealMin.toFixed(1)}:1 até {abinpetPadrao.relacaoCaPIdealMax.toFixed(1)}:1 ({isFilhote ? 'Filhotes' : 'Adultos'})</td>
                   </tr>
