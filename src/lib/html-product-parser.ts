@@ -392,7 +392,11 @@ export function extractStructuredBodyText($: cheerio.CheerioAPI): string {
 /**
  * Extrai Cálcio (Mín. e Máx.) de forma precisa a partir do texto de garantias
  */
-export function extractCalciumPrecise(garText: string, foodType: 'SECO' | 'UMIDO' = 'SECO'): { min: number; max: number | null } {
+export function extractCalciumPrecise(
+  garText: string,
+  foodType: 'SECO' | 'UMIDO' = 'SECO',
+  allowDefaults = true
+): { min: number; max: number | null } {
   let calcioMinPct = 0;
   let calcioMaxPct: number | null = null;
 
@@ -534,12 +538,12 @@ export function extractCalciumPrecise(garText: string, foodType: 'SECO' | 'UMIDO
     }
   }
 
-  // Safety fallbacks
+  // Safety fallbacks (proibido preencher defaults artificiais em ALIMENTO_COMPLEMENTAR / petiscos / mastigáveis)
   if (!calcioMinPct) {
     const fallbackM = garText.match(/C[áa]lcio[^\n\d]*\(m[íi]n\.?\)[^\d]*(\d+(?:[\.,]\d+)?)\s*(%|g\/kg|mg\/kg|g)?/i);
     if (fallbackM) {
-      calcioMinPct = parseVal(fallbackM[1], fallbackM[2]) || (foodType === 'UMIDO' ? 0.2 : 0.8);
-    } else {
+      calcioMinPct = parseVal(fallbackM[1], fallbackM[2]) || (allowDefaults ? (foodType === 'UMIDO' ? 0.2 : 0.8) : 0);
+    } else if (allowDefaults) {
       calcioMinPct = foodType === 'UMIDO' ? 0.2 : 0.8;
     }
   }
@@ -3792,10 +3796,12 @@ export function parseProductFromHtml(
     return parseValFromText(garText.slice(m.index ?? 0), pattern) || 0;
   };
 
+  const isComplementarParser = legalCategory === 'ALIMENTO_COMPLEMENTAR';
+
   let umidadeMaxPct = isHills
     ? 0
     : parseGuarantee(/(?:Umidade|Humedad)[^\d]*?(\d+(?:[\.,]\d+)?)\s*(%|g\/kg|mg\/kg|g)?/i) ||
-    (foodType === 'UMIDO' ? 86.0 : 10.0);
+      (isComplementarParser ? 0 : foodType === 'UMIDO' ? 86.0 : 10.0);
 
   let proteinaBrutaMinPct =
     parseGuarantee(/Prote[íi]na(?:\s+(?:Bruta|Cruda|Bruna))?t?[^\d]*?(\d+(?:[\.,]\d+)?)\s*(%|g\/kg|mg\/kg|g)?/i);
@@ -3814,14 +3820,28 @@ export function parseProductFromHtml(
 
   let materiaFibrosaMaxPct =
     parseGuarantee(/(?:Mat[ée]ria|Fibra)\s*(?:Fibrosa|Bruta|Cruda)[^\d]*?(\d+(?:[\.,]\d+)?)\s*(%|g\/kg|mg\/kg|g)?/i) ||
-    (foodType === 'UMIDO' ? 1.5 : 3.5);
+    (isComplementarParser ? 0 : foodType === 'UMIDO' ? 1.5 : 3.5);
 
-  // Extração determinística de Cálcio Mín. e Máx.
-  let { min: calcioMinPct, max: calcioMaxPct } = extractCalciumPrecise(garText, foodType);
+  // Extração determinística de Cálcio Mín. e Máx. (sem defaults artificiais em petiscos/mastigáveis)
+  let { min: calcioMinPct, max: calcioMaxPct } = extractCalciumPrecise(
+    garText,
+    foodType,
+    !isComplementarParser
+  );
 
   let fosforoMinPct =
     parseGuarantee(/F[óo]sforo[^\d]*?(\d+(?:[\.,]\d+)?)\s*(%|g\/kg|mg\/kg|g)?/i) ||
-    (foodType === 'UMIDO' ? 0.15 : 0.7);
+    (isComplementarParser ? 0 : foodType === 'UMIDO' ? 0.15 : 0.7);
+
+  // Produtos mastigáveis / complementares sem tabela de níveis de garantia (IN MAPA 30/2009 e Portaria SDA 871/2023)
+  if (isComplementarParser && proteinaBrutaMinPct <= 0 && extratoEtereoMinPct <= 0) {
+    umidadeMaxPct = 0;
+    materiaFibrosaMaxPct = 0;
+    materiaMineralMaxPct = 0;
+    calcioMinPct = 0;
+    calcioMaxPct = null;
+    fosforoMinPct = 0;
+  }
 
   if (fosforoMinPct > 0 && fosforoMinPct < 0.05 && foodType === 'UMIDO') {
     // Correção de erro tipográfico de rotulagem do fabricante (ex: "3 mg/kg" em vez de "3 g/kg" = 0,30%)
