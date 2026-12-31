@@ -260,7 +260,7 @@ export const GUIDES: GuideItem[] = [
         institution:
           'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details:
           'Exigências nutricionais mínimas em Matéria Seca (MS), relação cálcio:fósforo e critérios de qualidade para alimentos completos de cães adultos',
       },
@@ -455,7 +455,7 @@ export const GUIDES: GuideItem[] = [
         institution:
           'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details:
           'Diretrizes técnicas sobre estabilidade oxidativa de lipídios, proteção de vitaminas lipossolúveis e sistemas antioxidantes em alimentos completos',
       },
@@ -633,7 +633,7 @@ export const GUIDES: GuideItem[] = [
         institution:
           'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details:
           'Método oficial de conversão de garantias nutricionais para Matéria Seca (MS) e exigências mínimas de proteína e extrato etéreo para cães e gatos',
       },
@@ -819,7 +819,7 @@ export const GUIDES: GuideItem[] = [
         institution:
           'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details:
           'Pisos nutricionais para gatos adultos e filhotes em Matéria Seca (MS), exigências de taurina e padrões de alimentos completos e úmidos',
       },
@@ -1025,7 +1025,7 @@ export const GUIDES: GuideItem[] = [
         institution:
           'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details:
           'Diretrizes setoriais de rotulagem, claims de ingredientes cárneos e qualidade de farinhas proteicas de baixas cinzas',
       },
@@ -1440,7 +1440,7 @@ export const GUIDES: GuideItem[] = [
         institution:
           'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details:
           'Estimativa de Energia Metabolizável (EM), fatores de Atwater modificados, digestibilidade e densidade nutricional em Matéria Seca',
       },
@@ -1616,7 +1616,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Exigências nutricionais mínimas em Matéria Seca (MS), fórmula de conversão e equilíbrio mineral para alimentos completos de gatos adultos',
       },
       {
@@ -1784,7 +1784,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Exigências nutricionais mínimas e tetos de segurança de cálcio, fósforo e relação Ca:P para cães em crescimento na Matéria Seca (MS)',
       },
       {
@@ -2015,7 +2015,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Exigências nutricionais mínimas em Matéria Seca (MS) e equilíbrio mineral para alimentos completos de gatos adultos',
       },
       {
@@ -2210,7 +2210,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Exigências nutricionais mínimas em Matéria Seca (MS), relação cálcio:fósforo e limites minerais para alimentos completos de cães adultos',
       },
       {
@@ -2427,7 +2427,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Boas práticas de fabricação, conservação de alimentos secos após abertura e orientações sobre transição alimentar',
       },
     ],
@@ -2571,7 +2571,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Exigências nutricionais em Matéria Seca (MS) para alimentos de manutenção e parâmetros de referência para dietas específicas',
       },
       {
@@ -2798,7 +2798,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Exigências nutricionais mínimas em Matéria Seca (MS) para alimentos completos de gatos adultos',
       },
       {
@@ -3441,7 +3441,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição Oficial)',
         institution: 'ABINPET',
         type: 'literatura',
-        url: 'https://abinpet.org.br/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Capítulo sobre exigências nutricionais de cães, parâmetros de digestibilidade aparente em Matéria Seca (MS) e manejo de transição alimentar',
       },
       {
@@ -3488,54 +3488,54 @@ export const GUIDES: GuideItem[] = [
     speciesTarget: 'Cães e Gatos',
     readingTimeMinutes: 7,
     publishedAt: '2026-10-14',
-    updatedAt: '2026-10-14',
+    updatedAt: '2026-12-31',
     author: DEFAULT_GUIDE_AUTHOR,
     coverImageUrl: '/uploads/guias/grain-free-racao-pet-cover.webp',
     isFeatured: false,
     summary:
-      'Investigamos a ciência por trás do apelo sem grãos. Entenda a digestibilidade do amido cozido em cães e gatos, o impacto da substituição por ervilhas e batatas, e as orientações da ABINPET e da FDA sobre o assunto.',
+      'Investigamos a ciência por trás do apelo sem grãos. Entenda a digestibilidade do amido cozido em cães e gatos, o impacto da substituição por ervilhas e batatas e as orientações da ABINPET e da FDA sobre o assunto.',
     relatedProductSlugs: [],
     sections: [
       {
         id: 'origem-do-apelo-grain-free',
         heading: '1. Como surgiu o apelo sem grãos e o que ele promete ao tutor?',
         paragraphs: [
-          'Ao caminhar pelas prateleiras do pet shop ou pesquisar lojas online, o tutor frequentemente encontra pacotes com destaque para as expressões "Grain Free", "Livre de Grãos" ou "Zero Cereais". Em média, essas fórmulas custam entre 30% e 60% a mais do que rações convencionais da mesma categoria.',
-          'Esse apelo comercial ganhou força nos Estados Unidos e na Europa há mais de uma década, impulsionado por tendências da nutrição humana, como dietas sem glúten e dietas paleolíticas. A narrativa sugere que cães e gatos, por descenderem de predadores selvagens, não deveriam consumir grãos como arroz, milho ou trigo.',
-          'No entanto, a zootecnia moderna e os manuais de nutrição animal apontam que avaliar a qualidade de um alimento apenas pela presença ou ausência de grãos simplifica em excesso a digestibilidade real dos nutrientes.',
+          'Ao caminhar pelas prateleiras do pet shop ou pesquisar lojas online, o tutor encontra com frequência pacotes com destaque para expressões como "Grain Free", "Livre de Grãos" ou "Zero Cereais". Na prática, essas fórmulas costumam ter preço bem mais alto do que rações tradicionais da mesma categoria.',
+          'Esse apelo comercial ganhou força nos Estados Unidos e na Europa há mais de uma década, impulsionado por tendências da nutrição humana, como dietas sem glúten e dietas paleolíticas. A ideia sugerida é que cães e gatos, por descenderem de predadores selvagens, não deveriam consumir cereais como arroz, milho ou trigo.',
+          'No entanto, a zootecnia moderna e os manuais de nutrição animal apontam que avaliar a qualidade de um alimento apenas pela presença ou ausência de grãos simplifica em excesso o aproveitamento real dos nutrientes.',
         ],
         callout: {
           type: 'norma',
-          title: 'Classificação Legal perante a IN MAPA nº 30/2009',
-          text: 'O termo "Grain Free" é um claim comercial de rotulagem e não constitui uma classe regulatória oficial do Ministério da Agricultura (MAPA). No registro oficial, todo produto dessa linha é categorizado compulsoriamente como "Alimento Completo para Animais de Companhia".',
+          title: 'Classificação legal perante a IN MAPA nº 30/2009',
+          text: 'O termo "Grain Free" é um apelo comercial de rotulagem e não constitui uma classe regulatória oficial do Ministério da Agricultura e Pecuária (MAPA). No registro oficial, todo produto dessa linha é categorizado como "Alimento Completo para Animais de Companhia".',
         },
       },
       {
         id: 'digestibilidade-amido-cozido',
         heading: '2. Cães e gatos conseguem digerir carboidratos e grãos?',
         paragraphs: [
-          'Um dos maiores mitos da nutrição pet é a afirmação de que cães e gatos são incapazes de digerir grãos. Na natureza, um carnívoro realmente não aproveita grãos crus, pois a estrutura cristalina do amido cru resiste às enzimas do trato digestivo.',
-          'Na fabricação das rações secas, os grãos passam pelo processo industrial de extrusão, que combina calor, pressão e umidade controlada. Esse cozimento térmico quebra a estrutura rígida do amido, processo zootécnico chamado de gelatinização.',
-          'Conforme dados do Manual Pet Food Brasil da ABINPET (11ª Edição), o amido adequadamente gelatinizado atinge taxas de digestibilidade superiores a 90% em cães e a 85% em gatos. O cão doméstico possui múltiplas cópias do gene AMY2B (produtor de amilase pancreática), adaptação evolutiva desenvolvida ao longo de milênios convivendo e compartilhando alimentos com humanos.',
-          'Gatos são carnívoros estritos e aproveitam melhor proteínas e gorduras como fonte prioritária de energia. Ainda assim, felinos saudáveis digerem o amido cozido em proporções moderadas com alta eficiência, utilizando a glicose como combustível para o cérebro e órgãos vitais.',
+          'Um dos mitos mais comuns da nutrição pet é a afirmação de que cães e gatos são incapazes de digerir grãos. Na natureza, um carnívoro realmente não aproveita grãos crus, pois a estrutura dura do amido cru resiste às enzimas do trato digestivo.',
+          'Na fabricação das rações secas, os grãos passam pelo processo industrial de extrusão, que combina calor, pressão e umidade controlada. Esse cozimento quebra a estrutura rígida do amido e o deixa macio e fácil de absorver, processo chamado de gelatinização.',
+          'Conforme dados do Manual Pet Food Brasil da ABINPET (11ª Edição), o amido bem gelatinizado atinge taxas de aproveitamento (digestibilidade) superiores a 90% em cães e a 85% em gatos. O cão doméstico possui múltiplas cópias do gene AMY2B, responsável pela produção de amilase pancreática (a enzima que digere amido), adaptação desenvolvida ao longo de milênios de convivência com humanos.',
+          'Gatos são carnívoros estritos e usam proteínas e gorduras como fonte prioritária de energia. Ainda assim, felinos saudáveis digerem o amido cozido em proporções moderadas com boa eficiência, aproveitando a glicose como combustível para o cérebro e outros órgãos vitais.',
         ],
       },
       {
         id: 'troca-por-tuberculos-e-leguminosas',
         heading: '3. A substituição nos ingredientes: Se não há grãos, de onde vem o amido?',
         paragraphs: [
-          'Para que uma ração seca mantenha o formato do croquete sem virar pó dentro do saco, a massa precisa de amido para criar a liga física durante a extrusão. Sem amido, a produção industrial de croquetes secos convencionais é tecnicamente inviável.',
+          'Para que uma ração seca mantenha o formato do croquete sem virar pó dentro do pacote, a massa precisa de amido para dar liga durante a extrusão. Sem amido, a produção industrial de croquetes secos convencionais é tecnicamente inviável.',
           'Nas fórmulas Grain Free, os fabricantes retiram cereais como arroz, milho ou aveia e os substituem por tubérculos (como fécula de mandioca e batata-doce) ou leguminosas (como ervilha, lentilha e grão-de-bico).',
-          'Isso significa que ração sem grão não é sinônimo de ração sem carboidrato. Muitas vezes, a quantidade total de carboidratos em uma ração Grain Free é bastante semelhante à de uma ração Super Premium baseada em arroz integral.',
+          'Isso significa que ração sem grão não é sinônimo de ração sem carboidrato. Muitas vezes, a quantidade total de carboidratos em uma ração Grain Free é bastante parecida com a de uma ração Super Premium feita com arroz integral.',
         ],
         table: {
-          caption: 'Comparativo de Fontes de Carboidratos em Pet Food (Manual ABINPET 11ª Edição)',
-          headers: ['Fonte Utilizada', 'Tipo de Ingrediente', 'Digestibilidade Típica do Amido', 'Papel Fisiológico Principal'],
+          caption: 'Comparativo de fontes de carboidratos em pet food (Manual Pet Food Brasil, ABINPET 11ª ed.)',
+          headers: ['Fonte utilizada', 'Tipo de ingrediente', 'Digestibilidade típica do amido', 'Papel fisiológico principal'],
           rows: [
-            ['Quirera de Arroz / Arroz Integral', 'Grão Cereal', 'Alta (> 95% após extrusão)', 'Energia limpa, baixíssimo potencial alergênico e digestão suave.'],
-            ['Milho Moído Gelatinizado', 'Grão Cereal', 'Alta (> 90% cozido)', 'Energia calórica, fornecimento de carotenoides e ácidos graxos essenciais.'],
-            ['Fécula de Mandioca / Batata', 'Tubérculo', 'Alta (> 92% cozido)', 'Formação de croquetes, alternativa para animais intolerantes a cereais.'],
-            ['Ervilha / Lentilha moída', 'Leguminosa', 'Moderada a Alta (85% a 90%)', 'Aporte de fibras solúveis e fração proteica vegetal secundária.'],
+            ['Quirera de arroz / arroz integral', 'Cereal', 'Alta (> 95% após extrusão)', 'Energia limpa, baixíssimo potencial alergênico e digestão suave.'],
+            ['Milho moído gelatinizado', 'Cereal', 'Alta (> 90% cozido)', 'Energia calórica, fornecimento de carotenoides e ácidos graxos essenciais.'],
+            ['Fécula de mandioca / batata', 'Tubérculo', 'Alta (> 92% cozido)', 'Formação de croquetes e alternativa para animais intolerantes a cereais.'],
+            ['Ervilha / lentilha moída', 'Leguminosa', 'Moderada a alta (85% a 90%)', 'Aporte de fibras solúveis e fração proteica vegetal secundária.'],
           ],
         },
       },
@@ -3543,40 +3543,40 @@ export const GUIDES: GuideItem[] = [
         id: 'alerta-fda-coracao-caes',
         heading: '4. O alerta sanitário da FDA e a questão da saúde cardíaca',
         paragraphs: [
-          'Entre 2018 e 2022, a agência regulatória norte-americana FDA (Food and Drug Administration) emitiu comunicados públicos investigando centenas de casos de cardiomiopatia dilatada (DCM) em cães alimentados com dietas rotuladas como Grain Free.',
-          'A suspeita inicial recaía sobre a ausência de grãos, mas estudos veterinários posteriores demonstraram que o problema estava ligado ao excesso concentrado de leguminosas (ervilhas, lentilhas e sementes de leguminosas) nas fórmulas.',
-          'Em grandes quantidades, essas leguminosas podem interferir na absorção e na biodisponibilidade de aminoácidos essenciais, especialmente a taurina e a metionina, nutrientes indispensáveis para o músculo cardíaco canino.',
-          'Nas atualizações mais recentes da FDA e da comunidade cardiológica veterinária, constatou-se que o problema é multifatorial, dependendo da predisposição genética da raça, do equilíbrio dos aminoácidos e do processamento fabril. Não houve proibição de ingredientes, mas o episódio reforçou a necessidade de equilíbrio e cautela com dietas experimentais.',
+          'Entre 2018 e 2022, a agência regulatória norte-americana FDA (Food and Drug Administration) publicou comunicados investigando centenas de casos de cardiomiopatia dilatada (DCM), uma doença que dilata e enfraquece o músculo do coração, em cães alimentados com dietas rotuladas como Grain Free.',
+          'A suspeita inicial recaía sobre a ausência de grãos, mas estudos veterinários posteriores indicaram que o problema estava mais ligado ao excesso concentrado de leguminosas (ervilhas, lentilhas e sementes de leguminosas) nessas receitas.',
+          'Em grandes quantidades, essas leguminosas podem reduzir a absorção e a biodisponibilidade (o aproveitamento real pelo organismo) de aminoácidos essenciais, especialmente a taurina e a metionina, nutrientes importantes para o músculo cardíaco canino.',
+          'Nas atualizações mais recentes da FDA e da cardiologia veterinária, constatou-se que o quadro é multifatorial, envolvendo predisposição genética da raça, equilíbrio dos aminoácidos e processo de fabricação. Não houve proibição de ingredientes, mas o episódio reforçou a importância de escolher fórmulas bem balanceadas e com respaldo técnico.',
         ],
         callout: {
           type: 'atencao',
-          title: 'Atenção aos Ingredientes Particionados',
-          text: 'Fique atento ao rótulo se notar o mesmo vegetal listado sob vários nomes nos primeiros lugares (exemplo: "ervilha inteira", "farinha de ervilha" e "fibra de ervilha"). Essa divisão técnica pode mascarar que a ervilha é o ingrediente em maior quantidade na fórmula, superando até a quantidade de carne.',
+          title: 'Atenção aos ingredientes particionados',
+          text: 'Fique atento ao rótulo se notar o mesmo vegetal listado sob vários nomes nos primeiros lugares (por exemplo, "ervilha inteira", "farinha de ervilha" e "fibra de ervilha"). Essa divisão pode mascarar que a ervilha é o ingrediente em maior volume na fórmula, superando até a quantidade de carne.',
         },
       },
       {
         id: 'quando-vale-a-pena',
         heading: '5. Quando a ração livre de grãos é realmente necessária?',
         paragraphs: [
-          'Ao contrário do que muitos tutores acreditam, a alergia alimentar verdadeira a grãos é rara em cães e gatos. Levantamentos dermatológicos veterinários revelam que mais de 85% das alergias e intolerâncias alimentares comprovadas são provocadas por fontes proteicas animais comuns, como carne de frango ou carne bovina, e não pelo arroz ou milho.',
-          'A alimentação Grain Free torna-se genuinamente indicada quando o animal passa por um protocolo de eliminação com diagnóstico veterinário formal de hipersensibilidade específica a cereais, apresentando coceiras persistentes ou fezes pastosas com dietas tradicionais.',
-          'Outra vantagem real de determinadas linhas sem grãos do mercado é que vários fabricantes aproveitam a ausência de cereais para elevar substancialmente a porcentagem de carne fresca e farinhas de alta qualidade (Low Ash), o que beneficia especialmente os gatos por sua exigência carnívora natural.',
+          'Ao contrário do que muitos tutores acreditam, a alergia alimentar verdadeira a grãos é rara em cães e gatos. Levantamentos dermatológicos veterinários mostram que mais de 85% das alergias e intolerâncias alimentares comprovadas são provocadas por proteínas animais comuns, como carne de frango ou carne bovina, e não pelo arroz ou pelo milho.',
+          'A alimentação Grain Free torna-se realmente indicada quando o animal passa por um protocolo de eliminação (uma dieta de exclusão acompanhada por veterinário) com diagnóstico formal de hipersensibilidade específica a cereais, apresentando coceiras persistentes ou fezes pastosas com dietas tradicionais.',
+          'Outra vantagem real de determinadas linhas sem grãos é que vários fabricantes aproveitam a retirada dos cereais para aumentar a proporção de carne fresca e farinhas de alta qualidade (Low Ash, com menos osso moído e menor teor de cinzas minerais), o que beneficia especialmente os gatos por sua exigência carnívora.',
         ],
       },
       {
         id: 'como-avaliar-o-rotulo',
         heading: '6. Como o tutor deve avaliar a embalagem no pet shop?',
         paragraphs: [
-          'Mais importante do que a presença do selo sem grãos na frente do pacote é verificar o teor de proteína bruta e o nível de matéria mineral em Matéria Seca (MS), além da lista oficial de ingredientes na ordem decrescente.',
-          'Se os dois ou três primeiros itens forem carnes ou farinhas de vísceras de alta qualidade com conservação por antioxidantes naturais (tocoferóis e alecrim), o alimento entregará alto valor biológico para o pet, contenha ele arroz integral ou fécula de mandioca.',
-          'Caso o tutor opte por uma ração Grain Free, a recomendação prática é verificar se a fórmula é enriquecida com taurina e se o produto é fabricado por uma empresa com histórico sólido de controle de qualidade e equipe zootécnica comprovada.',
+          'Mais importante do que o selo sem grãos na frente do pacote é verificar o teor de proteína bruta e o nível de matéria mineral (cinzas e minerais) em Matéria Seca (MS, o cálculo que retira a água do alimento para comparação justa), além da lista oficial de ingredientes em ordem decrescente.',
+          'Se os dois ou três primeiros itens forem carnes ou farinhas de vísceras de boa qualidade com conservação por antioxidantes naturais (tocoferóis e alecrim), o alimento tende a entregar alto valor nutricional para o pet, contenha ele arroz integral ou fécula de mandioca.',
+          'Caso o tutor opte por uma ração Grain Free, a recomendação prática é confirmar se a fórmula é enriquecida com taurina e se o produto é fabricado por uma empresa com controle de qualidade consistente e equipe técnica qualificada.',
         ],
       },
     ],
     faq: [
       {
         q: 'Ração com grãos faz mal para a saúde do cachorro ou do gato?',
-        a: 'Não. Quando cozidos adequadamente no processo industrial de extrusão, grãos como arroz e milho tornam-se altamente digeríveis (acima de 90%), fornecendo energia limpa, ácidos graxos essenciais e fibras que auxiliam na consistência das fezes.',
+        a: 'Não. Quando cozidos adequadamente no processo industrial de extrusão, grãos como arroz e milho tornam-se altamente digeríveis (acima de 90%), fornecendo energia limpa, ácidos graxos essenciais e fibras que ajudam na consistência das fezes.',
       },
       {
         q: 'Ração Grain Free engorda menos do que a ração tradicional?',
@@ -3592,11 +3592,11 @@ export const GUIDES: GuideItem[] = [
       },
     ],
     conclusion:
-      'A escolha entre uma ração tradicional e uma fórmula Grain Free deve ser guiada pelas necessidades individuais do pet e pela qualidade global dos ingredientes, nunca apenas pelo apelo da embalagem. Cães e gatos saudáveis aproveitam os carboidratos cozidos com excelente eficiência digestiva. Ao avaliar um alimento, priorize a densidade proteica animal na Matéria Seca, a moderação mineral e a segurança dos conservantes declarados na rotulagem oficial.',
+      'A escolha entre uma ração tradicional e uma fórmula Grain Free deve considerar as necessidades individuais do pet e a qualidade global dos ingredientes, não apenas o apelo na frente da embalagem. Cães e gatos saudáveis aproveitam carboidratos cozidos com boa eficiência digestiva. Ao comparar opções, priorize a densidade de proteína animal na Matéria Seca, o equilíbrio mineral e os conservantes declarados na rotulagem oficial.',
     references: [
       {
         title: 'Manual Pet Food Brasil (11ª Edição)',
-        institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
+        institution: 'ABINPET',
         type: 'literatura',
         url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Capítulo sobre Digestibilidade de Fontes Energéticas e Carboidratos Extrusados para Cães e Gatos.',
@@ -3624,9 +3624,9 @@ export const GUIDES: GuideItem[] = [
       },
     ],
     callToAction: {
-      title: 'Consulte a Avaliação Técnica de Alimentos no PetRankings',
-      text: 'Explore a análise nutricional em Matéria Seca (MS), ingredientes declarados e conformidade ABINPET de centenas de produtos em nosso catálogo.',
-      buttonText: 'Acessar Catálogo Completo',
+      title: 'Consulte as análises técnicas no PetRankings',
+      text: 'Explore a análise nutricional em Matéria Seca (MS), ingredientes declarados e conformidade ABINPET de milhares de produtos em nosso catálogo.',
+      buttonText: 'Acessar catálogo completo',
       buttonUrl: '/catalogo',
     },
   },
@@ -4232,7 +4232,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil - 11ª Edição',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manuais-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Diretrizes Nutricionais para Cães e Gatos: Aditivos Zootécnicos, Níveis de Garantia e Condroprotetores',
       },
       {
@@ -4386,7 +4386,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil - 11ª Edição',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manuais-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Tabelas de Exigências Nutricionais para Gatos: Aminoácidos Essenciais e Garantia Mínima de Taurina',
       },
       {
@@ -4530,7 +4530,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Diretrizes Nutricionais para Cães e Alimentos com Fins Específicos para Suporte Dermatológico',
       },
       {
@@ -4672,7 +4672,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Diretrizes Nutricionais para Cães em Fase de Crescimento e Tetos Máximos de Cálcio para Raças Grandes',
       },
       {
@@ -4825,7 +4825,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Diretrizes Nutricionais para Gatos: Níveis de Garantia, Matéria Fibrosa e Manejo Fisiológico de Fibras',
       },
       {
@@ -5007,7 +5007,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Capítulo de Gestão da Qualidade, Procedimentos de Rastreabilidade e Segurança Alimentar em Pet Food',
       },
     ],
@@ -5175,7 +5175,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Tabela de Exigências Nutricionais para Gatos Adultos em Matéria Seca (MS)',
       },
       {
@@ -5331,7 +5331,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Capítulo de Padrões Nutricionais para Cães: limites de sódio, exigências de fósforo e relação Cálcio:Fósforo (Ca:P)',
       },
       {
@@ -5492,7 +5492,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Capítulo de Padrões Nutricionais para Gatos: exigências mínimas e tetos de fósforo, cálcio, proteína bruta e extrato etéreo',
       },
       {
@@ -5651,7 +5651,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Tabelas de Padrões Nutricionais para Cães: exigências mínimas e tetos seguros de cálcio, fósforo, sódio, magnésio e cinzas minerais',
       },
       {
@@ -5822,7 +5822,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Tabelas de Padrões Nutricionais para Gatos em Manutenção: pisos e tetos seguros de proteína, extrato etéreo, cálcio e fósforo em Matéria Seca (MS)',
       },
       {
@@ -6016,7 +6016,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Parâmetros nutricionais para cães adultos em manutenção e diretrizes de conversão para Matéria Seca (MS)',
       },
       {
@@ -6173,7 +6173,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Tabelas de Padrões Nutricionais para Gatos em Manutenção: exigência mínima de sódio, cloro e potássio em Matéria Seca (MS)',
       },
       {
@@ -6437,7 +6437,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Padrões nutricionais de cálcio, fósforo e sódio em Matéria Seca (MS) e diretrizes de aditivos tecnológicos e funcionais para cães adultos',
       },
       {
@@ -6677,7 +6677,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Equações de necessidade energética de manutenção para gatos adultos e castrados, cálculo de Matéria Seca (MS) e classificação tecnológica de aditivos',
       },
       {
@@ -6898,7 +6898,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Diretrizes tecnológicas de rotulagem, classificação funcional de aditivos sensoriais e padrões de boas práticas industriais na alimentação de pequenos animais',
       },
       {
@@ -7110,7 +7110,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Diretrizes nutricionais para gatos adultos em manutenção, conversão para Matéria Seca e classificação mercadológica de alimentos completos',
       },
       {
@@ -7281,7 +7281,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Metodologia de cálculo de Energia Metabolizável (EM) pelo método de Atwater modificado e diretrizes para elaboração de guias alimentares em embalagens',
       },
       {
@@ -7476,7 +7476,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Processamento térmico de extrusão, gelatinização de amidos e cálculo de energia metabolizável em alimentos completos para gatos',
       },
       {
@@ -7636,7 +7636,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Catálogo oficial de matérias-primas de origem animal, limites máximos de matéria mineral (cinzas), cálcio e fósforo e coeficientes de digestibilidade em cães',
       },
       {
@@ -7804,7 +7804,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Tabelas de exigências nutricionais mínimas para gatos em manutenção e crescimento: Extrato Etéreo (9,0% MS), Ácido Linoleico (0,50% MS), Ácido Araquidônico (0,008% a 0,02% MS) e EPA+DHA',
       },
       {
@@ -7999,7 +7999,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Diretrizes de segmentação mercadológica e zootécnica (Standard, Premium, Premium Especial e Super Premium), coeficientes de digestibilidade e requisito de Fórmula Fixa',
       },
       {
@@ -8138,7 +8138,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Parâmetros de exigências nutricionais para gatos, cálculo de Energia Metabolizável (EM) e recomendações para manejo de manutenção e prevenção de sobrepeso em animais castrados',
       },
       {
@@ -8288,7 +8288,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Diretrizes de formulação nutricional para alimentos completos de manutenção, cálculos de Energia Metabolizável (EM) e adequação de nutrientes em dietas de restrição calórica',
       },
       {
@@ -8422,7 +8422,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Fórmulas oficiais de conversão para Matéria Seca (MS), cálculo de Energia Metabolizável (EM) em alimentos secos e úmidos e tabelas nutricionais para felinos em manutenção',
       },
       {
@@ -8564,7 +8564,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Classificação técnica de ingredientes funcionais, prebióticos (MOS, FOS, inulina), adsorventes minerais (zeólita) e extrato de Yucca schidigera na modulação da microbiota e qualidade fecal',
       },
       {
@@ -8789,7 +8789,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Parâmetros nutricionais para gatos adultos em manutenção, cálculo de conversão para Matéria Seca (MS) e diretrizes de balanço cálcio-fósforo',
       },
       {
@@ -8979,7 +8979,7 @@ export const GUIDES: GuideItem[] = [
         title: 'Manual Pet Food Brasil (11ª Edição)',
         institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
         type: 'literatura',
-        url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+        url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
         details: 'Diretrizes de estabilidade oxidativa de lipídios, controle de atividade de água (aw), prevenção de micotoxinas e boas práticas de estocagem e conservação pós-abertura',
       },
       {
@@ -9135,7 +9135,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'regulamento',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Parâmetros de exigência mineral, controle de magnésio, fósforo e faixas de pH urinário de segurança para felinos',
         },
         {
@@ -9359,7 +9359,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Diretrizes nutricionais para cães adultos em manutenção, conversão para Matéria Seca (MS) e parâmetros de balanço cálcio-fósforo',
         },
         {
@@ -9533,7 +9533,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Classificação técnica de alimentos específicos, petiscos funcionais e diretrizes de segurança de ingredientes botânicos para felinos',
         },
         {
@@ -9705,7 +9705,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Tabelas de exigência nutricional mínima para cães em manutenção (mínimo de 18% de Proteína Bruta em Matéria Seca e razão Cálcio:Fósforo obrigatória entre 1,0:1 e 2,0:1)',
         },
         {
@@ -9905,7 +9905,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Parâmetros bromatológicos de teor de umidade em alimentos úmidos para gatos (75% a 85% de água) e diretrizes de rotulagem nutricional',
         },
         {
@@ -10092,7 +10092,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Classificação técnica de alimentos coadjuvantes no mercado brasileiro, metodologia de cálculo de Extrato Etéreo em Matéria Seca (MS) e coeficientes de digestibilidade aparente',
         },
       ],
@@ -10261,7 +10261,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Exigências hídricas basais de felinos domésticos conforme o consumo de Energia Metabolizável e a umidade dos alimentos secos e úmidos',
         },
       ],
@@ -10441,7 +10441,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Critérios zootécnicos de qualidade de subprodutos de origem animal, controle de umidade e segurança microbiológica em petiscos desidratados',
         },
       ],
@@ -10603,7 +10603,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Boas práticas de manejo alimentar, higiene de utensílios e preservação da palatabilidade de alimentos secos e úmidos para felinos',
         },
       ],
@@ -10777,7 +10777,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Boas práticas de armazenamento, propriedades de barreira contra oxigênio de embalagens multicamadas e prevenção de micotoxinas e degradação vitamínica pós-extrusão',
         },
       ],
@@ -10939,7 +10939,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Instrução Normativa MAPA nº 30/2009 e Manual Pet Food Brasil (11ª Edição)',
           institution: 'Ministério da Agricultura e Pecuária (MAPA) / ABINPET',
           type: 'regulamento',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Distinção normativa entre Alimentos Completos balanceados e itens complementares de enriquecimento vegetal para felinos domésticos',
         },
       ],
@@ -11101,7 +11101,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Adaptação morfológica do tamanho do croquete ao porte canino e boas práticas de manejo alimentar diário',
         },
       ],
@@ -11270,7 +11270,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Segurança microbiológica de alimentos úmidos comercialmente estéreis (alerta para embalagens estufadas) e integridade de barreiras contra oxigênio em alimentos secos',
         },
       ],
@@ -11423,7 +11423,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Metodologia de conversão para Matéria Seca (MS), densidade energética de alimentos extrusados vs alimentos úmidos/cozidos e parâmetros de balanceamento mineral (Ca:P)',
         },
         {
@@ -11610,7 +11610,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Cálculo de Extrativo Não Nitrogenado (carboidratos) na Matéria Seca (MS), especificidades do metabolismo de gliconeogênese do carnívoro estrito e classificação de alimentos coadjuvantes',
         },
       ],
@@ -11790,7 +11790,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Conversão de níveis de sódio, potássio, taurina e ômega-3 para Matéria Seca (MS) e diretrizes zootécnicas para alimentos coadjuvantes',
         },
       ],
@@ -11995,7 +11995,7 @@ export const GUIDES: GuideItem[] = [
           institution:
             'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details:
             'Conversão de garantias nutricionais para Matéria Seca (MS), exigências proteicas e relação cálcio-fósforo para felinos adultos em manutenção',
         },
@@ -12228,7 +12228,7 @@ export const GUIDES: GuideItem[] = [
           institution:
             'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details:
             'Conversão de garantias nutricionais para Matéria Seca (MS), pisos de proteína e extrato etéreo e relação cálcio:fósforo para cães adultos em manutenção',
         },
@@ -12427,7 +12427,7 @@ export const GUIDES: GuideItem[] = [
           institution:
             'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details:
             'Classificação zootécnica e regulatória de alimentos completos, alimentos específicos/complementares e sucedâneos lácteos para animais de companhia',
         },
@@ -12637,7 +12637,7 @@ export const GUIDES: GuideItem[] = [
           institution:
             'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details:
             'Critérios zootécnicos de balanceamento integral de alimentos completos e cuidados com a oferta excessiva de ingredientes avulsos na rotina canina',
         },
@@ -12814,7 +12814,7 @@ export const GUIDES: GuideItem[] = [
           institution:
             'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details:
             'Densidade energética, digestibilidade de alimentos completos secos e úmidos e boas práticas de conservação contra oxidação lipídica após abertura da embalagem',
         },
@@ -13015,7 +13015,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details:
             'Conversão de níveis de garantia para Matéria Seca (MS), papel das fibras solúveis e insolúveis na saciedade, L-carnitina e classificação entre alimentos completos e coadjuvantes',
         },
@@ -13233,7 +13233,7 @@ export const GUIDES: GuideItem[] = [
           institution:
             'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details:
             'Conversão de níveis de garantia para Matéria Seca (MS), exigências nutricionais de felinos adultos castrados e limites de matéria mineral e relação cálcio:fósforo',
         },
@@ -13402,7 +13402,7 @@ export const GUIDES: GuideItem[] = [
           institution:
             'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details:
             'Tabelas comparativas de exigências nutricionais em Matéria Seca (MS) para cães e gatos em manutenção: pisos de proteína, gordura, taurina, vitamina A e minerais',
         },
@@ -13587,7 +13587,7 @@ export const GUIDES: GuideItem[] = [
           institution:
             'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details:
             'Perfis nutricionais oficiais em Matéria Seca (MS) para crescimento felino vs. manutenção de adultos: proteína bruta, gordura, cálcio, fósforo e relação Ca:P',
         },
@@ -13951,7 +13951,7 @@ export const GUIDES: GuideItem[] = [
           institution:
             'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details:
             'Parâmetros nutricionais em Matéria Seca (MS) para gatos adultos: proteína bruta, matéria mineral (cinzas), cálcio, fósforo, relação Ca:P e ácidos graxos ômega-3',
         },
@@ -14126,7 +14126,7 @@ export const GUIDES: GuideItem[] = [
           institution:
             'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details:
             'Exigências de ácidos graxos essenciais (ácido linoleico ômega-6 e ômega-3) em Matéria Seca (MS) e equilíbrio lipídico para cães em manutenção e crescimento',
         },
@@ -14375,7 +14375,7 @@ export const GUIDES: GuideItem[] = [
           institution:
             'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details:
             'Conversão para Matéria Seca (MS), exigências nutricionais mínimas para gatos adultos, relação cálcio:fósforo e tetos seguros de matéria mineral',
         },
@@ -14549,7 +14549,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Conversão para Matéria Seca (MS), mínimos nutricionais para cães adultos, relação cálcio:fósforo e tetos seguros de cinzas',
         },
         {
@@ -14716,7 +14716,7 @@ export const GUIDES: GuideItem[] = [
           title: 'Manual Pet Food Brasil (11ª Edição)',
           institution: 'Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET)',
           type: 'literatura',
-          url: 'https://abinpet.org.br/manual-pet-food-brasil/',
+          url: 'https://abempet.org.br/manual-pet-food-brasil-11-edicao/',
           details: 'Conversão para Matéria Seca (MS), mínimos nutricionais para gatos adultos, relação cálcio:fósforo e limites de cinzas',
         },
         {
