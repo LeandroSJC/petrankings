@@ -37,8 +37,8 @@ This skill provides editorial standards, nutritional category taxonomy, and tone
    - Alterne frases curtas com frases médias. Evite orações subordinadas intermináveis de 4 ou 5 linhas.
    - Limite os parágrafos a 2 ou 4 linhas no máximo, proporcionando leitura leve e agradável no smartphone.
 
-### 1.2 Catálogo Canônico de Cacoetes de IA & Filtros de Humanização (Humanizer / Wikipedia)
-Ao redigir ou revisar artigos, guias, pareceres editoriais e análises comparativas, aplique compulsoriamente os 10 filtros para expurgar marcas sintéticas de IA:
+### 1.2 Catálogo Canônico de Cacoetes de IA & Filtros de Humanização (Humanizer PT-BR / Wikipedia)
+Ao redigir ou revisar artigos, guias, pareceres editoriais e análises comparativas, aplique compulsoriamente os 13 filtros para expurgar marcas sintéticas de IA:
 
 1. **Contraste Falso ou Encenado (*Not X but Y*):**
    - ❌ *"Não é apenas uma ração, é uma revolução na saúde do seu pet."* / *"Não se trata de marketing, mas de respeito à biologia."*
@@ -57,7 +57,7 @@ Ao redigir ou revisar artigos, guias, pareceres editoriais e análises comparati
    - ✅ Se o leitor não fez a objeção, não gaste linhas se justificando contra interlocutores invisíveis.
 6. **Tríades Forçadas (*Forced triads*):**
    - ❌ Listar tudo compulsoriamente em três adjetivos para soar poético: *"garante saúde, vitalidade e energia"* / *"proporciona brilho, maciez e força"*.
-   - ✅ Use termos com função zootécnica concreta: *"nutre a barreira cutânea e favorece a massa muscular magra"*.
+   - ✅ Use termos com função zootécnica concreta (dois itens precisos são melhores que três genéricos): *"nutre a barreira cutânea e favorece a massa muscular magra"*.
 7. **Adjetivação Inflada e Hiperbólica:**
    - ❌ *"Um verdadeiro divisor de águas"*, *"revolucionário"*, *"indispensável"*, *"uma joia da indústria pet"*.
    - ✅ Use linguagem sóbria e transparente: *"fórmula nutricionalmente completa"*, *"perfil de minerais seguro"*.
@@ -69,6 +69,15 @@ Ao redigir ou revisar artigos, guias, pareceres editoriais e análises comparati
    - ✅ *"embalagem/pacote/saco"*, *"hidrolisado de fígado para aroma natural"*, *"avaliação do PetRankings"*, *"pontuação do PetRankings"*, *"Nota PetRankings"*, *"sistema de avaliação"*.
 10. **Preservação Estrita dos Fatos (Tolerância Zero a Invenção):**
     - A humanização atua estritamente na forma, ritmo e clareza da linguagem. **Nunca** adicione dados, percentuais, números, nomes de conservantes ou ingredientes que não constem na ficha técnica oficial do fabricante ou nas normas da ABINPET/MAPA.
+11. **Análises Rasas com Gerúndio no Final:**
+    - ❌ Encerrar frases com gerúndios genéricos para simular profundidade: *"...garantindo saúde duradoura"*, *"...contribuindo para o bem-estar"*, *"...evidenciando a qualidade superior"*, *"...refletindo uma tendência mais ampla"*.
+    - ✅ Corte o gerúndio vazio e declare o impacto concreto em frase direta: *"A fórmula mantém o fósforo controlado e reduz a sobrecarga renal em gatos adultos."*
+12. **Atribuições Vagas e Autoridades Anônimas:**
+    - ❌ *"Especialistas acreditam"*, *"estudos mostram"*, *"relatórios do setor indicam"*, *"observadores apontam"* sem citar a fonte real.
+    - ✅ Nomeie sempre a fonte verificável (*Manual Pet Food Brasil — ABINPET 11ª Ed.*, *FEDIAF 2025*, *WSAVA*, *FDA*, *IN MAPA nº 30/2009*) ou retire a atribuição genérica.
+13. **Linguagem Promocional, Inflação de Legado e Repetição de "Possui":**
+    - ❌ *"Cenário em constante evolução"*, *"papel central/crucial"*, *"ponto de virada"*, *"lança as bases para"*, *"renomado"*, *"rico em"* (sentido figurado) e repetição mecânica de *"possui"*.
+    - ✅ Prefira verbos concretos (*"tem"*, *"contém"*, *"entrega"*, *"declara"*) e ritmo variado entre frases curtas e médias, preservando a voz institucional, técnica e imparcial do PetRankings (sem primeira pessoa `"eu"` nem tom opinativo informal).
 
 ## 2. Nutritional Category Taxonomy & Key Attributes (Pet Food Only)
 
