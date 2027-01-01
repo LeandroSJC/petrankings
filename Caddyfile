@@ -1,4 +1,10 @@
 :80 {
+    # 0. Bloqueio de Borda para Scrapers Não Autorizados
+    @blocked_bots header_regexp User-Agent (?i)(tphotobot|estidraft\.com)
+    handle @blocked_bots {
+        respond "Forbidden" 403
+    }
+
     # 1. Painel de Analytics (Umami)
     @analytics host analytics.petrankings.com.br
     handle @analytics {
